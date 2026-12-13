@@ -45,7 +45,7 @@ export const NEEDS_A_PERSON = [
     sku: "L16P",
     title: "1,200 LF received to the header",
     detail: "Received 12/13 to the header instead of by length. Header shows 1,732 LF against 532 committed.",
-    action: "Credit the header line, then receive the pieces to the length SKUs (L16P8, L16P12).",
+    action: "ON HOLD: owner to speak with the office 12/14. Do not credit or change anything until then.",
   },
   {
     sku: "MODY263MDF",
@@ -80,7 +80,7 @@ export const NOTES = [
 export const TOP_TEN = [
   { text: "Finish entering the 12/11 and 12/13 sheets, then check Eagle against expected_state.csv", status: "done" },
   { text: "Clear header order points (PCH1, PCH118, L14P, L16P, L18P); put per-length order points on the length SKUs", status: "partial", note: "Headers cleared 12/13. Per-length order points still to enter." },
-  { text: "Move stock on headers back to lengths: L16P, MOSCOOP7, MOSCOOP55", status: "partial", note: "MOSCOOP7 and MOSCOOP55 fixed. L16P still open." },
+  { text: "Move stock on headers back to lengths: L16P, MOSCOOP7, MOSCOOP55", status: "partial", note: "MOSCOOP7 and MOSCOOP55 fixed. L16P on hold: owner to talk to the office 12/14." },
   { text: "Set the prime vendor on 17 headers and every length SKU", status: "open" },
   { text: "Give ST063 a retail price (rings at $0)", status: "open" },
   { text: "Owner: keep or revert the six PFJ profiles (MCC412, MOC312, MOSCOOP35, MOEBG212, MOSCOOP55, MOSCOOP7)", status: "open" },

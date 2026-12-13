@@ -6,9 +6,9 @@
    "area": "Stock on header",
    "skus": "L16P",
    "finding": "Header holds 1,732 LF with 532 LF committed: 1,200 LF sits on the header and is not on any length SKU (the header's last receipt is 12/13/2026, after the count: a delivery was probably received to the header in LF instead of to the lengths).",
-   "action": "Look up the document in the IMU transaction viewer. Set the header back to the committed footage and, if it was a delivery, receive the pieces to the length SKUs.",
+   "action": "ON HOLD: owner to speak with the office 12/14 first. Do not credit or receive anything until then.",
    "status": "open",
-   "statusNote": null
+   "statusNote": "On hold until the owner talks to the office (12/14)."
   },
   {
    "id": 2,

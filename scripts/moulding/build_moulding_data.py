@@ -113,6 +113,8 @@ def build():
             "bundleFace": num(r[16]), "note": r[17],
         })
 
+    # Owner 12/13: L16P stays as is until he speaks with the office.
+    holds = {1: "ON HOLD: owner to speak with the office 12/14 first. Do not credit or receive anything until then."}
     issues, upgrades = [], []
     for r in rows_all(wb["Issues & upgrades"]):
         if isinstance(r[0], int):
@@ -121,6 +123,9 @@ def build():
                 "action": r[5], "status": "fixed" if r[0] in FIXED_ISSUES else "open",
                 "statusNote": FIX_NOTE if r[0] in FIXED_ISSUES else None,
             })
+            if r[0] in holds:
+                issues[-1]["action"] = holds[r[0]]
+                issues[-1]["statusNote"] = "On hold until the owner talks to the office (12/14)."
         elif isinstance(r[0], str) and re.fullmatch(r"U\d+", r[0]):
             upgrades.append({"id": r[0], "priority": r[1], "area": r[2], "idea": r[4], "owner": r[5]})
 
