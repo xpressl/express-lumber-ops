@@ -37,7 +37,7 @@ export function MobileNav() {
   );
 
   return (
-    <nav className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-background/95 backdrop-blur-sm border-t border-border">
+    <nav className="print:hidden md:hidden fixed bottom-0 left-0 right-0 z-40 bg-background/95 backdrop-blur-sm border-t border-border">
       <div className="flex items-center justify-around h-16">
         {visibleItems.slice(0, 5).map((item) => {
           const isActive =

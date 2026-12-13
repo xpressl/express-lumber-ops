@@ -1,0 +1,526 @@
+{
+ "issues": [
+  {
+   "id": 1,
+   "priority": "High",
+   "area": "Stock on header",
+   "skus": "L16P",
+   "finding": "Header holds 1,732 LF with 532 LF committed: 1,200 LF sits on the header and is not on any length SKU (the header's last receipt is 12/13/2026, after the count: a delivery was probably received to the header in LF instead of to the lengths).",
+   "action": "Look up the document in the IMU transaction viewer. Set the header back to the committed footage and, if it was a delivery, receive the pieces to the length SKUs.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 2,
+   "priority": "High",
+   "area": "Stock on header",
+   "skus": "MOSCOOP7",
+   "finding": "Header holds 384 LF with 0 LF committed: 384 LF sits on the header and is not on any length SKU (the extra 384 LF equals the footage of its lengths, so the stock is counted twice; its Last Phys Inv moved to 12/07/2026, so a count was posted to the header).",
+   "action": "Look up the document in the IMU transaction viewer. Set the header back to the committed footage and, if it was a delivery, receive the pieces to the length SKUs.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 3,
+   "priority": "High",
+   "area": "Prime vendor",
+   "skus": "L14P, MOC312, MOEBG212, MOSCOOP55, MODY171, L3434P, MODY7804, L546P, MODY1870, MOAE4346B, MODY2065, MODY1661, MODY1670, MODY7522, MODY7705-35, MODY7605-35, MODY9151",
+   "finding": "No prime vendor on the header in Eagle.",
+   "action": "Set the prime vendor (ALPIN for most poplar profiles) so suggested orders and the low-stock vendor sheet work.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 4,
+   "priority": "High",
+   "area": "Retail 0",
+   "skus": "ST063",
+   "finding": "No retail price in Eagle; it rings at $0.",
+   "action": "Set the retail (the other 10 ft reveals sell at $20.95 to $24.95).",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 5,
+   "priority": "High",
+   "area": "Order point on header",
+   "skus": "PCH1",
+   "finding": "Header still has order point 182. A Tally 2 header only holds committed footage, so Eagle will always see it as low.",
+   "action": "Clear the header order point (as on every other converted profile); use the per-length order points instead.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 6,
+   "priority": "High",
+   "area": "Order point on header",
+   "skus": "PCH118",
+   "finding": "Header still has order point 183. A Tally 2 header only holds committed footage, so Eagle will always see it as low.",
+   "action": "Clear the header order point (as on every other converted profile); use the per-length order points instead.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 7,
+   "priority": "High",
+   "area": "Order point on header",
+   "skus": "L14P",
+   "finding": "Header still has order point 140. A Tally 2 header only holds committed footage, so Eagle will always see it as low.",
+   "action": "Clear the header order point (as on every other converted profile); use the per-length order points instead.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 8,
+   "priority": "High",
+   "area": "Order point on header",
+   "skus": "L16P",
+   "finding": "Header still has order point 402. A Tally 2 header only holds committed footage, so Eagle will always see it as low.",
+   "action": "Clear the header order point (as on every other converted profile); use the per-length order points instead.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 9,
+   "priority": "High",
+   "area": "Order point on header",
+   "skus": "L18P",
+   "finding": "Header still has order point 279. A Tally 2 header only holds committed footage, so Eagle will always see it as low.",
+   "action": "Clear the header order point (as on every other converted profile); use the per-length order points instead.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 10,
+   "priority": "High",
+   "area": "Owner rule",
+   "skus": "MOC312, MOSCOOP35, MOEBG212, MCC412, MOSCOOP55, MOSCOOP7",
+   "finding": "PFJ profiles converted to random length before the 12/06 rule that PFJ 16 ft stays a regular SKU; MOSCOOP55, MOSCOOP7 have a single length SKU (only multi-length counts should be random length).",
+   "action": "Owner to decide: keep, or revert to one regular EA SKU per stick length like MOC2752 (MTL delete, move the count to the regular SKU).",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 11,
+   "priority": "High",
+   "area": "In progress",
+   "skus": "MODY9155, MODY8075, MODY9175, MOAE1470, MOEBG512, ST063, STR038-050, STR050-063, SWR050-063, MOBA118, MOC1116",
+   "finding": "12-11 and 12-13 sheets are being entered today. At the 05:22 export only MODY9155 and MODY8075 9-12 ft had landed; headers still show their old FT on hand and order points (MODY8075 70, MODY9155 33, MODY9175 15, MOAE1470 37).",
+   "action": "After the run: header on hand = committed, order point cleared, Last Phys Inv set, then check against expected_state.csv.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 12,
+   "priority": "High",
+   "area": "Sales falling",
+   "skus": "MOC312",
+   "finding": "MOC312 sold 1,500-4,000 LF a month through May 2026 and almost nothing since (Sep 32, Oct 48, Nov 0). MOC3124, MOC3126 and MOC3128 (17 ft PFJ casings, EA) started selling in April-June 2026.",
+   "action": "Do not buy MOC312 on the 12-month order point; owner to say whether the 17 ft SKUs replaced it.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 13,
+   "priority": "Medium",
+   "area": "Bin",
+   "skus": "L14P",
+   "finding": "Header bin in Eagle is 'YARD', its lengths are in M05E7.",
+   "action": "Set the header Location to M05E7 in IMU (or confirm which bin is right).",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 14,
+   "priority": "Medium",
+   "area": "Bin",
+   "skus": "L18P",
+   "finding": "Header bin in Eagle is 'YARD', its lengths are in M05F5.",
+   "action": "Set the header Location to M05F5 in IMU (or confirm which bin is right).",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 15,
+   "priority": "Medium",
+   "area": "Bin",
+   "skus": "MOC312",
+   "finding": "Header bin in Eagle is 'blank', its lengths are in M02A5.",
+   "action": "Set the header Location to M02A5 in IMU (or confirm which bin is right).",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 16,
+   "priority": "Medium",
+   "area": "Bin",
+   "skus": "MOEBG212",
+   "finding": "Header bin in Eagle is 'YARD', its lengths are in M02A1.",
+   "action": "Set the header Location to M02A1 in IMU (or confirm which bin is right).",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 17,
+   "priority": "Medium",
+   "area": "Bin",
+   "skus": "MODY263MDF",
+   "finding": "Header bin in Eagle is 'M01A7', its lengths are in M07A7.",
+   "action": "Set the header Location to M07A7 in IMU (or confirm which bin is right).",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 18,
+   "priority": "Medium",
+   "area": "Stock on header",
+   "skus": "MOSCOOP55",
+   "finding": "Header holds 8 LF with 0 LF committed: 8 LF sits on the header and is not on any length SKU (the extra 8 LF equals the footage of its lengths, so the stock is counted twice).",
+   "action": "Look up the document in the IMU transaction viewer. Set the header back to the committed footage and, if it was a delivery, receive the pieces to the length SKUs.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 19,
+   "priority": "Medium",
+   "area": "Duplicate description",
+   "skus": "MOAE4346B, MODY7714",
+   "finding": "Purchasing's 10/21 catalog check groups these as one product (group 1, same after abbreviation/spacing normalisation + same description): MOAE4346B (BASE 3/4\" X 7\" PPLR, Mfg# MODY4346B); MOALP048-70 (BASE 3/4 X 7 PPLR, Mfg# -); MOALP7916-70 (BASE 3/4\" X 7\" PPLR, Mfg# -); MODY119B-7 (BASE 3/4\" X 7\" POPLAR, Mfg# -); MODY263 (BASE 3/4\" X 7\" POPLAR, Mfg# 7800); MODY7701 (BASE 3/4\" X 7\" POPLAR, Mfg# -); MODY7714 (BASE 3/4 X 7 PPLR, Mfg# -); MODY7716 (BASE 3/4\" X 7\" POPLAR, Mfg# -); MODY7916-70 (BASE 3/4 X 7 PPLR, Mfg# -); MODY7916-70NB (BASE 3/4 X 7 PPLR, Mfg# -).",
+   "action": "Owner to say which are truly different mill profiles; merge or rename so the counter cannot pick the wrong one.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 20,
+   "priority": "Medium",
+   "area": "Duplicate description",
+   "skus": "MODY2220, MODY3357",
+   "finding": "Purchasing's 10/21 catalog check groups these as one product (group 5, same after abbreviation/spacing normalisation): MODY119 (CASING 13/16\" X 3-1/2\" POPLAR, Mfg# 4342); MODY2220 (CASING 13/16\" X 3-1/2\" PPLR, Mfg# 6340); MODY3357 (CASING 13/16 X 3-1/2 PPLR, Mfg# -).",
+   "action": "Owner to say which are truly different mill profiles; merge or rename so the counter cannot pick the wrong one.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 21,
+   "priority": "Medium",
+   "area": "Duplicate description",
+   "skus": "MODY7605-35, MODY7705-35",
+   "finding": "Purchasing's 10/21 catalog check groups these as one product (group 6, identical description but different Mfg Part # (ambiguous description) + same after abbreviation/spacing normalisation): MODY3352 (CASING 1-1/16\" X 3-1/2\" PPLR, Mfg# -); MODY7605-35 (CASING 1-1/16 X 3-1/2\" PPLR, Mfg# 7605); MODY7705-35 (CASING 1-1/16 X 3-1/2\" PPLR, Mfg# 7705).",
+   "action": "Owner to say which are truly different mill profiles; merge or rename so the counter cannot pick the wrong one. MODY7705-35 and MODY7605-35 carry Mfg# 7705 and 7605, so they are probably two different casings: add the profile number to both descriptions.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 22,
+   "priority": "Medium",
+   "area": "Duplicate description",
+   "skus": "MODY3275",
+   "finding": "Purchasing's 10/21 catalog check groups these as one product (group 60, same after abbreviation/spacing normalisation): MODY118 (CASING 3/4\" X 2-3/4\" POPLAR, Mfg# 3264); MODY3275 (CASING 3/4 X 2-3/4 PPLR, Mfg# 3275).",
+   "action": "Owner to say which are truly different mill profiles; merge or rename so the counter cannot pick the wrong one.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 23,
+   "priority": "Medium",
+   "area": "Duplicate description",
+   "skus": "MOSCOOP7",
+   "finding": "Purchasing's 10/21 catalog check groups these as one product (group 112, same description): MOGSTEP7 (BASE 11/16 X 7 PFJ, Mfg# -); MOSCOOP7 (BASE 11/16 X 7 PFJ, Mfg# -).",
+   "action": "Owner to say which are truly different mill profiles; merge or rename so the counter cannot pick the wrong one.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 24,
+   "priority": "Medium",
+   "area": "Prime vendor on lengths",
+   "skus": "47 profiles",
+   "finding": "Almost every length SKU has no prime vendor (only MODY3275 and L110P lengths have one).",
+   "action": "Set the header's vendor on every length SKU (IMU, or one IPC import) before buying by length.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 25,
+   "priority": "Medium",
+   "area": "Order point",
+   "skus": "STR050-050",
+   "finding": "Order point 38 EA vs recommended 137 (max 207).",
+   "action": "Set order point 137 and max 207 in IMU.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 26,
+   "priority": "Medium",
+   "area": "Order point",
+   "skus": "MOC2752",
+   "finding": "No order point; sales support 86 (max 149) EA.",
+   "action": "Set order point 86 and max 149 in IMU.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 27,
+   "priority": "Medium",
+   "area": "Order point",
+   "skus": "ST063",
+   "finding": "No order point; sales support 53 (max 80) EA.",
+   "action": "Set order point 53 and max 80 in IMU.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 28,
+   "priority": "Medium",
+   "area": "Order point",
+   "skus": "SWR050-063",
+   "finding": "No order point; sales support 29 (max 58) EA.",
+   "action": "Set order point 29 and max 58 in IMU.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 29,
+   "priority": "Medium",
+   "area": "Order point",
+   "skus": "MOBA118",
+   "finding": "Order point 15 FT vs recommended 116 (max 174).",
+   "action": "Set order point 116 and max 174 in IMU.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 30,
+   "priority": "Medium",
+   "area": "No length SKU",
+   "skus": "40 profiles",
+   "finding": "Lengths not on the rack at the count got no SKU, so a delivery with them cannot be received by length. Missing even lengths (ft): L14P 10/14; L16P 10/14; L18P 10/14; L110P 10/14/16; L112P 10/14/16; L124P 10/14; MODY3275 14; MODY3357 12; MOC312 10/12/14; MOSCOOP35 10/12/14; MODY7714 8/10/12; MOEBG212 10/12/14; MODY263MDF 10/12/14; MCC412 10/12/14; MOSCOOP55 10/12/14/16; MOSCOOP7 8/10/12/14; L3434P 12/14/16; MODY7804 8/10/12; L546P 14/16; MODY341 8/12/14/16; L122P 12; MODY1570 8; MODY1870 10; MOAE4346B 8/10; MOAE4347 8/12/14; MOAE5306 8/10/16; MODY2061 8/10/12/14; MODY2065 8/12/16; MODY1601 12/16; MODY1670 10/12/14/16; MODY193 8/16; MODY2220 8/12/14; MODY2220B 8/10/16; MODY3201 12/14/16; MODY5275 14/16; MODY7522 8/10/12/14; MODY7705-35 14/16; MODY7605-35 8/14/16; MODY8075 8; MODY9175 10.",
+   "action": "Before receiving, check the vendor tally against the Random length sheet and add any missing length SKU (IMU add + MTL link, priced $/ft x length) first.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 31,
+   "priority": "Medium",
+   "area": "Receipt after count",
+   "skus": "L16P8",
+   "finding": "PO 67980 (12/09) received 84 pcs after the 11-30 count (and credit PO 67979 undid the bad 100 pc receipt).",
+   "action": "Expected QOH is count - sales + 84; Eagle showed 202 at 05:22.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 32,
+   "priority": "Medium",
+   "area": "Lead times",
+   "skus": "all vendors",
+   "finding": "reorder/config.json has no vendor lead times, so every vendor is planned at 1 week (HOLTB, GARLU, JRLUM, MILLE included).",
+   "action": "Purchasing to give the real delivery time per moulding vendor (minmax.vendor_lead_weeks); re-run this builder.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 33,
+   "priority": "Low",
+   "area": "Last Phys Inv",
+   "skus": "PCH1",
+   "finding": "Header Last Phys Inv is 12/16/2003; the count was 11/19/2026.",
+   "action": "Set the header Last Phys Inv to 11/19/2026 in IMU.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 34,
+   "priority": "Low",
+   "area": "Last Phys Inv",
+   "skus": "PCH118",
+   "finding": "Header Last Phys Inv is 03/10/2026; the count was 11/19/2026.",
+   "action": "Set the header Last Phys Inv to 11/19/2026 in IMU.",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 35,
+   "priority": "Low",
+   "area": "Last Phys Inv",
+   "skus": "MOSCOOP7",
+   "finding": "Header Last Phys Inv is 12/07/2026; the count was 12/02/2026.",
+   "action": "Set the header Last Phys Inv to 12/02/2026 in IMU.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 36,
+   "priority": "Low",
+   "area": "Last Phys Inv",
+   "skus": "L124P8, L124P12, L124P16",
+   "finding": "L124P lengths were set in IMU, not through PIP, so they have no Last Phys Inv.",
+   "action": "Set Last Phys Inv 12/01/2026 on each (or recount them through PIP).",
+   "status": "fixed",
+   "statusNote": "Fixed in Eagle 12/13 afternoon (live check)."
+  },
+  {
+   "id": 37,
+   "priority": "Low",
+   "area": "FLEX companions",
+   "skus": "MOAE1470F, MOAE4346BF, MOAE4347F, MOAE5306F, MODY1601F, MODY171F, MODY193F, MODY2061F, MODY2065F, MODY2220BF, MODY2220F, MODY341F, MODY7605-35F, MODY7705-35F, MODY8075F, MODY9175F",
+   "finding": "The FLEX (flexible moulding) twin of converted profiles carries negative on hand: MOAE1470F -88; MOAE4346BF -673; MOAE4347F -1,351; MOAE5306F -856; MODY1601F -268; MODY171F -1,945; MODY193F -310; MODY2061F -218; MODY2065F -22; MODY2220BF -905; MODY2220F -452; MODY341F -935; MODY7605-35F -481; MODY7705-35F -200; MODY8075F -334; MODY9175F -285.",
+   "action": "Count FLEX stock (bin FLEX) and post it, or zero and mark discontinued the ones not sold.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 38,
+   "priority": "Low",
+   "area": "Reorder holds",
+   "skus": "L110P, L112P, L124P, L14P, L16P, L18P, L3434P, MOAE4346B, MOC312, MODY1570, MODY1870, MODY2220, MODY3275, MODY3357, MODY7605-35, MODY7705-35, MODY7714, MOSCOOP35, MOSCOOP55, MOSCOOP7",
+   "finding": "reorder/data/minmax_holds.csv still holds these converted profiles ('fix the unit first' or 'merge duplicates first').",
+   "action": "Unit holds are fixed now (headers stock LF): remove them so the monthly min/max run includes the profiles.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 39,
+   "priority": "Low",
+   "area": "Length mix",
+   "skus": "L112P, MODY7714, MODY1601, MODY164, MODY1670, MODY3201, MODY5275, MODY8075, MODY9175",
+   "finding": "Most of the footage sits in one length: L112P 76% in 8 ft; MODY7714 73% in 14 ft; MODY1601 73% in 14 ft; MODY164 62% in 12 ft; MODY1670 61% in 11 ft; MODY3201 76% in 10 ft; MODY5275 74% in 8 ft; MODY8075 61% in 14 ft; MODY9175 61% in 14 ft.",
+   "action": "Fine where that length sells; otherwise ask the vendor for the other lengths in the split column on the next order.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 40,
+   "priority": "Low",
+   "area": "SKU naming",
+   "skus": "MODY7804-7",
+   "finding": "MODY7804-7 (BASE #7804 3/4 X 7) is a different product but reads like the 7 ft length of MODY7804.",
+   "action": "Rename to something without '-7' when convenient, or add a note on the shelf label.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 41,
+   "priority": "Low",
+   "area": "SKU naming",
+   "skus": "PCH1 / PCH118",
+   "finding": "Plain length SKUs make PCH118 (the 1-1/4\" pole) read like 'PCH1 18 ft', and PCH110 / PCH11810 are easy to swap.",
+   "action": "Keep shelf labels with the full description and the pole size in large type.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 42,
+   "priority": "Low",
+   "area": "SKU length",
+   "skus": "MODY7705-35-08",
+   "finding": "Casing length SKUs are 14 characters, the most the IMU SKU box takes.",
+   "action": "Use plain or shorter SKUs for any new profile whose base SKU is over 10 characters.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 43,
+   "priority": "Low",
+   "area": "Odd bin",
+   "skus": "MODY171",
+   "finding": "Bin M01LK does not follow the M + bay + row + slot pattern.",
+   "action": "Confirm the real bin and fix it.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 44,
+   "priority": "Info",
+   "area": "Negative QOH before",
+   "skus": "MOSCOOP7, L3434P, MODY7804, L546P, MODY341, MOAE4346B, MOAE4347, MODY2065, MODY7522, MODY7705-35, MODY7605-35",
+   "finding": "On hand was below zero before the count: MOSCOOP7 -928.0; L3434P -1,628.0; MODY7804 -535.0; L546P -1,071.0; MODY341 -6,249.5; MOAE4346B -5,872.0; MOAE4347 -797.0; MODY2065 -2,565.0; MODY7522 -1,112.0; MODY7705-35 -14,617.0; MODY7605-35 -21,313.5. Selling by the foot without receiving by the foot drove it negative for years; the count reset it.",
+   "action": "Nothing to fix now. Watch these for the first months: receive every delivery by length.",
+   "status": "open",
+   "statusNote": null
+  },
+  {
+   "id": 45,
+   "priority": "Info",
+   "area": "Old order point",
+   "skus": "MODY193",
+   "finding": "Before conversion the order point was 574 FT, more than twice the new max of 73 LF.",
+   "action": "No action (cleared); shows the old numbers were not tied to sales.",
+   "status": "open",
+   "statusNote": null
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "U1",
+   "priority": "High",
+   "area": "Order points by length",
+   "idea": "Put the per-length order points and maxes (Order points sheet) on the length SKUs in Eagle. Headers must keep a blank order point: they hold only committed footage.",
+   "owner": "Purchasing"
+  },
+  {
+   "id": "U2",
+   "priority": "High",
+   "area": "Low-stock report roll-up",
+   "idea": "Teach the reorder low-stock report to add up length pieces x length per header, so a profile shows as low in LF even when single lengths have no order point.",
+   "owner": "Claude (reorder repo)"
+  },
+  {
+   "id": "U3",
+   "priority": "High",
+   "area": "Receive by length every time",
+   "idea": "Every moulding receipt goes to the length SKUs with per-piece cost ($/ft x length). The 12/09 L16P8 receipt shows what goes wrong otherwise.",
+   "owner": "Receiving"
+  },
+  {
+   "id": "U4",
+   "priority": "Medium",
+   "area": "Minimum order by length",
+   "idea": "When buying, ask the vendor for the lengths in the split column; short odd lengths (6-9 ft) are cut-offs, do not buy them.",
+   "owner": "Purchasing"
+  },
+  {
+   "id": "U5",
+   "priority": "Medium",
+   "area": "Bin labels with length colors",
+   "idea": "Print one label per profile slot: SKU, description, and a row of the crayon colors for the lengths kept there (chart in the design spec).",
+   "owner": "Office"
+  },
+  {
+   "id": "U6",
+   "priority": "Medium",
+   "area": "Tablet counting app",
+   "idea": "The Tally app (Phase B, docs/superpowers/specs/2026-09-04-moulding-tally-design.md) has Count, Receive, Pick, Check and Variance screens already built; pilot Count for the cycle counts in this workbook.",
+   "owner": "Owner"
+  },
+  {
+   "id": "U7",
+   "priority": "Medium",
+   "area": "Cycle counts in Eagle",
+   "idea": "Post cycle counts through PIP, Selected Items Only, one SKU range per profile, zero first (PIP finalize adds to QOH).",
+   "owner": "Office"
+  },
+  {
+   "id": "U8",
+   "priority": "Medium",
+   "area": "Finish the sheets",
+   "idea": "Sheets 8 to 10 of 10 are still to come; the same conversion and this workbook's builder pick them up when their profiles and run files exist.",
+   "owner": "Claude"
+  },
+  {
+   "id": "U9",
+   "priority": "Low",
+   "area": "Crayon marking at receiving",
+   "idea": "Mark each stick end by length color when it is received; it makes the count and the pick a color match.",
+   "owner": "Yard"
+  },
+  {
+   "id": "U10",
+   "priority": "Low",
+   "area": "Clean length descriptions",
+   "idea": "Some length descriptions were cut short (e.g. 'COVE CROWN 1-1/16\" X 6\" P 6FT'). Shorten the base text so the length always fits after a full word.",
+   "owner": "Office"
+  }
+ ]
+}

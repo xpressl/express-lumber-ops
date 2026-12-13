@@ -25,6 +25,7 @@ import {
   ChevronRight,
   TreePine,
   Network,
+  Ruler,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -46,6 +47,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: "Delivery", href: "/delivery", icon: MapPin, section: "Field", permission: "delivery.view_routes" },
   { label: "Yard", href: "/yard", icon: Warehouse, section: "Field", permission: "yard.view_tasks" },
   { label: "Receiving", href: "/receiving", icon: PackageCheck, section: "Field", permission: "receiving.view" },
+  { label: "Moulding", href: "/moulding", icon: Ruler, section: "Field", permission: "yard.view_tasks" },
   // Finance
   { label: "Collections", href: "/collections", icon: DollarSign, section: "Finance", permission: "collections.view_aging" },
   { label: "Pricing", href: "/pricing", icon: Tag, section: "Finance", permission: "pricing.view_catalogue" },
@@ -79,7 +81,7 @@ export function AppSidebar({ collapsed = false, onToggle }: SidebarProps) {
       className={cn(
         "fixed left-0 top-0 z-40 h-screen bg-sidebar flex flex-col transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]",
         collapsed ? "w-[68px]" : "w-60",
-        "hidden md:flex",
+        "hidden md:flex print:hidden",
       )}
     >
       {/* Logo */}

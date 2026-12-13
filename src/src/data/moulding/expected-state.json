@@ -1,0 +1,2558 @@
+[
+ {
+  "sku": "PCH1",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH14",
+  "kind": "component",
+  "expected_qoh": 32.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH15",
+  "kind": "component",
+  "expected_qoh": 36.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH16",
+  "kind": "component",
+  "expected_qoh": 44.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH18",
+  "kind": "component",
+  "expected_qoh": 50.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH110",
+  "kind": "component",
+  "expected_qoh": 43.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH112",
+  "kind": "component",
+  "expected_qoh": 43.0,
+  "unit": "EA",
+  "bin": "YARD",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH118",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH1184",
+  "kind": "component",
+  "expected_qoh": 9.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH1185",
+  "kind": "component",
+  "expected_qoh": 42.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH1186",
+  "kind": "component",
+  "expected_qoh": 32.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH1188",
+  "kind": "component",
+  "expected_qoh": 30.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH11810",
+  "kind": "component",
+  "expected_qoh": 26.0,
+  "unit": "EA",
+  "bin": "BACK",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "PCH11812",
+  "kind": "component",
+  "expected_qoh": 57.0,
+  "unit": "EA",
+  "bin": "YARD",
+  "last_phys_date": "11/19/2026",
+  "source_batch": "pch"
+ },
+ {
+  "sku": "L14P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05E7",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L14P8",
+  "kind": "component",
+  "expected_qoh": 167.0,
+  "unit": "EA",
+  "bin": "M05E7",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L14P12",
+  "kind": "component",
+  "expected_qoh": 66.0,
+  "unit": "EA",
+  "bin": "M05E7",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L14P16",
+  "kind": "component",
+  "expected_qoh": 9.0,
+  "unit": "EA",
+  "bin": "M05E7",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L16P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M07F5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L16P8",
+  "kind": "component",
+  "expected_qoh": 124.0,
+  "unit": "EA",
+  "bin": "M07F5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L16P12",
+  "kind": "component",
+  "expected_qoh": 21.0,
+  "unit": "EA",
+  "bin": "M07F5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L18P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05F5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L18P8",
+  "kind": "component",
+  "expected_qoh": 51.0,
+  "unit": "EA",
+  "bin": "M05F5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L18P12",
+  "kind": "component",
+  "expected_qoh": 42.0,
+  "unit": "EA",
+  "bin": "M05F5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar"
+ },
+ {
+  "sku": "L110P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06E3",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L110P8",
+  "kind": "component",
+  "expected_qoh": 189.0,
+  "unit": "EA",
+  "bin": "M06E3",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L110P12",
+  "kind": "component",
+  "expected_qoh": 40.0,
+  "unit": "EA",
+  "bin": "M06E3",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L112P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06F1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L112P8",
+  "kind": "component",
+  "expected_qoh": 149.0,
+  "unit": "EA",
+  "bin": "M06F1",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L112P11",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M06F1",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L112P12",
+  "kind": "component",
+  "expected_qoh": 30.0,
+  "unit": "EA",
+  "bin": "M06F1",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "poplar2"
+ },
+ {
+  "sku": "L124P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M07J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "poplar3"
+ },
+ {
+  "sku": "L124P8",
+  "kind": "component",
+  "expected_qoh": 73.0,
+  "unit": "EA",
+  "bin": "M07J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "poplar3"
+ },
+ {
+  "sku": "L124P12",
+  "kind": "component",
+  "expected_qoh": 28.0,
+  "unit": "EA",
+  "bin": "M07J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "poplar3"
+ },
+ {
+  "sku": "L124P16",
+  "kind": "component",
+  "expected_qoh": 18.0,
+  "unit": "EA",
+  "bin": "M07J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "poplar3"
+ },
+ {
+  "sku": "MODY3275",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-07",
+  "kind": "component",
+  "expected_qoh": 8.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-08",
+  "kind": "component",
+  "expected_qoh": 251.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-09",
+  "kind": "component",
+  "expected_qoh": 48.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-10",
+  "kind": "component",
+  "expected_qoh": 144.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-12",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3275-16",
+  "kind": "component",
+  "expected_qoh": 69.0,
+  "unit": "EA",
+  "bin": "M06J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "mody3275"
+ },
+ {
+  "sku": "MODY3357",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02K5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY3357-08",
+  "kind": "component",
+  "expected_qoh": 59.0,
+  "unit": "EA",
+  "bin": "M02K5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY3357-09",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M02K5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY3357-10",
+  "kind": "component",
+  "expected_qoh": 65.0,
+  "unit": "EA",
+  "bin": "M02K5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY3357-14",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02K5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY3357-15",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M02K5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY3357-16",
+  "kind": "component",
+  "expected_qoh": 19.0,
+  "unit": "EA",
+  "bin": "M02K5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOC312",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02A5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOC312-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOC312-16",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M02A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOSCOOP35",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06A5",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOSCOOP35-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M06A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOSCOOP35-16",
+  "kind": "component",
+  "expected_qoh": 22.0,
+  "unit": "EA",
+  "bin": "M06A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY7714",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02J1",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY7714-06",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY7714-13",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY7714-14",
+  "kind": "component",
+  "expected_qoh": 16.0,
+  "unit": "EA",
+  "bin": "M02J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY7714-15",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY7714-16",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02J1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOEBG212",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02A1",
+  "last_phys_date": "11/30/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOEBG212-08",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M02A1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MOEBG212-16",
+  "kind": "component",
+  "expected_qoh": 52.0,
+  "unit": "EA",
+  "bin": "M02A1",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding4"
+ },
+ {
+  "sku": "MODY263MDF",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M07A7",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding1201"
+ },
+ {
+  "sku": "MODY263MDF-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M07A7",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding1201"
+ },
+ {
+  "sku": "MODY263MDF-16",
+  "kind": "component",
+  "expected_qoh": 20.0,
+  "unit": "EA",
+  "bin": "M07A7",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding1201"
+ },
+ {
+  "sku": "MCC412",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M01A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding1201"
+ },
+ {
+  "sku": "MCC412-08",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M01A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding1201"
+ },
+ {
+  "sku": "MCC412-16",
+  "kind": "component",
+  "expected_qoh": 52.0,
+  "unit": "EA",
+  "bin": "M01A5",
+  "last_phys_date": "12/01/2026",
+  "source_batch": "moulding1201"
+ },
+ {
+  "sku": "MOSCOOP55",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M07F7",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MOSCOOP55-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M07F7",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MOSCOOP7",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06A5",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MOSCOOP7-16",
+  "kind": "component",
+  "expected_qoh": 24.0,
+  "unit": "EA",
+  "bin": "M06A5",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-07",
+  "kind": "component",
+  "expected_qoh": 11.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-08",
+  "kind": "component",
+  "expected_qoh": 23.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-09",
+  "kind": "component",
+  "expected_qoh": 14.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-10",
+  "kind": "component",
+  "expected_qoh": 26.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-11",
+  "kind": "component",
+  "expected_qoh": 8.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-12",
+  "kind": "component",
+  "expected_qoh": 22.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-13",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-14",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-15",
+  "kind": "component",
+  "expected_qoh": 8.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "MODY171-16",
+  "kind": "component",
+  "expected_qoh": 14.0,
+  "unit": "EA",
+  "bin": "M01LK",
+  "last_phys_date": "12/02/2026",
+  "source_batch": "moulding1202"
+ },
+ {
+  "sku": "L3434P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04H1",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "L3434P8",
+  "kind": "component",
+  "expected_qoh": 60.0,
+  "unit": "EA",
+  "bin": "M04H1",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "L3434P10",
+  "kind": "component",
+  "expected_qoh": 100.0,
+  "unit": "EA",
+  "bin": "M04H1",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MODY7804",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06I6",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MODY7804-09",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M06I6",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MODY7804-13",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M06I6",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MODY7804-14",
+  "kind": "component",
+  "expected_qoh": 8.0,
+  "unit": "EA",
+  "bin": "M06I6",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MODY7804-15",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M06I6",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MODY7804-16",
+  "kind": "component",
+  "expected_qoh": 8.0,
+  "unit": "EA",
+  "bin": "M06I6",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "L546P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M06K5",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "L546P8",
+  "kind": "component",
+  "expected_qoh": 25.0,
+  "unit": "EA",
+  "bin": "M06K5",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "L546P10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M06K5",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "L546P12",
+  "kind": "component",
+  "expected_qoh": 25.0,
+  "unit": "EA",
+  "bin": "M06K5",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "MODY341",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04L1",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "MODY341-09",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04L1",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "MODY341-10",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M04L1",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moulding1206"
+ },
+ {
+  "sku": "L122P",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P6",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P7",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P8",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P10",
+  "kind": "component",
+  "expected_qoh": 51.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P13",
+  "kind": "component",
+  "expected_qoh": 19.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P14",
+  "kind": "component",
+  "expected_qoh": 14.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P15",
+  "kind": "component",
+  "expected_qoh": 30.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "L122P16",
+  "kind": "component",
+  "expected_qoh": 38.0,
+  "unit": "EA",
+  "bin": "M03K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570-10",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570-11",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570-12",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570-14",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570-15",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1570-16",
+  "kind": "component",
+  "expected_qoh": 17.0,
+  "unit": "EA",
+  "bin": "M04L3",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-08",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-11",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-12",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-13",
+  "kind": "component",
+  "expected_qoh": 9.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-14",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-15",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY1870-16",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M03K7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B-12",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B-13",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B-14",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B-15",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4346B-16",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04J7",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4347",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4347-10",
+  "kind": "component",
+  "expected_qoh": 33.0,
+  "unit": "EA",
+  "bin": "M02K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE4347-16",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M02K1",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE5306",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M03L4",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE5306-12",
+  "kind": "component",
+  "expected_qoh": 27.0,
+  "unit": "EA",
+  "bin": "M03L4",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE5306-13",
+  "kind": "component",
+  "expected_qoh": 9.0,
+  "unit": "EA",
+  "bin": "M03L4",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MOAE5306-14",
+  "kind": "component",
+  "expected_qoh": 15.0,
+  "unit": "EA",
+  "bin": "M03L4",
+  "last_phys_date": "12/07/2026",
+  "source_batch": "moulding1207"
+ },
+ {
+  "sku": "MODY2061",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02J5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY2061-11",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M02J5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY2061-16",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M02J5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY2065",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04I1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY2065-10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04I1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY2065-11",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M04I1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY2065-14",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04I1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601-09",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601-10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601-11",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1601-14",
+  "kind": "component",
+  "expected_qoh": 15.0,
+  "unit": "EA",
+  "bin": "M05K5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-07",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-09",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-11",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-12",
+  "kind": "component",
+  "expected_qoh": 42.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-13",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-14",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-15",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY164-16",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05L5",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-10",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-11",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-12",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-13",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-14",
+  "kind": "component",
+  "expected_qoh": 18.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-15",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1661-16",
+  "kind": "component",
+  "expected_qoh": 17.0,
+  "unit": "EA",
+  "bin": "M05J1",
+  "last_phys_date": "12/08/2026",
+  "source_batch": "moulding1209"
+ },
+ {
+  "sku": "MODY1670",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02I5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY1670-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02I5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY1670-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02I5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY1670-11",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02I5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-07",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-11",
+  "kind": "component",
+  "expected_qoh": 8.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-12",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-13",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-14",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY193-15",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M02K4",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M03I2",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220-10",
+  "kind": "component",
+  "expected_qoh": 21.0,
+  "unit": "EA",
+  "bin": "M03I2",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220-16",
+  "kind": "component",
+  "expected_qoh": 16.0,
+  "unit": "EA",
+  "bin": "M03I2",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220B",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05J3",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220B-11",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M05J3",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220B-12",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05J3",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220B-13",
+  "kind": "component",
+  "expected_qoh": 7.0,
+  "unit": "EA",
+  "bin": "M05J3",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY2220B-14",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05J3",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY3201",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04L5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY3201-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04L5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY3201-08",
+  "kind": "component",
+  "expected_qoh": 38.0,
+  "unit": "EA",
+  "bin": "M04L5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY3201-09",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M04L5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY3201-10",
+  "kind": "component",
+  "expected_qoh": 113.0,
+  "unit": "EA",
+  "bin": "M04L5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-09",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-12",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-13",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-14",
+  "kind": "component",
+  "expected_qoh": 13.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-15",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY364-16",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05M5",
+  "last_phys_date": "12/09/2026",
+  "source_batch": "moulding1209b"
+ },
+ {
+  "sku": "MODY5275",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-07",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-08",
+  "kind": "component",
+  "expected_qoh": 74.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-09",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-10",
+  "kind": "component",
+  "expected_qoh": 14.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-12",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-13",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY5275-15",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M03L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7522",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M03J4",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7522-15",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M03J4",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7522-16",
+  "kind": "component",
+  "expected_qoh": 7.0,
+  "unit": "EA",
+  "bin": "M03J4",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7705-35",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02K3",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7705-35-07",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02K3",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7705-35-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02K3",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7705-35-10",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M02K3",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7705-35-12",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M02K3",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7705-35-15",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02K3",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7605-35",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M02L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7605-35-10",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY7605-35-12",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M02L1",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-08",
+  "kind": "component",
+  "expected_qoh": 46.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-10",
+  "kind": "component",
+  "expected_qoh": 45.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-11",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-12",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-13",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-14",
+  "kind": "component",
+  "expected_qoh": 15.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-15",
+  "kind": "component",
+  "expected_qoh": 30.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9151-16",
+  "kind": "component",
+  "expected_qoh": 30.0,
+  "unit": "EA",
+  "bin": "M01L6",
+  "last_phys_date": "12/10/2026",
+  "source_batch": "moulding1210"
+ },
+ {
+  "sku": "MODY9155",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-06",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-07",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-08",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-09",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-10",
+  "kind": "component",
+  "expected_qoh": 56.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-12",
+  "kind": "component",
+  "expected_qoh": 27.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-13",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-14",
+  "kind": "component",
+  "expected_qoh": 40.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-15",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9155-16",
+  "kind": "component",
+  "expected_qoh": 16.0,
+  "unit": "EA",
+  "bin": "M04E6",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-09",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-10",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-11",
+  "kind": "component",
+  "expected_qoh": 10.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-12",
+  "kind": "component",
+  "expected_qoh": 15.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-13",
+  "kind": "component",
+  "expected_qoh": 4.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-14",
+  "kind": "component",
+  "expected_qoh": 70.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-15",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY8075-16",
+  "kind": "component",
+  "expected_qoh": 11.0,
+  "unit": "EA",
+  "bin": "M01J2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-11",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-12",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-13",
+  "kind": "component",
+  "expected_qoh": 20.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-14",
+  "kind": "component",
+  "expected_qoh": 55.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-15",
+  "kind": "component",
+  "expected_qoh": 5.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MODY9175-16",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M01J4",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "MOAE1470",
+  "kind": "header",
+  "expected_qoh": null,
+  "unit": "LF",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-08",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-10",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-11",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-12",
+  "kind": "component",
+  "expected_qoh": 12.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-13",
+  "kind": "component",
+  "expected_qoh": 3.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-14",
+  "kind": "component",
+  "expected_qoh": 1.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-15",
+  "kind": "component",
+  "expected_qoh": 2.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOAE1470-16",
+  "kind": "component",
+  "expected_qoh": 6.0,
+  "unit": "EA",
+  "bin": "M05L3",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "STR050-050",
+  "kind": "regular",
+  "expected_qoh": 116.0,
+  "unit": "EA",
+  "bin": "M05F2",
+  "last_phys_date": "12/03/2026",
+  "source_batch": "moulding1203"
+ },
+ {
+  "sku": "MOC2752",
+  "kind": "regular",
+  "expected_qoh": 69.0,
+  "unit": "EA",
+  "bin": "M07A1",
+  "last_phys_date": "12/06/2026",
+  "source_batch": "moc2752"
+ },
+ {
+  "sku": "MOEBG512",
+  "kind": "regular",
+  "expected_qoh": 1104.0,
+  "unit": "FT",
+  "bin": "M01E5",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "ST063",
+  "kind": "regular",
+  "expected_qoh": 57.0,
+  "unit": "EA",
+  "bin": "M05C2",
+  "last_phys_date": "12/11/2026",
+  "source_batch": "moulding1211"
+ },
+ {
+  "sku": "STR038-050",
+  "kind": "regular",
+  "expected_qoh": 0.0,
+  "unit": "EA",
+  "bin": "YARD",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "STR050-063",
+  "kind": "regular",
+  "expected_qoh": 205.0,
+  "unit": "EA",
+  "bin": "M01J5",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "SWR050-063",
+  "kind": "regular",
+  "expected_qoh": 95.0,
+  "unit": "EA",
+  "bin": "M05E2",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOBA118",
+  "kind": "regular",
+  "expected_qoh": 704.0,
+  "unit": "FT",
+  "bin": "M04F5",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ },
+ {
+  "sku": "MOC1116",
+  "kind": "regular",
+  "expected_qoh": 1360.0,
+  "unit": "LF",
+  "bin": "M04F1",
+  "last_phys_date": "12/13/2026",
+  "source_batch": "moulding1213"
+ }
+]

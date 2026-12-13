@@ -28,6 +28,7 @@ export default function DashboardLayout({
         className={cn(
           "flex flex-col min-h-screen transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]",
           sidebarCollapsed ? "md:ml-[68px]" : "md:ml-60",
+          "print:ml-0",
         )}
       >
         <Topbar
@@ -35,7 +36,7 @@ export default function DashboardLayout({
           onSidebarToggle={() => setSidebarCollapsed((prev) => !prev)}
         />
 
-        <main className="flex-1 p-4 md:p-6 lg:p-8 pb-20 md:pb-8">
+        <main className="flex-1 p-4 md:p-6 lg:p-8 pb-20 md:pb-8 print:p-0">
           <div className="animate-fade-up">
             {children}
           </div>

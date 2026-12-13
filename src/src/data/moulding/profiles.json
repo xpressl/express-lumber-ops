@@ -1,0 +1,6229 @@
+[
+ {
+  "sku": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "vendor": "MILLE",
+  "bin": "BACK",
+  "countDate": "11/19/2026",
+  "pieces": 248,
+  "lf": 1918,
+  "retailFt": 4.15,
+  "costFt": 2.55,
+  "stockCost": 4890.9,
+  "sales12Lf": 2581,
+  "avgMonthlyLf": 215.1,
+  "monthsOnHand": 8.9,
+  "abc": "B",
+  "eagleQohBefore": "942.0 LF",
+  "batch": "pch",
+  "notes": "Purchasing count of 11/19/26; lengths renamed to plain SKUs and 5 ft added the same day.",
+  "lengths": [
+   {
+    "lengthFt": 4,
+    "sku": "PCH14",
+    "description": "POLE CHROME 1\" 4FT",
+    "pieces": 32,
+    "lf": 128,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 16.6,
+    "costPc": 10.2,
+    "crayon": null
+   },
+   {
+    "lengthFt": 5,
+    "sku": "PCH15",
+    "description": "POLE CHROME 1\" 5FT",
+    "pieces": 36,
+    "lf": 180,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 20.75,
+    "costPc": 12.75,
+    "crayon": null
+   },
+   {
+    "lengthFt": 6,
+    "sku": "PCH16",
+    "description": "POLE CHROME 1\" 6FT",
+    "pieces": 44,
+    "lf": 264,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 24.9,
+    "costPc": 15.3,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "PCH18",
+    "description": "POLE CHROME 1\" 8FT",
+    "pieces": 50,
+    "lf": 400,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 33.2,
+    "costPc": 20.4,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "PCH110",
+    "description": "POLE CHROME 1\" 10FT",
+    "pieces": 43,
+    "lf": 430,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 41.5,
+    "costPc": 25.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "PCH112",
+    "description": "POLE CHROME 1\" 12FT",
+    "pieces": 43,
+    "lf": 516,
+    "countDate": "11/19/2026",
+    "bin": "YARD",
+    "retailPc": 49.8,
+    "costPc": 30.6,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 2581,
+   "avgMonthly": 215.1,
+   "peakMonth": "Mar 26",
+   "peakQty": 375,
+   "weeklyRate": 49.6,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 119,
+   "orderPoint": 169,
+   "max": 269,
+   "currentEagleOp": 182,
+   "opBefore": 182,
+   "onHandAtCount": 1918,
+   "onHandNow": 1595,
+   "monthsOnHand": 8.9,
+   "flags": [],
+   "action": "Reorder at 169 LF, order up to 269 LF.",
+   "splitMax": [
+    {
+     "length": 4,
+     "pieces": 6
+    },
+    {
+     "length": 5,
+     "pieces": 6
+    },
+    {
+     "length": 6,
+     "pieces": 6
+    },
+    {
+     "length": 8,
+     "pieces": 11
+    },
+    {
+     "length": 10,
+     "pieces": 6
+    },
+    {
+     "length": 12,
+     "pieces": 5
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 4,
+     "pieces": 4
+    },
+    {
+     "length": 5,
+     "pieces": 4
+    },
+    {
+     "length": 6,
+     "pieces": 4
+    },
+    {
+     "length": 8,
+     "pieces": 7
+    },
+    {
+     "length": 10,
+     "pieces": 4
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "vendor": "MILLE",
+  "bin": "BACK",
+  "countDate": "11/19/2026",
+  "pieces": 196,
+  "lf": 1622,
+  "retailFt": 4.95,
+  "costFt": 2.95,
+  "stockCost": 4784.9,
+  "sales12Lf": 3968,
+  "avgMonthlyLf": 330.7,
+  "monthsOnHand": 4.9,
+  "abc": "A",
+  "eagleQohBefore": "692.0 LF",
+  "batch": "pch",
+  "notes": "Purchasing count of 11/19/26; lengths renamed to plain SKUs and 5 ft added the same day.",
+  "lengths": [
+   {
+    "lengthFt": 4,
+    "sku": "PCH1184",
+    "description": "POLE CHROME 1 1/4\" 4FT",
+    "pieces": 9,
+    "lf": 36,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 19.8,
+    "costPc": 11.8,
+    "crayon": null
+   },
+   {
+    "lengthFt": 5,
+    "sku": "PCH1185",
+    "description": "POLE CHROME 1 1/4\" 5FT",
+    "pieces": 42,
+    "lf": 210,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 24.75,
+    "costPc": 14.75,
+    "crayon": null
+   },
+   {
+    "lengthFt": 6,
+    "sku": "PCH1186",
+    "description": "POLE CHROME 1 1/4\" 6FT",
+    "pieces": 32,
+    "lf": 192,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 29.7,
+    "costPc": 17.7,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "PCH1188",
+    "description": "POLE CHROME 1 1/4\" 8FT",
+    "pieces": 30,
+    "lf": 240,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 39.6,
+    "costPc": 23.6,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "PCH11810",
+    "description": "POLE CHROME 1 1/4\" 10FT",
+    "pieces": 26,
+    "lf": 260,
+    "countDate": "11/19/2026",
+    "bin": "BACK",
+    "retailPc": 49.5,
+    "costPc": 29.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "PCH11812",
+    "description": "POLE CHROME 1 1/4\" 12FT",
+    "pieces": 57,
+    "lf": 684,
+    "countDate": "11/19/2026",
+    "bin": "YARD",
+    "retailPc": 59.4,
+    "costPc": 35.4,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 3968,
+   "avgMonthly": 330.7,
+   "peakMonth": "Apr 26",
+   "peakQty": 1195,
+   "weeklyRate": 76.3,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 229,
+   "orderPoint": 306,
+   "max": 459,
+   "currentEagleOp": 183,
+   "opBefore": 183,
+   "onHandAtCount": 1622,
+   "onHandNow": 1493,
+   "monthsOnHand": 4.9,
+   "flags": [],
+   "action": "Reorder at 306 LF, order up to 459 LF.",
+   "splitMax": [
+    {
+     "length": 4,
+     "pieces": 5
+    },
+    {
+     "length": 5,
+     "pieces": 16
+    },
+    {
+     "length": 6,
+     "pieces": 8
+    },
+    {
+     "length": 8,
+     "pieces": 10
+    },
+    {
+     "length": 10,
+     "pieces": 6
+    },
+    {
+     "length": 12,
+     "pieces": 16
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 4,
+     "pieces": 4
+    },
+    {
+     "length": 5,
+     "pieces": 11
+    },
+    {
+     "length": 6,
+     "pieces": 5
+    },
+    {
+     "length": 8,
+     "pieces": 7
+    },
+    {
+     "length": 10,
+     "pieces": 4
+    },
+    {
+     "length": 12,
+     "pieces": 11
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "L14P",
+  "description": "1\" X 4\" POPLAR",
+  "vendor": null,
+  "bin": "M05E7",
+  "countDate": "11/30/2026",
+  "pieces": 242,
+  "lf": 2272,
+  "retailFt": 2.6,
+  "costFt": 1.25,
+  "stockCost": 2840,
+  "sales12Lf": 14110,
+  "avgMonthlyLf": 1175.8,
+  "monthsOnHand": 1.9,
+  "abc": "A",
+  "eagleQohBefore": "2,320.0 LF",
+  "batch": "poplar",
+  "notes": "Rack count 11-30-26 less ticket D48636; 16 ft of L16P and L18P counted 0 and deleted. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L14P8",
+    "description": "1\" X 4\" POPLAR 8FT",
+    "pieces": 167,
+    "lf": 1336,
+    "countDate": "11/30/2026",
+    "bin": "M05E7",
+    "retailPc": 20.8,
+    "costPc": 10,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L14P12",
+    "description": "1\" X 4\" POPLAR 12FT",
+    "pieces": 66,
+    "lf": 792,
+    "countDate": "11/30/2026",
+    "bin": "M05E7",
+    "retailPc": 31.2,
+    "costPc": 15,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "L14P16",
+    "description": "1\" X 4\" POPLAR 16FT",
+    "pieces": 9,
+    "lf": 144,
+    "countDate": "11/30/2026",
+    "bin": "M05E7",
+    "retailPc": 41.6,
+    "costPc": 20,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 14110,
+   "avgMonthly": 1175.8,
+   "peakMonth": "Dec 25",
+   "peakQty": 2302,
+   "weeklyRate": 271.3,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 814,
+   "orderPoint": 1086,
+   "max": 1629,
+   "currentEagleOp": 140,
+   "opBefore": 140,
+   "onHandAtCount": 2272,
+   "onHandNow": 2120,
+   "monthsOnHand": 1.9,
+   "flags": [],
+   "action": "Reorder at 1,086 LF, order up to 1,629 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 134
+    },
+    {
+     "length": 12,
+     "pieces": 40
+    },
+    {
+     "length": 16,
+     "pieces": 6
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 90
+    },
+    {
+     "length": 12,
+     "pieces": 27
+    },
+    {
+     "length": 16,
+     "pieces": 4
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "L16P",
+  "description": "1\" X 6\" POPLAR",
+  "vendor": "HOLTB",
+  "bin": "M07F5",
+  "countDate": "11/30/2026",
+  "pieces": 145,
+  "lf": 1244,
+  "retailFt": 3.49,
+  "costFt": 1.725,
+  "stockCost": 2145.9,
+  "sales12Lf": 15129,
+  "avgMonthlyLf": 1260.8,
+  "monthsOnHand": 1,
+  "abc": "A",
+  "eagleQohBefore": "1,280.0 LF",
+  "batch": "poplar",
+  "notes": "Rack count 11-30-26 less ticket D48636; 16 ft of L16P and L18P counted 0 and deleted.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L16P8",
+    "description": "1\" X 6\" POPLAR 8FT",
+    "pieces": 124,
+    "lf": 992,
+    "countDate": "11/30/2026",
+    "bin": "M07F5",
+    "retailPc": 27.92,
+    "costPc": 13.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L16P12",
+    "description": "1\" X 6\" POPLAR 12FT",
+    "pieces": 21,
+    "lf": 252,
+    "countDate": "11/30/2026",
+    "bin": "M07F5",
+    "retailPc": 41.88,
+    "costPc": 20.7,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 15129,
+   "avgMonthly": 1260.8,
+   "peakMonth": "Dec 25",
+   "peakQty": 2655,
+   "weeklyRate": 290.9,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 858,
+   "orderPoint": 1149,
+   "max": 1731,
+   "currentEagleOp": 402,
+   "opBefore": 402,
+   "onHandAtCount": 1244,
+   "onHandNow": 1868,
+   "monthsOnHand": 1,
+   "flags": [],
+   "action": "Reorder at 1,149 LF, order up to 1,731 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 178
+    },
+    {
+     "length": 12,
+     "pieces": 27
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 118
+    },
+    {
+     "length": 12,
+     "pieces": 18
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "L18P",
+  "description": "1\" X 8\" POPLAR",
+  "vendor": "HOLTB",
+  "bin": "M05F5",
+  "countDate": "11/30/2026",
+  "pieces": 93,
+  "lf": 912,
+  "retailFt": 4.99,
+  "costFt": 2.35,
+  "stockCost": 2143.2,
+  "sales12Lf": 7338,
+  "avgMonthlyLf": 611.5,
+  "monthsOnHand": 1.5,
+  "abc": "A",
+  "eagleQohBefore": "936.0 LF",
+  "batch": "poplar",
+  "notes": "Rack count 11-30-26 less ticket D48636; 16 ft of L16P and L18P counted 0 and deleted.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L18P8",
+    "description": "1\" X 8\" POPLAR 8FT",
+    "pieces": 51,
+    "lf": 408,
+    "countDate": "11/30/2026",
+    "bin": "M05F5",
+    "retailPc": 39.92,
+    "costPc": 18.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L18P12",
+    "description": "1\" X 8\" POPLAR 12FT",
+    "pieces": 42,
+    "lf": 504,
+    "countDate": "11/30/2026",
+    "bin": "M05F5",
+    "retailPc": 59.88,
+    "costPc": 28.2,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 7338,
+   "avgMonthly": 611.5,
+   "peakMonth": "Mar 26",
+   "peakQty": 1510,
+   "weeklyRate": 141.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 423,
+   "orderPoint": 565,
+   "max": 848,
+   "currentEagleOp": 279,
+   "opBefore": 279,
+   "onHandAtCount": 912,
+   "onHandNow": 912,
+   "monthsOnHand": 1.5,
+   "flags": [],
+   "action": "Reorder at 565 LF, order up to 848 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 48
+    },
+    {
+     "length": 12,
+     "pieces": 40
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 32
+    },
+    {
+     "length": 12,
+     "pieces": 27
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "L110P",
+  "description": "1\" X 10\" POPLAR",
+  "vendor": "HOLTB",
+  "bin": "M06E3",
+  "countDate": "11/30/2026",
+  "pieces": 229,
+  "lf": 1992,
+  "retailFt": 6.49,
+  "costFt": 3.13,
+  "stockCost": 6234.96,
+  "sales12Lf": 2926,
+  "avgMonthlyLf": 243.8,
+  "monthsOnHand": 8.2,
+  "abc": "A",
+  "eagleQohBefore": "2,320.0 FT",
+  "batch": "poplar2",
+  "notes": "Rack count 11-30-26; finalized 12/01 after zeroing (12/01 double count undone, commit 6231ef6).",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L110P8",
+    "description": "1\" X 10\" POPLAR 8FT",
+    "pieces": 189,
+    "lf": 1512,
+    "countDate": "11/30/2026",
+    "bin": "M06E3",
+    "retailPc": 51.92,
+    "costPc": 25.04,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L110P12",
+    "description": "1\" X 10\" POPLAR 12FT",
+    "pieces": 40,
+    "lf": 480,
+    "countDate": "11/30/2026",
+    "bin": "M06E3",
+    "retailPc": 77.88,
+    "costPc": 37.56,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 2926,
+   "avgMonthly": 243.8,
+   "peakMonth": "Jan 26",
+   "peakQty": 640,
+   "weeklyRate": 56.3,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 169,
+   "orderPoint": 226,
+   "max": 339,
+   "currentEagleOp": null,
+   "opBefore": 96,
+   "onHandAtCount": 1992,
+   "onHandNow": 1912,
+   "monthsOnHand": 8.2,
+   "flags": [],
+   "action": "Reorder at 226 LF, order up to 339 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 34
+    },
+    {
+     "length": 12,
+     "pieces": 7
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 23
+    },
+    {
+     "length": 12,
+     "pieces": 5
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "L112P",
+  "description": "1\" X 12\" POPLAR",
+  "vendor": "HOLTB",
+  "bin": "M06F1",
+  "countDate": "11/30/2026",
+  "pieces": 181,
+  "lf": 1574,
+  "retailFt": 7.8,
+  "costFt": 3.8,
+  "stockCost": 5981.2,
+  "sales12Lf": 4063,
+  "avgMonthlyLf": 338.6,
+  "monthsOnHand": 4.6,
+  "abc": "A",
+  "eagleQohBefore": "1,626.0 FT",
+  "batch": "poplar2",
+  "notes": "Rack count 11-30-26; finalized 12/01 after zeroing (12/01 double count undone, commit 6231ef6).",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L112P8",
+    "description": "1\" X 12\" POPLAR 8FT",
+    "pieces": 149,
+    "lf": 1192,
+    "countDate": "11/30/2026",
+    "bin": "M06F1",
+    "retailPc": 62.4,
+    "costPc": 30.4,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "L112P11",
+    "description": "1\" X 12\" POPLAR 11FT",
+    "pieces": 2,
+    "lf": 22,
+    "countDate": "11/30/2026",
+    "bin": "M06F1",
+    "retailPc": 85.8,
+    "costPc": 41.8,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L112P12",
+    "description": "1\" X 12\" POPLAR 12FT",
+    "pieces": 30,
+    "lf": 360,
+    "countDate": "11/30/2026",
+    "bin": "M06F1",
+    "retailPc": 93.6,
+    "costPc": 45.6,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 4063,
+   "avgMonthly": 338.6,
+   "peakMonth": "Nov 26",
+   "peakQty": 824,
+   "weeklyRate": 78.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 234,
+   "orderPoint": 313,
+   "max": 470,
+   "currentEagleOp": null,
+   "opBefore": 131,
+   "onHandAtCount": 1574,
+   "onHandNow": 1574,
+   "monthsOnHand": 4.6,
+   "flags": [],
+   "action": "Reorder at 313 LF, order up to 470 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 46
+    },
+    {
+     "length": 12,
+     "pieces": 10
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 31
+    },
+    {
+     "length": 12,
+     "pieces": 7
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 11 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "L124P",
+  "description": "1/2\" X 4\" POPLAR",
+  "vendor": "ALPIN",
+  "bin": "M07J1",
+  "countDate": "12/01/2026",
+  "pieces": 119,
+  "lf": 1208,
+  "retailFt": 2.7,
+  "costFt": 1.28,
+  "stockCost": 1546.24,
+  "sales12Lf": 5392,
+  "avgMonthlyLf": 449.3,
+  "monthsOnHand": 2.7,
+  "abc": "A",
+  "eagleQohBefore": "1,268.0 EA",
+  "batch": "poplar3",
+  "notes": "Rack count 11-30 less D48636, corrected to the 12-01 sheet (commits bec2e5e, c5f98c9); set in IMU, not PIP.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L124P8",
+    "description": "1/2\" X 4\" POPLAR 8FT",
+    "pieces": 73,
+    "lf": 584,
+    "countDate": "12/01/2026",
+    "bin": "M07J1",
+    "retailPc": 21.6,
+    "costPc": 10.24,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L124P12",
+    "description": "1/2\" X 4\" POPLAR 12FT",
+    "pieces": 28,
+    "lf": 336,
+    "countDate": "12/01/2026",
+    "bin": "M07J1",
+    "retailPc": 32.4,
+    "costPc": 15.36,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "L124P16",
+    "description": "1/2\" X 4\" POPLAR 16FT",
+    "pieces": 18,
+    "lf": 288,
+    "countDate": "12/01/2026",
+    "bin": "M07J1",
+    "retailPc": 43.2,
+    "costPc": 20.48,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 5392,
+   "avgMonthly": 449.3,
+   "peakMonth": "May 26",
+   "peakQty": 1376,
+   "weeklyRate": 103.7,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 311,
+   "orderPoint": 415,
+   "max": 519,
+   "currentEagleOp": null,
+   "opBefore": 123,
+   "onHandAtCount": 1208,
+   "onHandNow": 1208,
+   "monthsOnHand": 2.7,
+   "flags": [],
+   "action": "Reorder at 415 LF, order up to 519 LF. 12-month sales are net of returns (Oct 26 -132).",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 32
+    },
+    {
+     "length": 12,
+     "pieces": 13
+    },
+    {
+     "length": 16,
+     "pieces": 8
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 26
+    },
+    {
+     "length": 12,
+     "pieces": 10
+    },
+    {
+     "length": 16,
+     "pieces": 7
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M06J1",
+  "countDate": "12/01/2026",
+  "pieces": 531,
+  "lf": 5166,
+  "retailFt": 2.49,
+  "costFt": 1.1,
+  "stockCost": 5682.6,
+  "sales12Lf": 25377,
+  "avgMonthlyLf": 2114.8,
+  "monthsOnHand": 2.4,
+  "abc": "A",
+  "eagleQohBefore": "7,341.0 FT",
+  "batch": "mody3275",
+  "notes": "12-01-26 sheet; MTL fill % set (6:2 7:8 8:20 9:20 10:30 12:5 16:15).",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY3275-06",
+    "description": "CASING 3/4 X 2-3/4 PPLR 6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 14.94,
+    "costPc": 6.6,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 7,
+    "sku": "MODY3275-07",
+    "description": "CASING 3/4 X 2-3/4 PPLR 7FT",
+    "pieces": 8,
+    "lf": 56,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 17.43,
+    "costPc": 7.7,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY3275-08",
+    "description": "CASING 3/4 X 2-3/4 PPLR 8FT",
+    "pieces": 251,
+    "lf": 2008,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 19.92,
+    "costPc": 8.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY3275-09",
+    "description": "CASING 3/4 X 2-3/4 PPLR 9FT",
+    "pieces": 48,
+    "lf": 432,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 22.41,
+    "costPc": 9.9,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY3275-10",
+    "description": "CASING 3/4 X 2-3/4 PPLR 10FT",
+    "pieces": 144,
+    "lf": 1440,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 24.9,
+    "costPc": 11,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY3275-12",
+    "description": "CASING 3/4 X 2-3/4 PPLR 12FT",
+    "pieces": 10,
+    "lf": 120,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 29.88,
+    "costPc": 13.2,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY3275-16",
+    "description": "CASING 3/4 X 2-3/4 PPLR 16FT",
+    "pieces": 69,
+    "lf": 1104,
+    "countDate": "12/01/2026",
+    "bin": "M06J1",
+    "retailPc": 39.84,
+    "costPc": 17.6,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 12,
+   "sales12": 25377,
+   "avgMonthly": 2114.8,
+   "peakMonth": "Sep 26",
+   "peakQty": 6446,
+   "weeklyRate": 768.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 1836,
+   "orderPoint": 2605,
+   "max": 3374,
+   "currentEagleOp": null,
+   "opBefore": 1867,
+   "onHandAtCount": 5166,
+   "onHandNow": 4911,
+   "monthsOnHand": 2.4,
+   "flags": [],
+   "action": "Reorder at 2,605 LF, order up to 3,374 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 145
+    },
+    {
+     "length": 9,
+     "pieces": 54
+    },
+    {
+     "length": 10,
+     "pieces": 83
+    },
+    {
+     "length": 12,
+     "pieces": 23
+    },
+    {
+     "length": 16,
+     "pieces": 40
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 112
+    },
+    {
+     "length": 9,
+     "pieces": 42
+    },
+    {
+     "length": 10,
+     "pieces": 64
+    },
+    {
+     "length": 12,
+     "pieces": 18
+    },
+    {
+     "length": 16,
+     "pieces": 31
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6, 7 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M02K5",
+  "countDate": "11/30/2026",
+  "pieces": 152,
+  "lf": 1535,
+  "retailFt": 2.99,
+  "costFt": 1.45,
+  "stockCost": 2225.75,
+  "sales12Lf": 5458,
+  "avgMonthlyLf": 454.8,
+  "monthsOnHand": 3.4,
+  "abc": "A",
+  "eagleQohBefore": "1,535.0 FT",
+  "batch": "moulding4",
+  "notes": "11-30-26 sheet, finalized 12/01; MOEBG212-16 is 52 (order 348774 written after the count).",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY3357-08",
+    "description": "CASING 13/16 X 3-1/2 PPLR 8FT",
+    "pieces": 59,
+    "lf": 472,
+    "countDate": "11/30/2026",
+    "bin": "M02K5",
+    "retailPc": 23.92,
+    "costPc": 11.6,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY3357-09",
+    "description": "CASING 13/16 X 3-1/2 PPLR 9FT",
+    "pieces": 4,
+    "lf": 36,
+    "countDate": "11/30/2026",
+    "bin": "M02K5",
+    "retailPc": 26.91,
+    "costPc": 13.05,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY3357-10",
+    "description": "CASING 13/16 X 3-1/2 PPLR 10FT",
+    "pieces": 65,
+    "lf": 650,
+    "countDate": "11/30/2026",
+    "bin": "M02K5",
+    "retailPc": 29.9,
+    "costPc": 14.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY3357-14",
+    "description": "CASING 13/16 X 3-1/2 PPLR 14FT",
+    "pieces": 2,
+    "lf": 28,
+    "countDate": "11/30/2026",
+    "bin": "M02K5",
+    "retailPc": 41.86,
+    "costPc": 20.3,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY3357-15",
+    "description": "CASING 13/16 X 3-1/2 PPLR 15FT",
+    "pieces": 3,
+    "lf": 45,
+    "countDate": "11/30/2026",
+    "bin": "M02K5",
+    "retailPc": 44.85,
+    "costPc": 21.75,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY3357-16",
+    "description": "CASING 13/16 X 3-1/2 PPLR 16FT",
+    "pieces": 19,
+    "lf": 304,
+    "countDate": "11/30/2026",
+    "bin": "M02K5",
+    "retailPc": 47.84,
+    "costPc": 23.2,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "regular",
+   "monthsSold": 8,
+   "sales12": 5458,
+   "avgMonthly": 454.8,
+   "peakMonth": "Nov 26",
+   "peakQty": 2617,
+   "weeklyRate": 219.9,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 660,
+   "orderPoint": 880,
+   "max": 1100,
+   "currentEagleOp": null,
+   "opBefore": 138,
+   "onHandAtCount": 1535,
+   "onHandNow": 1535,
+   "monthsOnHand": 3.4,
+   "flags": [],
+   "action": "Reorder at 880 LF, order up to 1,100 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 46
+    },
+    {
+     "length": 10,
+     "pieces": 51
+    },
+    {
+     "length": 16,
+     "pieces": 15
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 37
+    },
+    {
+     "length": 10,
+     "pieces": 41
+    },
+    {
+     "length": 16,
+     "pieces": 12
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 9, 14, 15 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOC312",
+  "description": "CASING 3/4X3.5 PFJ - GROOVED 1/4",
+  "vendor": null,
+  "bin": "M02A5",
+  "countDate": "11/30/2026",
+  "pieces": 11,
+  "lf": 168,
+  "retailFt": 2.19,
+  "costFt": 0.7,
+  "stockCost": 117.6,
+  "sales12Lf": 14292,
+  "avgMonthlyLf": 1191,
+  "monthsOnHand": 0.1,
+  "abc": "A",
+  "eagleQohBefore": "168.0 EA",
+  "batch": "moulding4",
+  "notes": "11-30-26 sheet, finalized 12/01; MOEBG212-16 is 52 (order 348774 written after the count). No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MOC312-08",
+    "description": "CASING 3/4X3.5 PFJ - GROO 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "11/30/2026",
+    "bin": "M02A5",
+    "retailPc": 17.52,
+    "costPc": 5.6,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MOC312-16",
+    "description": "CASING 3/4X3.5 PFJ - GROO 16FT",
+    "pieces": 10,
+    "lf": 160,
+    "countDate": "11/30/2026",
+    "bin": "M02A5",
+    "retailPc": 35.04,
+    "costPc": 11.2,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "regular",
+   "monthsSold": 8,
+   "sales12": 14292,
+   "avgMonthly": 1191,
+   "peakMonth": "Jan 26",
+   "peakQty": 4067,
+   "weeklyRate": 274.8,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 825,
+   "orderPoint": 1100,
+   "max": 1650,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 168,
+   "onHandNow": 168,
+   "monthsOnHand": 0.1,
+   "flags": [
+    "Below order point now",
+    "Sales falling"
+   ],
+   "action": "Reorder at 1,100 LF, order up to 1,650 LF. Below the order point now (about 168 LF): order about 1,482 LF. Sales fell off: the last 3 months ran 27 LF/month against 1,191. At the recent rate the numbers are order point 25 / max 38; check whether another SKU took over before buying.",
+   "splitMax": [
+    {
+     "length": 16,
+     "pieces": 104
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 16,
+     "pieces": 69
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOSCOOP35",
+  "description": "CASING 13/16 X 3.5 PFJ",
+  "vendor": "GARLU",
+  "bin": "M06A5",
+  "countDate": "11/30/2026",
+  "pieces": 23,
+  "lf": 360,
+  "retailFt": 1.75,
+  "costFt": 0.82,
+  "stockCost": 295.2,
+  "sales12Lf": 8246,
+  "avgMonthlyLf": 687.2,
+  "monthsOnHand": 0.5,
+  "abc": "A",
+  "eagleQohBefore": "360.0 EA",
+  "batch": "moulding4",
+  "notes": "11-30-26 sheet, finalized 12/01; MOEBG212-16 is 52 (order 348774 written after the count).",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MOSCOOP35-08",
+    "description": "CASING 13/16 X 3.5 PFJ 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "11/30/2026",
+    "bin": "M06A5",
+    "retailPc": 14,
+    "costPc": 6.56,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MOSCOOP35-16",
+    "description": "CASING 13/16 X 3.5 PFJ 16FT",
+    "pieces": 22,
+    "lf": 352,
+    "countDate": "11/30/2026",
+    "bin": "M06A5",
+    "retailPc": 28,
+    "costPc": 13.12,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 8246,
+   "avgMonthly": 687.2,
+   "peakMonth": "Feb 26",
+   "peakQty": 1984,
+   "weeklyRate": 158.6,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 476,
+   "orderPoint": 635,
+   "max": 953,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 360,
+   "onHandNow": 360,
+   "monthsOnHand": 0.5,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 635 LF, order up to 953 LF. Below the order point now (about 360 LF): order about 593 LF.",
+   "splitMax": [
+    {
+     "length": 16,
+     "pieces": 60
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 16,
+     "pieces": 40
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY7714",
+  "description": "BASE 3/4 X 7 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M02J1",
+  "countDate": "11/30/2026",
+  "pieces": 23,
+  "lf": 308,
+  "retailFt": 4.99,
+  "costFt": 2.29,
+  "stockCost": 705.32,
+  "sales12Lf": 3176,
+  "avgMonthlyLf": 264.7,
+  "monthsOnHand": 1.2,
+  "abc": "A",
+  "eagleQohBefore": "308.0 FT",
+  "batch": "moulding4",
+  "notes": "11-30-26 sheet, finalized 12/01; MOEBG212-16 is 52 (order 348774 written after the count).",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY7714-06",
+    "description": "BASE 3/4 X 7 PPLR 6FT",
+    "pieces": 2,
+    "lf": 12,
+    "countDate": "11/30/2026",
+    "bin": "M02J1",
+    "retailPc": 29.94,
+    "costPc": 13.74,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY7714-13",
+    "description": "BASE 3/4 X 7 PPLR 13FT",
+    "pieces": 2,
+    "lf": 26,
+    "countDate": "11/30/2026",
+    "bin": "M02J1",
+    "retailPc": 64.87,
+    "costPc": 29.77,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY7714-14",
+    "description": "BASE 3/4 X 7 PPLR 14FT",
+    "pieces": 16,
+    "lf": 224,
+    "countDate": "11/30/2026",
+    "bin": "M02J1",
+    "retailPc": 69.86,
+    "costPc": 32.06,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY7714-15",
+    "description": "BASE 3/4 X 7 PPLR 15FT",
+    "pieces": 2,
+    "lf": 30,
+    "countDate": "11/30/2026",
+    "bin": "M02J1",
+    "retailPc": 74.85,
+    "costPc": 34.35,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY7714-16",
+    "description": "BASE 3/4 X 7 PPLR 16FT",
+    "pieces": 1,
+    "lf": 16,
+    "countDate": "11/30/2026",
+    "bin": "M02J1",
+    "retailPc": 79.84,
+    "costPc": 36.64,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 10,
+   "sales12": 3176,
+   "avgMonthly": 264.7,
+   "peakMonth": "Aug 26",
+   "peakQty": 1133,
+   "weeklyRate": 132.9,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 399,
+   "orderPoint": 532,
+   "max": 665,
+   "currentEagleOp": null,
+   "opBefore": 201,
+   "onHandAtCount": 308,
+   "onHandNow": 308,
+   "monthsOnHand": 1.2,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 532 LF, order up to 665 LF. Below the order point now (about 308 LF): order about 357 LF.",
+   "splitMax": [
+    {
+     "length": 13,
+     "pieces": 5
+    },
+    {
+     "length": 14,
+     "pieces": 36
+    },
+    {
+     "length": 15,
+     "pieces": 5
+    },
+    {
+     "length": 16,
+     "pieces": 3
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 13,
+     "pieces": 4
+    },
+    {
+     "length": 14,
+     "pieces": 29
+    },
+    {
+     "length": 15,
+     "pieces": 4
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOEBG212",
+  "description": "CASING 11/16 X 2-1/2 PFJ",
+  "vendor": null,
+  "bin": "M02A1",
+  "countDate": "11/30/2026",
+  "pieces": 55,
+  "lf": 856,
+  "retailFt": 1.29,
+  "costFt": 0.58,
+  "stockCost": 496.48,
+  "sales12Lf": 9232,
+  "avgMonthlyLf": 769.3,
+  "monthsOnHand": 1.1,
+  "abc": "A",
+  "eagleQohBefore": "1,048.0 FT",
+  "batch": "moulding4",
+  "notes": "11-30-26 sheet, finalized 12/01; MOEBG212-16 is 52 (order 348774 written after the count). No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MOEBG212-08",
+    "description": "CASING 11/16 X 2-1/2 PFJ 8FT",
+    "pieces": 3,
+    "lf": 24,
+    "countDate": "11/30/2026",
+    "bin": "M02A1",
+    "retailPc": 10.32,
+    "costPc": 4.64,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MOEBG212-16",
+    "description": "CASING 11/16 X 2-1/2 PFJ 16FT",
+    "pieces": 52,
+    "lf": 832,
+    "countDate": "11/30/2026",
+    "bin": "M02A1",
+    "retailPc": 20.64,
+    "costPc": 9.28,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 9232,
+   "avgMonthly": 769.3,
+   "peakMonth": "Oct 26",
+   "peakQty": 1936,
+   "weeklyRate": 296,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 888,
+   "orderPoint": 1184,
+   "max": 1776,
+   "currentEagleOp": null,
+   "opBefore": 772,
+   "onHandAtCount": 856,
+   "onHandNow": 856,
+   "monthsOnHand": 1.1,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 1,184 LF, order up to 1,776 LF. Below the order point now (about 856 LF): order about 920 LF.",
+   "splitMax": [
+    {
+     "length": 16,
+     "pieces": 111
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 16,
+     "pieces": 74
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY263MDF",
+  "description": "BASE 3/4 X 7 MDF",
+  "vendor": "JRLUM",
+  "bin": "M07A7",
+  "countDate": "12/01/2026",
+  "pieces": 21,
+  "lf": 328,
+  "retailFt": 2.99,
+  "costFt": 1.35,
+  "stockCost": 442.8,
+  "sales12Lf": 4448,
+  "avgMonthlyLf": 370.7,
+  "monthsOnHand": 0.9,
+  "abc": "A",
+  "eagleQohBefore": "328.0 LF",
+  "batch": "moulding1201",
+  "notes": "12-01-26 count.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY263MDF-08",
+    "description": "BASE 3/4 X 7 MDF 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/01/2026",
+    "bin": "M07A7",
+    "retailPc": 23.92,
+    "costPc": 10.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY263MDF-16",
+    "description": "BASE 3/4 X 7 MDF 16FT",
+    "pieces": 20,
+    "lf": 320,
+    "countDate": "12/01/2026",
+    "bin": "M07A7",
+    "retailPc": 47.84,
+    "costPc": 21.6,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 4448,
+   "avgMonthly": 370.7,
+   "peakMonth": "Mar 26",
+   "peakQty": 1384,
+   "weeklyRate": 85.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 257,
+   "orderPoint": 343,
+   "max": 515,
+   "currentEagleOp": null,
+   "opBefore": 88,
+   "onHandAtCount": 328,
+   "onHandNow": 328,
+   "monthsOnHand": 0.9,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 343 LF, order up to 515 LF. Below the order point now (about 328 LF): order about 187 LF.",
+   "splitMax": [
+    {
+     "length": 16,
+     "pieces": 33
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 16,
+     "pieces": 22
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MCC412",
+  "description": "CASING 11/16 X 4-1/2 PFJ",
+  "vendor": "GARLU",
+  "bin": "M01A5",
+  "countDate": "12/01/2026",
+  "pieces": 56,
+  "lf": 864,
+  "retailFt": 2.25,
+  "costFt": 1.25,
+  "stockCost": 1080,
+  "sales12Lf": 4280,
+  "avgMonthlyLf": 356.7,
+  "monthsOnHand": 2.4,
+  "abc": "B",
+  "eagleQohBefore": "1,040.0 FT",
+  "batch": "moulding1201",
+  "notes": "12-01-26 count.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MCC412-08",
+    "description": "CASING 11/16 X 4-1/2 PFJ 8FT",
+    "pieces": 4,
+    "lf": 32,
+    "countDate": "12/01/2026",
+    "bin": "M01A5",
+    "retailPc": 18,
+    "costPc": 10,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MCC412-16",
+    "description": "CASING 11/16 X 4-1/2 PFJ 16FT",
+    "pieces": 52,
+    "lf": 832,
+    "countDate": "12/01/2026",
+    "bin": "M01A5",
+    "retailPc": 36,
+    "costPc": 20,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 4280,
+   "avgMonthly": 356.7,
+   "peakMonth": "Oct 26",
+   "peakQty": 768,
+   "weeklyRate": 88.4,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 265,
+   "orderPoint": 354,
+   "max": 531,
+   "currentEagleOp": null,
+   "opBefore": 772,
+   "onHandAtCount": 864,
+   "onHandNow": 848,
+   "monthsOnHand": 2.4,
+   "flags": [],
+   "action": "Reorder at 354 LF, order up to 531 LF.",
+   "splitMax": [
+    {
+     "length": 16,
+     "pieces": 34
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 16,
+     "pieces": 23
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOSCOOP55",
+  "description": "BASE 11/16 X 5.5 PFJ",
+  "vendor": null,
+  "bin": "M07F7",
+  "countDate": "12/02/2026",
+  "pieces": 1,
+  "lf": 8,
+  "retailFt": 2.2,
+  "costFt": 1.026,
+  "stockCost": 8.21,
+  "sales12Lf": 2024,
+  "avgMonthlyLf": 168.7,
+  "monthsOnHand": 0,
+  "abc": "B",
+  "eagleQohBefore": "64.0 EA",
+  "batch": "moulding1202",
+  "notes": "12-02-26 sheet, about 10:15 am. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MOSCOOP55-08",
+    "description": "BASE 11/16 X 5.5 PFJ 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/02/2026",
+    "bin": "M07F7",
+    "retailPc": 17.6,
+    "costPc": 8.21,
+    "crayon": "Orange"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "steady",
+   "monthsSold": 10,
+   "sales12": 2024,
+   "avgMonthly": 168.7,
+   "peakMonth": "Sep 26",
+   "peakQty": 896,
+   "weeklyRate": 73.8,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 222,
+   "orderPoint": 296,
+   "max": 444,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 8,
+   "onHandNow": 8,
+   "monthsOnHand": 0,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 296 LF, order up to 444 LF. Below the order point now (about 8 LF): order about 436 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 56
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 37
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MOSCOOP7",
+  "description": "BASE 11/16 X 7 PFJ",
+  "vendor": "GARLU",
+  "bin": "M06A5",
+  "countDate": "12/02/2026",
+  "pieces": 24,
+  "lf": 384,
+  "retailFt": 2.9,
+  "costFt": 1.55,
+  "stockCost": 595.2,
+  "sales12Lf": 3080,
+  "avgMonthlyLf": 256.7,
+  "monthsOnHand": 1.5,
+  "abc": "B",
+  "eagleQohBefore": "-928.0 EA",
+  "batch": "moulding1202",
+  "notes": "12-02-26 sheet, about 10:15 am.",
+  "lengths": [
+   {
+    "lengthFt": 16,
+    "sku": "MOSCOOP7-16",
+    "description": "BASE 11/16 X 7 PFJ 16FT",
+    "pieces": 24,
+    "lf": 384,
+    "countDate": "12/02/2026",
+    "bin": "M06A5",
+    "retailPc": 46.4,
+    "costPc": 24.8,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 3080,
+   "avgMonthly": 256.7,
+   "peakMonth": "Mar 26",
+   "peakQty": 760,
+   "weeklyRate": 59.2,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 178,
+   "orderPoint": 237,
+   "max": 356,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 384,
+   "onHandNow": 384,
+   "monthsOnHand": 1.5,
+   "flags": [],
+   "action": "Reorder at 237 LF, order up to 356 LF.",
+   "splitMax": [
+    {
+     "length": 16,
+     "pieces": 23
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 16,
+     "pieces": 15
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "vendor": null,
+  "bin": "M01LK",
+  "countDate": "12/02/2026",
+  "pieces": 134,
+  "lf": 1450,
+  "retailFt": 1.29,
+  "costFt": 0.6,
+  "stockCost": 870,
+  "sales12Lf": 1915,
+  "avgMonthlyLf": 159.6,
+  "monthsOnHand": 9.1,
+  "abc": "C",
+  "eagleQohBefore": "1,078.0 FT",
+  "batch": "moulding1202",
+  "notes": "12-02-26 sheet, about 10:15 am. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 7,
+    "sku": "MODY171-07",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 7FT",
+    "pieces": 11,
+    "lf": 77,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 9.03,
+    "costPc": 4.2,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY171-08",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 8FT",
+    "pieces": 23,
+    "lf": 184,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 10.32,
+    "costPc": 4.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY171-09",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 9FT",
+    "pieces": 14,
+    "lf": 126,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 11.61,
+    "costPc": 5.4,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY171-10",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 10FT",
+    "pieces": 26,
+    "lf": 260,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 12.9,
+    "costPc": 6,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY171-11",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 11FT",
+    "pieces": 8,
+    "lf": 88,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 14.19,
+    "costPc": 6.6,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY171-12",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 12FT",
+    "pieces": 22,
+    "lf": 264,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 15.48,
+    "costPc": 7.2,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY171-13",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 13FT",
+    "pieces": 5,
+    "lf": 65,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 16.77,
+    "costPc": 7.8,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY171-14",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 14FT",
+    "pieces": 3,
+    "lf": 42,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 18.06,
+    "costPc": 8.4,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY171-15",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 15FT",
+    "pieces": 8,
+    "lf": 120,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 19.35,
+    "costPc": 9,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY171-16",
+    "description": "ASTRAGAL 7/16X1-1/8 POPLR 16FT",
+    "pieces": 14,
+    "lf": 224,
+    "countDate": "12/02/2026",
+    "bin": "M01LK",
+    "retailPc": 20.64,
+    "costPc": 9.6,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 8,
+   "sales12": 1915,
+   "avgMonthly": 159.6,
+   "peakMonth": "Nov 26",
+   "peakQty": 656,
+   "weeklyRate": 84.3,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 205,
+   "orderPoint": 290,
+   "max": 459,
+   "currentEagleOp": null,
+   "opBefore": 4,
+   "onHandAtCount": 1450,
+   "onHandNow": 1290,
+   "monthsOnHand": 9.1,
+   "flags": [],
+   "action": "Reorder at 290 LF, order up to 459 LF.",
+   "splitMax": [
+    {
+     "length": 7,
+     "pieces": 3
+    },
+    {
+     "length": 8,
+     "pieces": 6
+    },
+    {
+     "length": 9,
+     "pieces": 4
+    },
+    {
+     "length": 10,
+     "pieces": 7
+    },
+    {
+     "length": 11,
+     "pieces": 3
+    },
+    {
+     "length": 12,
+     "pieces": 12
+    },
+    {
+     "length": 15,
+     "pieces": 3
+    },
+    {
+     "length": 16,
+     "pieces": 7
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 7,
+     "pieces": 2
+    },
+    {
+     "length": 8,
+     "pieces": 4
+    },
+    {
+     "length": 9,
+     "pieces": 3
+    },
+    {
+     "length": 10,
+     "pieces": 5
+    },
+    {
+     "length": 11,
+     "pieces": 2
+    },
+    {
+     "length": 12,
+     "pieces": 8
+    },
+    {
+     "length": 15,
+     "pieces": 2
+    },
+    {
+     "length": 16,
+     "pieces": 5
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 13, 14 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "L3434P",
+  "description": "S4S 3/4 X 3/4 POPLAR",
+  "vendor": null,
+  "bin": "M04H1",
+  "countDate": "12/03/2026",
+  "pieces": 160,
+  "lf": 1480,
+  "retailFt": 1.1,
+  "costFt": 0.49,
+  "stockCost": 725.2,
+  "sales12Lf": 4586,
+  "avgMonthlyLf": 382.2,
+  "monthsOnHand": 3.9,
+  "abc": "B",
+  "eagleQohBefore": "-1,628.0 EA",
+  "batch": "moulding1203",
+  "notes": "12-03-26 sheet. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L3434P8",
+    "description": "S4S 3/4 X 3/4 POPLAR 8FT",
+    "pieces": 60,
+    "lf": 480,
+    "countDate": "12/03/2026",
+    "bin": "M04H1",
+    "retailPc": 8.8,
+    "costPc": 3.92,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "L3434P10",
+    "description": "S4S 3/4 X 3/4 POPLAR 10FT",
+    "pieces": 100,
+    "lf": 1000,
+    "countDate": "12/03/2026",
+    "bin": "M04H1",
+    "retailPc": 11,
+    "costPc": 4.9,
+    "crayon": "Red"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 9,
+   "sales12": 4586,
+   "avgMonthly": 382.2,
+   "peakMonth": "Apr 26",
+   "peakQty": 2873,
+   "weeklyRate": 88.2,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 265,
+   "orderPoint": 353,
+   "max": 530,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 1480,
+   "onHandNow": 1480,
+   "monthsOnHand": 3.9,
+   "flags": [],
+   "action": "Reorder at 353 LF, order up to 530 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 22
+    },
+    {
+     "length": 10,
+     "pieces": 36
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 15
+    },
+    {
+     "length": 10,
+     "pieces": 24
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY7804",
+  "description": "BASE 3/4 X 8 PPLR",
+  "vendor": null,
+  "bin": "M06I6",
+  "countDate": "12/03/2026",
+  "pieces": 23,
+  "lf": 331,
+  "retailFt": 6.5,
+  "costFt": 2.99,
+  "stockCost": 989.69,
+  "sales12Lf": 969,
+  "avgMonthlyLf": 80.8,
+  "monthsOnHand": 4.1,
+  "abc": "B",
+  "eagleQohBefore": "-535.0 FT",
+  "batch": "moulding1203",
+  "notes": "12-03-26 sheet. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 9,
+    "sku": "MODY7804-09",
+    "description": "BASE 3/4 X 8 PPLR 9FT",
+    "pieces": 2,
+    "lf": 18,
+    "countDate": "12/03/2026",
+    "bin": "M06I6",
+    "retailPc": 58.5,
+    "costPc": 26.91,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY7804-13",
+    "description": "BASE 3/4 X 8 PPLR 13FT",
+    "pieces": 1,
+    "lf": 13,
+    "countDate": "12/03/2026",
+    "bin": "M06I6",
+    "retailPc": 84.5,
+    "costPc": 38.87,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY7804-14",
+    "description": "BASE 3/4 X 8 PPLR 14FT",
+    "pieces": 8,
+    "lf": 112,
+    "countDate": "12/03/2026",
+    "bin": "M06I6",
+    "retailPc": 91,
+    "costPc": 41.86,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY7804-15",
+    "description": "BASE 3/4 X 8 PPLR 15FT",
+    "pieces": 4,
+    "lf": 60,
+    "countDate": "12/03/2026",
+    "bin": "M06I6",
+    "retailPc": 97.5,
+    "costPc": 44.85,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY7804-16",
+    "description": "BASE 3/4 X 8 PPLR 16FT",
+    "pieces": 8,
+    "lf": 128,
+    "countDate": "12/03/2026",
+    "bin": "M06I6",
+    "retailPc": 104,
+    "costPc": 47.84,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "steady",
+   "monthsSold": 10,
+   "sales12": 969,
+   "avgMonthly": 80.8,
+   "peakMonth": "Nov 26",
+   "peakQty": 541,
+   "weeklyRate": 60.2,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 157,
+   "orderPoint": 218,
+   "max": 339,
+   "currentEagleOp": null,
+   "opBefore": 104,
+   "onHandAtCount": 331,
+   "onHandNow": 331,
+   "monthsOnHand": 4.1,
+   "flags": [],
+   "action": "Reorder at 218 LF, order up to 339 LF.",
+   "splitMax": [
+    {
+     "length": 9,
+     "pieces": 3
+    },
+    {
+     "length": 14,
+     "pieces": 9
+    },
+    {
+     "length": 15,
+     "pieces": 5
+    },
+    {
+     "length": 16,
+     "pieces": 9
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 9,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 6
+    },
+    {
+     "length": 15,
+     "pieces": 3
+    },
+    {
+     "length": 16,
+     "pieces": 6
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 13 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "L546P",
+  "description": "LUMBER 5/4 X 6\" POPLAR",
+  "vendor": null,
+  "bin": "M06K5",
+  "countDate": "12/06/2026",
+  "pieces": 51,
+  "lf": 510,
+  "retailFt": 4.99,
+  "costFt": 2.31,
+  "stockCost": 1178.1,
+  "sales12Lf": 924,
+  "avgMonthlyLf": 77,
+  "monthsOnHand": 6.6,
+  "abc": "B",
+  "eagleQohBefore": "-1,071.0 FT",
+  "batch": "moulding1206",
+  "notes": "12-06-26 sheet; owner converted only MODY341 and L546P. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "L546P8",
+    "description": "LUMBER 5/4 X 6\" POPLAR 8FT",
+    "pieces": 25,
+    "lf": 200,
+    "countDate": "12/06/2026",
+    "bin": "M06K5",
+    "retailPc": 39.92,
+    "costPc": 18.48,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "L546P10",
+    "description": "LUMBER 5/4 X 6\" POPLAR 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/06/2026",
+    "bin": "M06K5",
+    "retailPc": 49.9,
+    "costPc": 23.1,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "L546P12",
+    "description": "LUMBER 5/4 X 6\" POPLAR 12FT",
+    "pieces": 25,
+    "lf": 300,
+    "countDate": "12/06/2026",
+    "bin": "M06K5",
+    "retailPc": 59.88,
+    "costPc": 27.72,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "steady",
+   "monthsSold": 10,
+   "sales12": 924,
+   "avgMonthly": 77,
+   "peakMonth": "Jun 26",
+   "peakQty": 236,
+   "weeklyRate": 17.8,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 53,
+   "orderPoint": 72,
+   "max": 108,
+   "currentEagleOp": null,
+   "opBefore": 10,
+   "onHandAtCount": 510,
+   "onHandNow": 510,
+   "monthsOnHand": 6.6,
+   "flags": [],
+   "action": "Reorder at 72 LF, order up to 108 LF. 12-month sales are net of returns (Nov 26 -4).",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 6
+    },
+    {
+     "length": 12,
+     "pieces": 6
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 4
+    },
+    {
+     "length": 12,
+     "pieces": 4
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 10 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY341",
+  "description": "CASING 1-1/16X3-5/8 PPLR",
+  "vendor": "JRLUM",
+  "bin": "M04L1",
+  "countDate": "12/06/2026",
+  "pieces": 7,
+  "lf": 69,
+  "retailFt": 3.75,
+  "costFt": 1.89,
+  "stockCost": 130.41,
+  "sales12Lf": 1345,
+  "avgMonthlyLf": 112.1,
+  "monthsOnHand": 0.6,
+  "abc": "B",
+  "eagleQohBefore": "-6,249.5 FT",
+  "batch": "moulding1206",
+  "notes": "12-06-26 sheet; owner converted only MODY341 and L546P.",
+  "lengths": [
+   {
+    "lengthFt": 9,
+    "sku": "MODY341-09",
+    "description": "CASING 1-1/16X3-5/8 PPLR 9FT",
+    "pieces": 1,
+    "lf": 9,
+    "countDate": "12/06/2026",
+    "bin": "M04L1",
+    "retailPc": 33.75,
+    "costPc": 17.01,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY341-10",
+    "description": "CASING 1-1/16X3-5/8 PPLR 10FT",
+    "pieces": 6,
+    "lf": 60,
+    "countDate": "12/06/2026",
+    "bin": "M04L1",
+    "retailPc": 37.5,
+    "costPc": 18.9,
+    "crayon": "Red"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 6,
+   "sales12": 1345,
+   "avgMonthly": 112.1,
+   "peakMonth": "Feb 26",
+   "peakQty": 456,
+   "weeklyRate": 25.9,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 78,
+   "orderPoint": 104,
+   "max": 156,
+   "currentEagleOp": null,
+   "opBefore": 304,
+   "onHandAtCount": 69,
+   "onHandNow": 69,
+   "monthsOnHand": 0.6,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 104 LF, order up to 156 LF. Below the order point now (about 69 LF): order about 87 LF.",
+   "splitMax": [
+    {
+     "length": 9,
+     "pieces": 3
+    },
+    {
+     "length": 10,
+     "pieces": 14
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 9,
+     "pieces": 2
+    },
+    {
+     "length": 10,
+     "pieces": 10
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "vendor": "ALPIN",
+  "bin": "M03K1",
+  "countDate": "12/07/2026",
+  "pieces": 157,
+  "lf": 2046,
+  "retailFt": 1.59,
+  "costFt": 0.71,
+  "stockCost": 1452.66,
+  "sales12Lf": 2732,
+  "avgMonthlyLf": 227.7,
+  "monthsOnHand": 9,
+  "abc": "B",
+  "eagleQohBefore": "210.0 FT",
+  "batch": "moulding1207",
+  "notes": "12-07-26 sheet (1 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "L122P6",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 9.54,
+    "costPc": 4.26,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 7,
+    "sku": "L122P7",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 7FT",
+    "pieces": 3,
+    "lf": 21,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 11.13,
+    "costPc": 4.97,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "L122P8",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 12.72,
+    "costPc": 5.68,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "L122P10",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 10FT",
+    "pieces": 51,
+    "lf": 510,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 15.9,
+    "costPc": 7.1,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "L122P13",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 13FT",
+    "pieces": 19,
+    "lf": 247,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 20.67,
+    "costPc": 9.23,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "L122P14",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 14FT",
+    "pieces": 14,
+    "lf": 196,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 22.26,
+    "costPc": 9.94,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "L122P15",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 15FT",
+    "pieces": 30,
+    "lf": 450,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 23.85,
+    "costPc": 10.65,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "L122P16",
+    "description": "S4S 1/2 X 1-1/2\" PPLR 16FT",
+    "pieces": 38,
+    "lf": 608,
+    "countDate": "12/07/2026",
+    "bin": "M03K1",
+    "retailPc": 25.44,
+    "costPc": 11.36,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 9,
+   "sales12": 2732,
+   "avgMonthly": 227.7,
+   "peakMonth": "May 26",
+   "peakQty": 1860,
+   "weeklyRate": 52.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 158,
+   "orderPoint": 211,
+   "max": 264,
+   "currentEagleOp": null,
+   "opBefore": 342,
+   "onHandAtCount": 2046,
+   "onHandNow": 2006,
+   "monthsOnHand": 9,
+   "flags": [
+    "Sales falling"
+   ],
+   "action": "Reorder at 211 LF, order up to 264 LF. Sales fell off: the last 3 months ran 0 LF/month against 228. At the recent rate the numbers are order point 1 / max 2; check whether another SKU took over before buying. 12-month sales are net of returns (Nov 26 -315).",
+   "splitMax": [
+    {
+     "length": 10,
+     "pieces": 8
+    },
+    {
+     "length": 13,
+     "pieces": 3
+    },
+    {
+     "length": 14,
+     "pieces": 2
+    },
+    {
+     "length": 15,
+     "pieces": 4
+    },
+    {
+     "length": 16,
+     "pieces": 5
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 10,
+     "pieces": 7
+    },
+    {
+     "length": 13,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 2
+    },
+    {
+     "length": 15,
+     "pieces": 3
+    },
+    {
+     "length": 16,
+     "pieces": 4
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6, 7, 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M04L3",
+  "countDate": "12/07/2026",
+  "pieces": 32,
+  "lf": 460,
+  "retailFt": 4.99,
+  "costFt": 2.99,
+  "stockCost": 1375.4,
+  "sales12Lf": 340,
+  "avgMonthlyLf": 28.3,
+  "monthsOnHand": 16.2,
+  "abc": "C",
+  "eagleQohBefore": "800.0 EA",
+  "batch": "moulding1207",
+  "notes": "12-07-26 sheet (1 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 10,
+    "sku": "MODY1570-10",
+    "description": "CROWN 1-1/16X6-1/2 PPLR 10FT",
+    "pieces": 2,
+    "lf": 20,
+    "countDate": "12/07/2026",
+    "bin": "M04L3",
+    "retailPc": 49.9,
+    "costPc": 29.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY1570-11",
+    "description": "CROWN 1-1/16X6-1/2 PPLR 11FT",
+    "pieces": 1,
+    "lf": 11,
+    "countDate": "12/07/2026",
+    "bin": "M04L3",
+    "retailPc": 54.89,
+    "costPc": 32.89,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY1570-12",
+    "description": "CROWN 1-1/16X6-1/2 PPLR 12FT",
+    "pieces": 6,
+    "lf": 72,
+    "countDate": "12/07/2026",
+    "bin": "M04L3",
+    "retailPc": 59.88,
+    "costPc": 35.88,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY1570-14",
+    "description": "CROWN 1-1/16X6-1/2 PPLR 14FT",
+    "pieces": 5,
+    "lf": 70,
+    "countDate": "12/07/2026",
+    "bin": "M04L3",
+    "retailPc": 69.86,
+    "costPc": 41.86,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY1570-15",
+    "description": "CROWN 1-1/16X6-1/2 PPLR 15FT",
+    "pieces": 1,
+    "lf": 15,
+    "countDate": "12/07/2026",
+    "bin": "M04L3",
+    "retailPc": 74.85,
+    "costPc": 44.85,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY1570-16",
+    "description": "CROWN 1-1/16X6-1/2 PPLR 16FT",
+    "pieces": 17,
+    "lf": 272,
+    "countDate": "12/07/2026",
+    "bin": "M04L3",
+    "retailPc": 79.84,
+    "costPc": 47.84,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 5,
+   "sales12": 340,
+   "avgMonthly": 28.3,
+   "peakMonth": "Jan 26",
+   "peakQty": 116,
+   "weeklyRate": 6.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 20,
+   "orderPoint": 27,
+   "max": 34,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 460,
+   "onHandNow": 460,
+   "monthsOnHand": 16.2,
+   "flags": [
+    "Overstocked (>12 months)"
+   ],
+   "action": "Reorder at 27 LF, order up to 34 LF. Overstocked: 16 months on hand, no buying until it falls below the order point.",
+   "splitMax": [
+    {
+     "length": 12,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 12,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 10, 11, 15 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "vendor": null,
+  "bin": "M03K7",
+  "countDate": "12/07/2026",
+  "pieces": 30,
+  "lf": 406,
+  "retailFt": 4.89,
+  "costFt": 2.96,
+  "stockCost": 1201.76,
+  "sales12Lf": 26,
+  "avgMonthlyLf": 2.2,
+  "monthsOnHand": 187.4,
+  "abc": "C",
+  "eagleQohBefore": "313.0 EA",
+  "batch": "moulding1207",
+  "notes": "12-07-26 sheet (1 of 10). No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY1870-08",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 8FT",
+    "pieces": 2,
+    "lf": 16,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 39.12,
+    "costPc": 23.68,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY1870-11",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 11FT",
+    "pieces": 2,
+    "lf": 22,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 53.79,
+    "costPc": 32.56,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY1870-12",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 12FT",
+    "pieces": 2,
+    "lf": 24,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 58.68,
+    "costPc": 35.52,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY1870-13",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 13FT",
+    "pieces": 9,
+    "lf": 117,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 63.57,
+    "costPc": 38.48,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY1870-14",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 14FT",
+    "pieces": 4,
+    "lf": 56,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 68.46,
+    "costPc": 41.44,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY1870-15",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 15FT",
+    "pieces": 5,
+    "lf": 75,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 73.35,
+    "costPc": 44.4,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY1870-16",
+    "description": "CROWN 7/8\" X 6-1/2\" PPLR 16FT",
+    "pieces": 6,
+    "lf": 96,
+    "countDate": "12/07/2026",
+    "bin": "M03K7",
+    "retailPc": 78.24,
+    "costPc": 47.36,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "C",
+   "pattern": "lumpy",
+   "monthsSold": 1,
+   "sales12": 26,
+   "avgMonthly": 2.2,
+   "peakMonth": "Sep 26",
+   "peakQty": 26,
+   "weeklyRate": 0.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": null,
+   "orderPoint": null,
+   "max": null,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 406,
+   "onHandNow": 406,
+   "monthsOnHand": 187.4,
+   "flags": [
+    "Low / lumpy sales",
+    "Overstocked (>12 months)"
+   ],
+   "action": "Sold in only 1 of 12 months: no order point. Buy against a customer order; keep at most one small bundle if the counter wants it on the rack. Overstocked: 187 months on hand, no buying until it falls below the order point.",
+   "splitMax": [],
+   "splitOp": [],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "vendor": null,
+  "bin": "M04J7",
+  "countDate": "12/07/2026",
+  "pieces": 14,
+  "lf": 184,
+  "retailFt": 4.99,
+  "costFt": 2.29,
+  "stockCost": 421.36,
+  "sales12Lf": 368,
+  "avgMonthlyLf": 30.7,
+  "monthsOnHand": 6,
+  "abc": "C",
+  "eagleQohBefore": "-5,872.0 FT",
+  "batch": "moulding1207",
+  "notes": "12-07-26 sheet (1 of 10). No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MOAE4346B-06",
+    "description": "BASE 3/4\" X 7\" PPLR 6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/07/2026",
+    "bin": "M04J7",
+    "retailPc": 29.94,
+    "costPc": 13.74,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MOAE4346B-12",
+    "description": "BASE 3/4\" X 7\" PPLR 12FT",
+    "pieces": 1,
+    "lf": 12,
+    "countDate": "12/07/2026",
+    "bin": "M04J7",
+    "retailPc": 59.88,
+    "costPc": 27.48,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MOAE4346B-13",
+    "description": "BASE 3/4\" X 7\" PPLR 13FT",
+    "pieces": 6,
+    "lf": 78,
+    "countDate": "12/07/2026",
+    "bin": "M04J7",
+    "retailPc": 64.87,
+    "costPc": 29.77,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MOAE4346B-14",
+    "description": "BASE 3/4\" X 7\" PPLR 14FT",
+    "pieces": 3,
+    "lf": 42,
+    "countDate": "12/07/2026",
+    "bin": "M04J7",
+    "retailPc": 69.86,
+    "costPc": 32.06,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MOAE4346B-15",
+    "description": "BASE 3/4\" X 7\" PPLR 15FT",
+    "pieces": 2,
+    "lf": 30,
+    "countDate": "12/07/2026",
+    "bin": "M04J7",
+    "retailPc": 74.85,
+    "costPc": 34.35,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MOAE4346B-16",
+    "description": "BASE 3/4\" X 7\" PPLR 16FT",
+    "pieces": 1,
+    "lf": 16,
+    "countDate": "12/07/2026",
+    "bin": "M04J7",
+    "retailPc": 79.84,
+    "costPc": 36.64,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 5,
+   "sales12": 368,
+   "avgMonthly": 30.7,
+   "peakMonth": "Mar 26",
+   "peakQty": 249,
+   "weeklyRate": 7.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 21,
+   "orderPoint": 29,
+   "max": 44,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 184,
+   "onHandNow": 184,
+   "monthsOnHand": 6,
+   "flags": [],
+   "action": "Reorder at 29 LF, order up to 44 LF.",
+   "splitMax": [
+    {
+     "length": 12,
+     "pieces": 1
+    },
+    {
+     "length": 13,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 1
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 12,
+     "pieces": 1
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 1
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOAE4347",
+  "description": "CASING 1-1/16X3-9/16 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M02K1",
+  "countDate": "12/07/2026",
+  "pieces": 37,
+  "lf": 394,
+  "retailFt": 3.69,
+  "costFt": 1.85,
+  "stockCost": 728.9,
+  "sales12Lf": 9693,
+  "avgMonthlyLf": 807.8,
+  "monthsOnHand": 0.5,
+  "abc": "A",
+  "eagleQohBefore": "-797.0 FT",
+  "batch": "moulding1207",
+  "notes": "12-07-26 sheet (1 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 10,
+    "sku": "MOAE4347-10",
+    "description": "CASING 1-1/16X3-9/16 PPLR 10FT",
+    "pieces": 33,
+    "lf": 330,
+    "countDate": "12/07/2026",
+    "bin": "M02K1",
+    "retailPc": 36.9,
+    "costPc": 18.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MOAE4347-16",
+    "description": "CASING 1-1/16X3-9/16 PPLR 16FT",
+    "pieces": 4,
+    "lf": 64,
+    "countDate": "12/07/2026",
+    "bin": "M02K1",
+    "retailPc": 59.04,
+    "costPc": 29.6,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 9693,
+   "avgMonthly": 807.8,
+   "peakMonth": "Feb 26",
+   "peakQty": 3282,
+   "weeklyRate": 186.4,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 559,
+   "orderPoint": 746,
+   "max": 933,
+   "currentEagleOp": null,
+   "opBefore": 195,
+   "onHandAtCount": 394,
+   "onHandNow": 394,
+   "monthsOnHand": 0.5,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 746 LF, order up to 933 LF. Below the order point now (about 394 LF): order about 539 LF.",
+   "splitMax": [
+    {
+     "length": 10,
+     "pieces": 79
+    },
+    {
+     "length": 16,
+     "pieces": 10
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 10,
+     "pieces": 63
+    },
+    {
+     "length": 16,
+     "pieces": 8
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MOAE5306",
+  "description": "CHAIR RAIL 1-1/16X3 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M03L4",
+  "countDate": "12/07/2026",
+  "pieces": 51,
+  "lf": 651,
+  "retailFt": 3.89,
+  "costFt": 1.45,
+  "stockCost": 943.95,
+  "sales12Lf": 1147,
+  "avgMonthlyLf": 95.6,
+  "monthsOnHand": 6.8,
+  "abc": "B",
+  "eagleQohBefore": "651.0 FT",
+  "batch": "moulding1207",
+  "notes": "12-07-26 sheet (1 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 12,
+    "sku": "MOAE5306-12",
+    "description": "CHAIR RAIL 1-1/16X3 PPLR 12FT",
+    "pieces": 27,
+    "lf": 324,
+    "countDate": "12/07/2026",
+    "bin": "M03L4",
+    "retailPc": 46.68,
+    "costPc": 17.4,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MOAE5306-13",
+    "description": "CHAIR RAIL 1-1/16X3 PPLR 13FT",
+    "pieces": 9,
+    "lf": 117,
+    "countDate": "12/07/2026",
+    "bin": "M03L4",
+    "retailPc": 50.57,
+    "costPc": 18.85,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MOAE5306-14",
+    "description": "CHAIR RAIL 1-1/16X3 PPLR 14FT",
+    "pieces": 15,
+    "lf": 210,
+    "countDate": "12/07/2026",
+    "bin": "M03L4",
+    "retailPc": 54.46,
+    "costPc": 20.3,
+    "crayon": "Green"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 9,
+   "sales12": 1147,
+   "avgMonthly": 95.6,
+   "peakMonth": "Mar 26",
+   "peakQty": 553,
+   "weeklyRate": 22.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 66,
+   "orderPoint": 89,
+   "max": 112,
+   "currentEagleOp": null,
+   "opBefore": 31,
+   "onHandAtCount": 651,
+   "onHandNow": 651,
+   "monthsOnHand": 6.8,
+   "flags": [
+    "Sales falling"
+   ],
+   "action": "Reorder at 89 LF, order up to 112 LF. Sales fell off: the last 3 months ran 16 LF/month against 96. At the recent rate the numbers are order point 15 / max 19; check whether another SKU took over before buying.",
+   "splitMax": [
+    {
+     "length": 12,
+     "pieces": 5
+    },
+    {
+     "length": 13,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 3
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 12,
+     "pieces": 4
+    },
+    {
+     "length": 13,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 3
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY2061",
+  "description": "CROWN 5-3/8\" POPALR",
+  "vendor": "ALPIN",
+  "bin": "M02J5",
+  "countDate": "12/08/2026",
+  "pieces": 15,
+  "lf": 215,
+  "retailFt": 5.75,
+  "costFt": 3.49,
+  "stockCost": 750.35,
+  "sales12Lf": 1853,
+  "avgMonthlyLf": 154.4,
+  "monthsOnHand": 1.4,
+  "abc": "B",
+  "eagleQohBefore": "58.0 FT",
+  "batch": "moulding1209",
+  "notes": "Sheet 3 of 10, dated 12/09 but counted and entered 12/08; MODY2061-16 added after.",
+  "lengths": [
+   {
+    "lengthFt": 11,
+    "sku": "MODY2061-11",
+    "description": "CROWN 5-3/8\" POPALR 11FT",
+    "pieces": 5,
+    "lf": 55,
+    "countDate": "12/08/2026",
+    "bin": "M02J5",
+    "retailPc": 63.25,
+    "costPc": 38.39,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY2061-16",
+    "description": "CROWN 5-3/8\" POPALR 16FT",
+    "pieces": 10,
+    "lf": 160,
+    "countDate": "12/08/2026",
+    "bin": "M02J5",
+    "retailPc": 92,
+    "costPc": 55.84,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "regular",
+   "monthsSold": 6,
+   "sales12": 1853,
+   "avgMonthly": 154.4,
+   "peakMonth": "Feb 26",
+   "peakQty": 817,
+   "weeklyRate": 35.6,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 107,
+   "orderPoint": 143,
+   "max": 179,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 215,
+   "onHandNow": 215,
+   "monthsOnHand": 1.4,
+   "flags": [],
+   "action": "Reorder at 143 LF, order up to 179 LF.",
+   "splitMax": [
+    {
+     "length": 11,
+     "pieces": 5
+    },
+    {
+     "length": 16,
+     "pieces": 9
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 11,
+     "pieces": 4
+    },
+    {
+     "length": 16,
+     "pieces": 7
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY2065",
+  "description": "CROWN 7-1/8\" MC2065 PPLR",
+  "vendor": null,
+  "bin": "M04I1",
+  "countDate": "12/08/2026",
+  "pieces": 5,
+  "lf": 57,
+  "retailFt": 10.75,
+  "costFt": 6.49,
+  "stockCost": 369.93,
+  "sales12Lf": 214,
+  "avgMonthlyLf": 17.8,
+  "monthsOnHand": 3.2,
+  "abc": "C",
+  "eagleQohBefore": "-2,565.0 FT",
+  "batch": "moulding1209",
+  "notes": "Sheet 3 of 10, dated 12/09 but counted and entered 12/08; MODY2061-16 added after. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 10,
+    "sku": "MODY2065-10",
+    "description": "CROWN 7-1/8\" MC2065 PPLR 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/08/2026",
+    "bin": "M04I1",
+    "retailPc": 107.5,
+    "costPc": 64.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY2065-11",
+    "description": "CROWN 7-1/8\" MC2065 PPLR 11FT",
+    "pieces": 3,
+    "lf": 33,
+    "countDate": "12/08/2026",
+    "bin": "M04I1",
+    "retailPc": 118.25,
+    "costPc": 71.39,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY2065-14",
+    "description": "CROWN 7-1/8\" MC2065 PPLR 14FT",
+    "pieces": 1,
+    "lf": 14,
+    "countDate": "12/08/2026",
+    "bin": "M04I1",
+    "retailPc": 150.5,
+    "costPc": 90.86,
+    "crayon": "Green"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "lumpy",
+   "monthsSold": 3,
+   "sales12": 214,
+   "avgMonthly": 17.8,
+   "peakMonth": "Feb 26",
+   "peakQty": 157,
+   "weeklyRate": 4.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": null,
+   "orderPoint": null,
+   "max": null,
+   "currentEagleOp": null,
+   "opBefore": 115,
+   "onHandAtCount": 57,
+   "onHandNow": 57,
+   "monthsOnHand": 3.2,
+   "flags": [
+    "Low / lumpy sales"
+   ],
+   "action": "Sold in only 3 of 12 months: no order point. Buy against a customer order; keep at most one small bundle if the counter wants it on the rack.",
+   "splitMax": [],
+   "splitOp": [],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "vendor": "ALPIN",
+  "bin": "M05K5",
+  "countDate": "12/08/2026",
+  "pieces": 23,
+  "lf": 287,
+  "retailFt": 5.59,
+  "costFt": 2.99,
+  "stockCost": 858.13,
+  "sales12Lf": 864,
+  "avgMonthlyLf": 72,
+  "monthsOnHand": 4,
+  "abc": "B",
+  "eagleQohBefore": "324.0 FT",
+  "batch": "moulding1209",
+  "notes": "Sheet 3 of 10, dated 12/09 but counted and entered 12/08; MODY2061-16 added after.",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY1601-06",
+    "description": "COVE CROWN 1-1/16\" X 6\" P 6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/08/2026",
+    "bin": "M05K5",
+    "retailPc": 33.54,
+    "costPc": 17.94,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY1601-08",
+    "description": "COVE CROWN 1-1/16\" X 6\" P 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/08/2026",
+    "bin": "M05K5",
+    "retailPc": 44.72,
+    "costPc": 23.92,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY1601-09",
+    "description": "COVE CROWN 1-1/16\" X 6\" P 9FT",
+    "pieces": 1,
+    "lf": 9,
+    "countDate": "12/08/2026",
+    "bin": "M05K5",
+    "retailPc": 50.31,
+    "costPc": 26.91,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY1601-10",
+    "description": "COVE CROWN 1-1/16\" X 6\" P 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/08/2026",
+    "bin": "M05K5",
+    "retailPc": 55.9,
+    "costPc": 29.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY1601-11",
+    "description": "COVE CROWN 1-1/16\" X 6\" P 11FT",
+    "pieces": 4,
+    "lf": 44,
+    "countDate": "12/08/2026",
+    "bin": "M05K5",
+    "retailPc": 61.49,
+    "costPc": 32.89,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY1601-14",
+    "description": "COVE CROWN 1-1/16\" X 6\" P 14FT",
+    "pieces": 15,
+    "lf": 210,
+    "countDate": "12/08/2026",
+    "bin": "M05K5",
+    "retailPc": 78.26,
+    "costPc": 41.86,
+    "crayon": "Green"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 6,
+   "sales12": 864,
+   "avgMonthly": 72,
+   "peakMonth": "May 26",
+   "peakQty": 330,
+   "weeklyRate": 16.6,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 50,
+   "orderPoint": 67,
+   "max": 84,
+   "currentEagleOp": null,
+   "opBefore": 37,
+   "onHandAtCount": 287,
+   "onHandNow": 287,
+   "monthsOnHand": 4,
+   "flags": [
+    "Sales falling"
+   ],
+   "action": "Reorder at 67 LF, order up to 84 LF. Sales fell off: the last 3 months ran 0 LF/month against 72. At the recent rate the numbers are order point 1 / max 2; check whether another SKU took over before buying.",
+   "splitMax": [
+    {
+     "length": 11,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 5
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 11,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 4
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6, 8, 9, 10 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "vendor": "ALPIN",
+  "bin": "M05L5",
+  "countDate": "12/08/2026",
+  "pieces": 68,
+  "lf": 818,
+  "retailFt": 2.99,
+  "costFt": 1.69,
+  "stockCost": 1382.42,
+  "sales12Lf": 288,
+  "avgMonthlyLf": 24,
+  "monthsOnHand": 34.1,
+  "abc": "C",
+  "eagleQohBefore": "818.0 FT",
+  "batch": "moulding1209",
+  "notes": "Sheet 3 of 10, dated 12/09 but counted and entered 12/08; MODY2061-16 added after.",
+  "lengths": [
+   {
+    "lengthFt": 7,
+    "sku": "MODY164-07",
+    "description": "CROWN COVE 3-1/4\" PPLR 7FT",
+    "pieces": 1,
+    "lf": 7,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 20.93,
+    "costPc": 11.83,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY164-08",
+    "description": "CROWN COVE 3-1/4\" PPLR 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 23.92,
+    "costPc": 13.52,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY164-09",
+    "description": "CROWN COVE 3-1/4\" PPLR 9FT",
+    "pieces": 1,
+    "lf": 9,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 26.91,
+    "costPc": 15.21,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY164-10",
+    "description": "CROWN COVE 3-1/4\" PPLR 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 29.9,
+    "costPc": 16.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY164-11",
+    "description": "CROWN COVE 3-1/4\" PPLR 11FT",
+    "pieces": 10,
+    "lf": 110,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 32.89,
+    "costPc": 18.59,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY164-12",
+    "description": "CROWN COVE 3-1/4\" PPLR 12FT",
+    "pieces": 42,
+    "lf": 504,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 35.88,
+    "costPc": 20.28,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY164-13",
+    "description": "CROWN COVE 3-1/4\" PPLR 13FT",
+    "pieces": 4,
+    "lf": 52,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 38.87,
+    "costPc": 21.97,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY164-14",
+    "description": "CROWN COVE 3-1/4\" PPLR 14FT",
+    "pieces": 4,
+    "lf": 56,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 41.86,
+    "costPc": 23.66,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY164-15",
+    "description": "CROWN COVE 3-1/4\" PPLR 15FT",
+    "pieces": 2,
+    "lf": 30,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 44.85,
+    "costPc": 25.35,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY164-16",
+    "description": "CROWN COVE 3-1/4\" PPLR 16FT",
+    "pieces": 2,
+    "lf": 32,
+    "countDate": "12/08/2026",
+    "bin": "M05L5",
+    "retailPc": 47.84,
+    "costPc": 27.04,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 6,
+   "sales12": 288,
+   "avgMonthly": 24,
+   "peakMonth": "Feb 26",
+   "peakQty": 85,
+   "weeklyRate": 5.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 17,
+   "orderPoint": 23,
+   "max": 29,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 818,
+   "onHandNow": 818,
+   "monthsOnHand": 34.1,
+   "flags": [
+    "Overstocked (>12 months)"
+   ],
+   "action": "Reorder at 23 LF, order up to 29 LF. Overstocked: 34 months on hand, no buying until it falls below the order point.",
+   "splitMax": [
+    {
+     "length": 11,
+     "pieces": 1
+    },
+    {
+     "length": 12,
+     "pieces": 2
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 11,
+     "pieces": 1
+    },
+    {
+     "length": 12,
+     "pieces": 2
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 7, 8, 9, 10, 15, 16 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "vendor": null,
+  "bin": "M05J1",
+  "countDate": "12/08/2026",
+  "pieces": 50,
+  "lf": 708,
+  "retailFt": 5.65,
+  "costFt": 3.19,
+  "stockCost": 2258.52,
+  "sales12Lf": 0,
+  "avgMonthlyLf": 0,
+  "monthsOnHand": null,
+  "abc": "C",
+  "eagleQohBefore": "565.0 FT",
+  "batch": "moulding1209",
+  "notes": "Sheet 3 of 10, dated 12/09 but counted and entered 12/08; MODY2061-16 added after. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY1661-08",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 45.2,
+    "costPc": 25.52,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY1661-10",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 10FT",
+    "pieces": 2,
+    "lf": 20,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 56.5,
+    "costPc": 31.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY1661-11",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 11FT",
+    "pieces": 3,
+    "lf": 33,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 62.15,
+    "costPc": 35.09,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY1661-12",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 12FT",
+    "pieces": 2,
+    "lf": 24,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 67.8,
+    "costPc": 38.28,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY1661-13",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 13FT",
+    "pieces": 3,
+    "lf": 39,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 73.45,
+    "costPc": 41.47,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY1661-14",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 14FT",
+    "pieces": 18,
+    "lf": 252,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 79.1,
+    "costPc": 44.66,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY1661-15",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 15FT",
+    "pieces": 4,
+    "lf": 60,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 84.75,
+    "costPc": 47.85,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY1661-16",
+    "description": "SOLID CROWN 1\" X 6\" PPLR 16FT",
+    "pieces": 17,
+    "lf": 272,
+    "countDate": "12/08/2026",
+    "bin": "M05J1",
+    "retailPc": 90.4,
+    "costPc": 51.04,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "N",
+   "pattern": "no_sales",
+   "monthsSold": 0,
+   "sales12": 0,
+   "avgMonthly": 0,
+   "peakMonth": "Nov 26",
+   "peakQty": 0,
+   "weeklyRate": 0,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": null,
+   "orderPoint": null,
+   "max": null,
+   "currentEagleOp": null,
+   "opBefore": 4,
+   "onHandAtCount": 708,
+   "onHandNow": 708,
+   "monthsOnHand": null,
+   "flags": [
+    "No sales"
+   ],
+   "action": "No sales in 12 months: do not reorder; sell down the 708 LF on hand, then consider dropping it.",
+   "splitMax": [],
+   "splitOp": [],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8, 10, 11, 12 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY1670",
+  "description": "CROWN COVE 1-1/4 X 7-3/4 POPLAR",
+  "vendor": null,
+  "bin": "M02I5",
+  "countDate": "12/09/2026",
+  "pieces": 4,
+  "lf": 36,
+  "retailFt": 8.95,
+  "costFt": 4.99,
+  "stockCost": 179.64,
+  "sales12Lf": 528,
+  "avgMonthlyLf": 44,
+  "monthsOnHand": 0.8,
+  "abc": "B",
+  "eagleQohBefore": "882.0 FT",
+  "batch": "moulding1209b",
+  "notes": "12-09-26 sheet (4 of 10). No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY1670-06",
+    "description": "CROWN COVE 1-1/4 X 7-3/4  6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/09/2026",
+    "bin": "M02I5",
+    "retailPc": 53.7,
+    "costPc": 29.94,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY1670-08",
+    "description": "CROWN COVE 1-1/4 X 7-3/4  8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/09/2026",
+    "bin": "M02I5",
+    "retailPc": 71.6,
+    "costPc": 39.92,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY1670-11",
+    "description": "CROWN COVE 1-1/4 X 7-3/4  11FT",
+    "pieces": 2,
+    "lf": 22,
+    "countDate": "12/09/2026",
+    "bin": "M02I5",
+    "retailPc": 98.45,
+    "costPc": 54.89,
+    "crayon": "Red + White"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "lumpy",
+   "monthsSold": 3,
+   "sales12": 528,
+   "avgMonthly": 44,
+   "peakMonth": "May 26",
+   "peakQty": 320,
+   "weeklyRate": 10.2,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": null,
+   "orderPoint": null,
+   "max": null,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 36,
+   "onHandNow": 36,
+   "monthsOnHand": 0.8,
+   "flags": [
+    "Low / lumpy sales"
+   ],
+   "action": "Sold in only 3 of 12 months: no order point. Buy against a customer order; keep at most one small bundle if the counter wants it on the rack.",
+   "splitMax": [],
+   "splitOp": [],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M02K4",
+  "countDate": "12/09/2026",
+  "pieces": 42,
+  "lf": 513,
+  "retailFt": 1.49,
+  "costFt": 0.79,
+  "stockCost": 405.27,
+  "sales12Lf": 745,
+  "avgMonthlyLf": 62.1,
+  "monthsOnHand": 8.3,
+  "abc": "C",
+  "eagleQohBefore": "634.0 FT",
+  "batch": "moulding1209b",
+  "notes": "12-09-26 sheet (4 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY193-06",
+    "description": "SOLID CROWN 11/16 X 1-3/4 6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 8.94,
+    "costPc": 4.74,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 7,
+    "sku": "MODY193-07",
+    "description": "SOLID CROWN 11/16 X 1-3/4 7FT",
+    "pieces": 5,
+    "lf": 35,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 10.43,
+    "costPc": 5.53,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY193-10",
+    "description": "SOLID CROWN 11/16 X 1-3/4 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 14.9,
+    "costPc": 7.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY193-11",
+    "description": "SOLID CROWN 11/16 X 1-3/4 11FT",
+    "pieces": 8,
+    "lf": 88,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 16.39,
+    "costPc": 8.69,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY193-12",
+    "description": "SOLID CROWN 11/16 X 1-3/4 12FT",
+    "pieces": 2,
+    "lf": 24,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 17.88,
+    "costPc": 9.48,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY193-13",
+    "description": "SOLID CROWN 11/16 X 1-3/4 13FT",
+    "pieces": 10,
+    "lf": 130,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 19.37,
+    "costPc": 10.27,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY193-14",
+    "description": "SOLID CROWN 11/16 X 1-3/4 14FT",
+    "pieces": 5,
+    "lf": 70,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 20.86,
+    "costPc": 11.06,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY193-15",
+    "description": "SOLID CROWN 11/16 X 1-3/4 15FT",
+    "pieces": 10,
+    "lf": 150,
+    "countDate": "12/09/2026",
+    "bin": "M02K4",
+    "retailPc": 22.35,
+    "costPc": 11.85,
+    "crayon": "Green + White"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 5,
+   "sales12": 745,
+   "avgMonthly": 62.1,
+   "peakMonth": "Apr 26",
+   "peakQty": 350,
+   "weeklyRate": 14.3,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 43,
+   "orderPoint": 58,
+   "max": 73,
+   "currentEagleOp": null,
+   "opBefore": 574,
+   "onHandAtCount": 513,
+   "onHandNow": 513,
+   "monthsOnHand": 8.3,
+   "flags": [],
+   "action": "Reorder at 58 LF, order up to 73 LF.",
+   "splitMax": [
+    {
+     "length": 7,
+     "pieces": 1
+    },
+    {
+     "length": 11,
+     "pieces": 2
+    },
+    {
+     "length": 13,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    },
+    {
+     "length": 15,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 7,
+     "pieces": 1
+    },
+    {
+     "length": 11,
+     "pieces": 1
+    },
+    {
+     "length": 13,
+     "pieces": 2
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    },
+    {
+     "length": 15,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6, 10, 12 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY2220",
+  "description": "CASING 13/16\" X 3-1/2\" PPLR",
+  "vendor": "ALPIN",
+  "bin": "M03I2",
+  "countDate": "12/09/2026",
+  "pieces": 37,
+  "lf": 466,
+  "retailFt": 2.99,
+  "costFt": 1.45,
+  "stockCost": 675.7,
+  "sales12Lf": 3856,
+  "avgMonthlyLf": 321.3,
+  "monthsOnHand": 1.5,
+  "abc": "A",
+  "eagleQohBefore": "536.0 FT",
+  "batch": "moulding1209b",
+  "notes": "12-09-26 sheet (4 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 10,
+    "sku": "MODY2220-10",
+    "description": "CASING 13/16\" X 3-1/2\" PP 10FT",
+    "pieces": 21,
+    "lf": 210,
+    "countDate": "12/09/2026",
+    "bin": "M03I2",
+    "retailPc": 29.9,
+    "costPc": 14.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY2220-16",
+    "description": "CASING 13/16\" X 3-1/2\" PP 16FT",
+    "pieces": 16,
+    "lf": 256,
+    "countDate": "12/09/2026",
+    "bin": "M03I2",
+    "retailPc": 47.84,
+    "costPc": 23.2,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "regular",
+   "monthsSold": 9,
+   "sales12": 3856,
+   "avgMonthly": 321.3,
+   "peakMonth": "Oct 26",
+   "peakQty": 1922,
+   "weeklyRate": 184.8,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 554,
+   "orderPoint": 740,
+   "max": 925,
+   "currentEagleOp": null,
+   "opBefore": 497,
+   "onHandAtCount": 466,
+   "onHandNow": 466,
+   "monthsOnHand": 1.5,
+   "flags": [
+    "Below order point now"
+   ],
+   "action": "Reorder at 740 LF, order up to 925 LF. Below the order point now (about 466 LF): order about 459 LF.",
+   "splitMax": [
+    {
+     "length": 10,
+     "pieces": 42
+    },
+    {
+     "length": 16,
+     "pieces": 32
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 10,
+     "pieces": 34
+    },
+    {
+     "length": 16,
+     "pieces": 26
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY2220B",
+  "description": "BASE #2220B 3/4 X 7 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M05J3",
+  "countDate": "12/09/2026",
+  "pieces": 17,
+  "lf": 207,
+  "retailFt": 4.99,
+  "costFt": 2.39,
+  "stockCost": 494.73,
+  "sales12Lf": 2325,
+  "avgMonthlyLf": 193.8,
+  "monthsOnHand": 1.1,
+  "abc": "A",
+  "eagleQohBefore": "241.0 FT",
+  "batch": "moulding1209b",
+  "notes": "12-09-26 sheet (4 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 11,
+    "sku": "MODY2220B-11",
+    "description": "BASE #2220B 3/4 X 7 PPLR 11FT",
+    "pieces": 6,
+    "lf": 66,
+    "countDate": "12/09/2026",
+    "bin": "M05J3",
+    "retailPc": 54.89,
+    "costPc": 26.29,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY2220B-12",
+    "description": "BASE #2220B 3/4 X 7 PPLR 12FT",
+    "pieces": 3,
+    "lf": 36,
+    "countDate": "12/09/2026",
+    "bin": "M05J3",
+    "retailPc": 59.88,
+    "costPc": 28.68,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY2220B-13",
+    "description": "BASE #2220B 3/4 X 7 PPLR 13FT",
+    "pieces": 7,
+    "lf": 91,
+    "countDate": "12/09/2026",
+    "bin": "M05J3",
+    "retailPc": 64.87,
+    "costPc": 31.07,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY2220B-14",
+    "description": "BASE #2220B 3/4 X 7 PPLR 14FT",
+    "pieces": 1,
+    "lf": 14,
+    "countDate": "12/09/2026",
+    "bin": "M05J3",
+    "retailPc": 69.86,
+    "costPc": 33.46,
+    "crayon": "Green"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 10,
+   "sales12": 2325,
+   "avgMonthly": 193.8,
+   "peakMonth": "Dec 25",
+   "peakQty": 715,
+   "weeklyRate": 44.7,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 134,
+   "orderPoint": 179,
+   "max": 224,
+   "currentEagleOp": null,
+   "opBefore": 205,
+   "onHandAtCount": 207,
+   "onHandNow": 207,
+   "monthsOnHand": 1.1,
+   "flags": [],
+   "action": "Reorder at 179 LF, order up to 224 LF. 12-month sales are net of returns (Apr 26 -91).",
+   "splitMax": [
+    {
+     "length": 11,
+     "pieces": 7
+    },
+    {
+     "length": 12,
+     "pieces": 4
+    },
+    {
+     "length": 13,
+     "pieces": 8
+    },
+    {
+     "length": 14,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 11,
+     "pieces": 6
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    },
+    {
+     "length": 13,
+     "pieces": 7
+    },
+    {
+     "length": 14,
+     "pieces": 1
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY3201",
+  "description": "CASING 3/4 X 2 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M04L5",
+  "countDate": "12/09/2026",
+  "pieces": 157,
+  "lf": 1485,
+  "retailFt": 1.65,
+  "costFt": 0.94,
+  "stockCost": 1395.9,
+  "sales12Lf": 11876,
+  "avgMonthlyLf": 989.7,
+  "monthsOnHand": 1.5,
+  "abc": "A",
+  "eagleQohBefore": "2,451.0 FT",
+  "batch": "moulding1209b",
+  "notes": "12-09-26 sheet (4 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY3201-06",
+    "description": "CASING 3/4 X 2 PPLR 6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/09/2026",
+    "bin": "M04L5",
+    "retailPc": 9.9,
+    "costPc": 5.64,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY3201-08",
+    "description": "CASING 3/4 X 2 PPLR 8FT",
+    "pieces": 38,
+    "lf": 304,
+    "countDate": "12/09/2026",
+    "bin": "M04L5",
+    "retailPc": 13.2,
+    "costPc": 7.52,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY3201-09",
+    "description": "CASING 3/4 X 2 PPLR 9FT",
+    "pieces": 5,
+    "lf": 45,
+    "countDate": "12/09/2026",
+    "bin": "M04L5",
+    "retailPc": 14.85,
+    "costPc": 8.46,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY3201-10",
+    "description": "CASING 3/4 X 2 PPLR 10FT",
+    "pieces": 113,
+    "lf": 1130,
+    "countDate": "12/09/2026",
+    "bin": "M04L5",
+    "retailPc": 16.5,
+    "costPc": 9.4,
+    "crayon": "Red"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "A",
+   "pattern": "steady",
+   "monthsSold": 11,
+   "sales12": 11876,
+   "avgMonthly": 989.7,
+   "peakMonth": "Mar 26",
+   "peakQty": 3778,
+   "weeklyRate": 228.4,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 685,
+   "orderPoint": 914,
+   "max": 1143,
+   "currentEagleOp": null,
+   "opBefore": 146,
+   "onHandAtCount": 1485,
+   "onHandNow": 1485,
+   "monthsOnHand": 1.5,
+   "flags": [],
+   "action": "Reorder at 914 LF, order up to 1,143 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 31
+    },
+    {
+     "length": 10,
+     "pieces": 91
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 25
+    },
+    {
+     "length": 10,
+     "pieces": 73
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6, 9 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "vendor": "ALPIN",
+  "bin": "M05M5",
+  "countDate": "12/09/2026",
+  "pieces": 27,
+  "lf": 365,
+  "retailFt": 3.39,
+  "costFt": 1.69,
+  "stockCost": 616.85,
+  "sales12Lf": 255,
+  "avgMonthlyLf": 21.2,
+  "monthsOnHand": 17.2,
+  "abc": "C",
+  "eagleQohBefore": "406.0 FT",
+  "batch": "moulding1209b",
+  "notes": "12-09-26 sheet (4 of 10).",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY364-08",
+    "description": "CROWN #364 4-1/2\" PPLR 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 27.12,
+    "costPc": 13.52,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY364-09",
+    "description": "CROWN #364 4-1/2\" PPLR 9FT",
+    "pieces": 1,
+    "lf": 9,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 30.51,
+    "costPc": 15.21,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY364-10",
+    "description": "CROWN #364 4-1/2\" PPLR 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 33.9,
+    "costPc": 16.9,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY364-12",
+    "description": "CROWN #364 4-1/2\" PPLR 12FT",
+    "pieces": 2,
+    "lf": 24,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 40.68,
+    "costPc": 20.28,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY364-13",
+    "description": "CROWN #364 4-1/2\" PPLR 13FT",
+    "pieces": 3,
+    "lf": 39,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 44.07,
+    "costPc": 21.97,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY364-14",
+    "description": "CROWN #364 4-1/2\" PPLR 14FT",
+    "pieces": 13,
+    "lf": 182,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 47.46,
+    "costPc": 23.66,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY364-15",
+    "description": "CROWN #364 4-1/2\" PPLR 15FT",
+    "pieces": 3,
+    "lf": 45,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 50.85,
+    "costPc": 25.35,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY364-16",
+    "description": "CROWN #364 4-1/2\" PPLR 16FT",
+    "pieces": 3,
+    "lf": 48,
+    "countDate": "12/09/2026",
+    "bin": "M05M5",
+    "retailPc": 54.24,
+    "costPc": 27.04,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 4,
+   "sales12": 255,
+   "avgMonthly": 21.2,
+   "peakMonth": "Nov 26",
+   "peakQty": 96,
+   "weeklyRate": 7.8,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 24,
+   "orderPoint": 32,
+   "max": 40,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 365,
+   "onHandNow": 365,
+   "monthsOnHand": 17.2,
+   "flags": [
+    "Overstocked (>12 months)"
+   ],
+   "action": "Reorder at 32 LF, order up to 40 LF. Overstocked: 17 months on hand, no buying until it falls below the order point.",
+   "splitMax": [
+    {
+     "length": 12,
+     "pieces": 1
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 2
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 1
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 12,
+     "pieces": 1
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 14,
+     "pieces": 2
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 1
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8, 9, 10 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M03L1",
+  "countDate": "12/10/2026",
+  "pieces": 95,
+  "lf": 802,
+  "retailFt": 2.69,
+  "costFt": 1.35,
+  "stockCost": 1082.7,
+  "sales12Lf": 877,
+  "avgMonthlyLf": 73.1,
+  "monthsOnHand": 11,
+  "abc": "C",
+  "eagleQohBefore": "776.0 FT",
+  "batch": "moulding1210",
+  "notes": "12-10-26 sheet.",
+  "lengths": [
+   {
+    "lengthFt": 7,
+    "sku": "MODY5275-07",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 7FT",
+    "pieces": 3,
+    "lf": 21,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 18.83,
+    "costPc": 9.45,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY5275-08",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 8FT",
+    "pieces": 74,
+    "lf": 592,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 21.52,
+    "costPc": 10.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY5275-09",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 9FT",
+    "pieces": 1,
+    "lf": 9,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 24.21,
+    "costPc": 12.15,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY5275-10",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 10FT",
+    "pieces": 14,
+    "lf": 140,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 26.9,
+    "costPc": 13.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY5275-12",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 12FT",
+    "pieces": 1,
+    "lf": 12,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 32.28,
+    "costPc": 16.2,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY5275-13",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 13FT",
+    "pieces": 1,
+    "lf": 13,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 34.97,
+    "costPc": 17.55,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY5275-15",
+    "description": "CHAIR RAIL 3/4 X 2-3/4 PP 15FT",
+    "pieces": 1,
+    "lf": 15,
+    "countDate": "12/10/2026",
+    "bin": "M03L1",
+    "retailPc": 40.35,
+    "costPc": 20.25,
+    "crayon": "Green + White"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 8,
+   "sales12": 877,
+   "avgMonthly": 73.1,
+   "peakMonth": "Aug 26",
+   "peakQty": 340,
+   "weeklyRate": 16.9,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 51,
+   "orderPoint": 68,
+   "max": 85,
+   "currentEagleOp": null,
+   "opBefore": 44,
+   "onHandAtCount": 802,
+   "onHandNow": 802,
+   "monthsOnHand": 11,
+   "flags": [],
+   "action": "Reorder at 68 LF, order up to 85 LF.",
+   "splitMax": [
+    {
+     "length": 8,
+     "pieces": 9
+    },
+    {
+     "length": 10,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 8,
+     "pieces": 7
+    },
+    {
+     "length": 10,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 7, 9, 12, 13, 15 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY7522",
+  "description": "BASE 5/8\" X 5-1/4\" PPLR #7522",
+  "vendor": null,
+  "bin": "M03J4",
+  "countDate": "12/10/2026",
+  "pieces": 11,
+  "lf": 172,
+  "retailFt": 3.49,
+  "costFt": 1.89,
+  "stockCost": 325.08,
+  "sales12Lf": 32,
+  "avgMonthlyLf": 2.7,
+  "monthsOnHand": 64.5,
+  "abc": "C",
+  "eagleQohBefore": "-1,112.0 FT",
+  "batch": "moulding1210",
+  "notes": "12-10-26 sheet. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 15,
+    "sku": "MODY7522-15",
+    "description": "BASE 5/8\" X 5-1/4\" PPLR # 15FT",
+    "pieces": 4,
+    "lf": 60,
+    "countDate": "12/10/2026",
+    "bin": "M03J4",
+    "retailPc": 52.35,
+    "costPc": 28.35,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY7522-16",
+    "description": "BASE 5/8\" X 5-1/4\" PPLR # 16FT",
+    "pieces": 7,
+    "lf": 112,
+    "countDate": "12/10/2026",
+    "bin": "M03J4",
+    "retailPc": 55.84,
+    "costPc": 30.24,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "C",
+   "pattern": "lumpy",
+   "monthsSold": 3,
+   "sales12": 32,
+   "avgMonthly": 2.7,
+   "peakMonth": "Feb 26",
+   "peakQty": 16,
+   "weeklyRate": 0.6,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": null,
+   "orderPoint": null,
+   "max": null,
+   "currentEagleOp": null,
+   "opBefore": 2,
+   "onHandAtCount": 172,
+   "onHandNow": 172,
+   "monthsOnHand": 64.5,
+   "flags": [
+    "Low / lumpy sales",
+    "Overstocked (>12 months)"
+   ],
+   "action": "Sold in only 3 of 12 months: no order point. Buy against a customer order; keep at most one small bundle if the counter wants it on the rack. Overstocked: 64 months on hand, no buying until it falls below the order point.",
+   "splitMax": [],
+   "splitOp": [],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY7705-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "vendor": null,
+  "bin": "M02K3",
+  "countDate": "12/10/2026",
+  "pieces": 8,
+  "lf": 86,
+  "retailFt": 3.69,
+  "costFt": 1.85,
+  "stockCost": 159.1,
+  "sales12Lf": 787,
+  "avgMonthlyLf": 65.6,
+  "monthsOnHand": 1.3,
+  "abc": "C",
+  "eagleQohBefore": "-14,617.0 FT",
+  "batch": "moulding1210",
+  "notes": "12-10-26 sheet. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 7,
+    "sku": "MODY7705-35-07",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 7FT",
+    "pieces": 1,
+    "lf": 7,
+    "countDate": "12/10/2026",
+    "bin": "M02K3",
+    "retailPc": 25.83,
+    "costPc": 12.95,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY7705-35-08",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/10/2026",
+    "bin": "M02K3",
+    "retailPc": 29.52,
+    "costPc": 14.8,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY7705-35-10",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 10FT",
+    "pieces": 2,
+    "lf": 20,
+    "countDate": "12/10/2026",
+    "bin": "M02K3",
+    "retailPc": 36.9,
+    "costPc": 18.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY7705-35-12",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 12FT",
+    "pieces": 3,
+    "lf": 36,
+    "countDate": "12/10/2026",
+    "bin": "M02K3",
+    "retailPc": 44.28,
+    "costPc": 22.2,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY7705-35-15",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 15FT",
+    "pieces": 1,
+    "lf": 15,
+    "countDate": "12/10/2026",
+    "bin": "M02K3",
+    "retailPc": 55.35,
+    "costPc": 27.75,
+    "crayon": "Green + White"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 6,
+   "sales12": 787,
+   "avgMonthly": 65.6,
+   "peakMonth": "Jun 26",
+   "peakQty": 249,
+   "weeklyRate": 15.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 45,
+   "orderPoint": 61,
+   "max": 92,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 86,
+   "onHandNow": 86,
+   "monthsOnHand": 1.3,
+   "flags": [],
+   "action": "Reorder at 61 LF, order up to 92 LF.",
+   "splitMax": [
+    {
+     "length": 7,
+     "pieces": 2
+    },
+    {
+     "length": 8,
+     "pieces": 2
+    },
+    {
+     "length": 10,
+     "pieces": 3
+    },
+    {
+     "length": 12,
+     "pieces": 4
+    },
+    {
+     "length": 15,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 7,
+     "pieces": 1
+    },
+    {
+     "length": 8,
+     "pieces": 1
+    },
+    {
+     "length": 10,
+     "pieces": 2
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY7605-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "vendor": null,
+  "bin": "M02L1",
+  "countDate": "12/10/2026",
+  "pieces": 2,
+  "lf": 22,
+  "retailFt": 3.69,
+  "costFt": 1.85,
+  "stockCost": 40.7,
+  "sales12Lf": 998,
+  "avgMonthlyLf": 83.2,
+  "monthsOnHand": 0.3,
+  "abc": "C",
+  "eagleQohBefore": "-21,313.5 FT",
+  "batch": "moulding1210",
+  "notes": "12-10-26 sheet. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 10,
+    "sku": "MODY7605-35-10",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 10FT",
+    "pieces": 1,
+    "lf": 10,
+    "countDate": "12/10/2026",
+    "bin": "M02L1",
+    "retailPc": 36.9,
+    "costPc": 18.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY7605-35-12",
+    "description": "CASING 1-1/16 X 3-1/2\" PP 12FT",
+    "pieces": 1,
+    "lf": 12,
+    "countDate": "12/10/2026",
+    "bin": "M02L1",
+    "retailPc": 44.28,
+    "costPc": 22.2,
+    "crayon": "Blue"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 8,
+   "sales12": 998,
+   "avgMonthly": 83.2,
+   "peakMonth": "Dec 25",
+   "peakQty": 405,
+   "weeklyRate": 19.2,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": 58,
+   "orderPoint": 77,
+   "max": 116,
+   "currentEagleOp": null,
+   "opBefore": 92,
+   "onHandAtCount": 22,
+   "onHandNow": 22,
+   "monthsOnHand": 0.3,
+   "flags": [
+    "Below order point now",
+    "Sales falling"
+   ],
+   "action": "Reorder at 77 LF, order up to 116 LF. Below the order point now (about 22 LF): order about 94 LF. Sales fell off: the last 3 months ran 7 LF/month against 83. At the recent rate the numbers are order point 7 / max 11; check whether another SKU took over before buying.",
+   "splitMax": [
+    {
+     "length": 10,
+     "pieces": 6
+    },
+    {
+     "length": 12,
+     "pieces": 6
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 10,
+     "pieces": 4
+    },
+    {
+     "length": 12,
+     "pieces": 4
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion"
+  }
+ },
+ {
+  "sku": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "vendor": null,
+  "bin": "M01L6",
+  "countDate": "12/10/2026",
+  "pieces": 175,
+  "lf": 2063,
+  "retailFt": 1.5,
+  "costFt": 0.75,
+  "stockCost": 1547.25,
+  "sales12Lf": 0,
+  "avgMonthlyLf": 0,
+  "monthsOnHand": null,
+  "abc": "C",
+  "eagleQohBefore": "1,312.0 FT",
+  "batch": "moulding1210",
+  "notes": "12-10-26 sheet. No prime vendor.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY9151-08",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 8FT",
+    "pieces": 46,
+    "lf": 368,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 12,
+    "costPc": 6,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY9151-10",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 10FT",
+    "pieces": 45,
+    "lf": 450,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 15,
+    "costPc": 7.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY9151-11",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 11FT",
+    "pieces": 5,
+    "lf": 55,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 16.5,
+    "costPc": 8.25,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY9151-12",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 12FT",
+    "pieces": 2,
+    "lf": 24,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 18,
+    "costPc": 9,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY9151-13",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 13FT",
+    "pieces": 2,
+    "lf": 26,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 19.5,
+    "costPc": 9.75,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY9151-14",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 14FT",
+    "pieces": 15,
+    "lf": 210,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 21,
+    "costPc": 10.5,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY9151-15",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 15FT",
+    "pieces": 30,
+    "lf": 450,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 22.5,
+    "costPc": 11.25,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY9151-16",
+    "description": "PANEL MOLDING 1-1/2\" PPLR 16FT",
+    "pieces": 30,
+    "lf": 480,
+    "countDate": "12/10/2026",
+    "bin": "M01L6",
+    "retailPc": 24,
+    "costPc": 12,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "N",
+   "pattern": "no_sales",
+   "monthsSold": 2,
+   "sales12": 0,
+   "avgMonthly": 0,
+   "peakMonth": "Apr 26",
+   "peakQty": 150,
+   "weeklyRate": 0,
+   "leadWeeks": 1,
+   "reviewWeeks": 2,
+   "safety": null,
+   "orderPoint": null,
+   "max": null,
+   "currentEagleOp": null,
+   "opBefore": 0,
+   "onHandAtCount": 2063,
+   "onHandNow": 2063,
+   "monthsOnHand": null,
+   "flags": [
+    "No sales"
+   ],
+   "action": "No sales in 12 months: do not reorder; sell down the 2,063 LF on hand, then consider dropping it. 12-month sales are net of returns (Jan 26 -678).",
+   "splitMax": [],
+   "splitOp": [],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 11, 12, 13 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M04E6",
+  "countDate": "12/11/2026",
+  "pieces": 149,
+  "lf": 1795,
+  "retailFt": 1.25,
+  "costFt": 0.55,
+  "stockCost": 987.25,
+  "sales12Lf": 1844,
+  "avgMonthlyLf": 153.7,
+  "monthsOnHand": 11.7,
+  "abc": "C",
+  "eagleQohBefore": "1,794.0 FT",
+  "batch": "moulding1211",
+  "notes": "12-11-26 sheet (6 of 10); being entered in Eagle 12/13.",
+  "lengths": [
+   {
+    "lengthFt": 6,
+    "sku": "MODY9155-06",
+    "description": "PANEL MOULDING 1/2 X 3/4  6FT",
+    "pieces": 1,
+    "lf": 6,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 7.5,
+    "costPc": 3.3,
+    "crayon": "White"
+   },
+   {
+    "lengthFt": 7,
+    "sku": "MODY9155-07",
+    "description": "PANEL MOULDING 1/2 X 3/4  7FT",
+    "pieces": 2,
+    "lf": 14,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 8.75,
+    "costPc": 3.85,
+    "crayon": "Yellow"
+   },
+   {
+    "lengthFt": 8,
+    "sku": "MODY9155-08",
+    "description": "PANEL MOULDING 1/2 X 3/4  8FT",
+    "pieces": 2,
+    "lf": 16,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 10,
+    "costPc": 4.4,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 9,
+    "sku": "MODY9155-09",
+    "description": "PANEL MOULDING 1/2 X 3/4  9FT",
+    "pieces": 2,
+    "lf": 18,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 11.25,
+    "costPc": 4.95,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY9155-10",
+    "description": "PANEL MOULDING 1/2 X 3/4  10FT",
+    "pieces": 56,
+    "lf": 560,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 12.5,
+    "costPc": 5.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY9155-12",
+    "description": "PANEL MOULDING 1/2 X 3/4  12FT",
+    "pieces": 27,
+    "lf": 324,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 15,
+    "costPc": 6.6,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY9155-13",
+    "description": "PANEL MOULDING 1/2 X 3/4  13FT",
+    "pieces": 2,
+    "lf": 26,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 16.25,
+    "costPc": 7.15,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY9155-14",
+    "description": "PANEL MOULDING 1/2 X 3/4  14FT",
+    "pieces": 40,
+    "lf": 560,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 17.5,
+    "costPc": 7.7,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY9155-15",
+    "description": "PANEL MOULDING 1/2 X 3/4  15FT",
+    "pieces": 1,
+    "lf": 15,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 18.75,
+    "costPc": 8.25,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY9155-16",
+    "description": "PANEL MOULDING 1/2 X 3/4  16FT",
+    "pieces": 16,
+    "lf": 256,
+    "countDate": "12/11/2026",
+    "bin": "M04E6",
+    "retailPc": 20,
+    "costPc": 8.8,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 7,
+   "sales12": 1844,
+   "avgMonthly": 153.7,
+   "peakMonth": "Mar 26",
+   "peakQty": 1648,
+   "weeklyRate": 35.5,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 106,
+   "orderPoint": 142,
+   "max": 178,
+   "currentEagleOp": null,
+   "opBefore": 33,
+   "onHandAtCount": 1795,
+   "onHandNow": 1795,
+   "monthsOnHand": 11.7,
+   "flags": [
+    "Sales falling"
+   ],
+   "action": "Reorder at 142 LF, order up to 178 LF. Sales fell off: the last 3 months ran 30 LF/month against 154. At the recent rate the numbers are order point 28 / max 35; check whether another SKU took over before buying.",
+   "splitMax": [
+    {
+     "length": 10,
+     "pieces": 6
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    },
+    {
+     "length": 14,
+     "pieces": 5
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 10,
+     "pieces": 5
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    },
+    {
+     "length": 14,
+     "pieces": 4
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 6, 7, 8, 9, 13, 15 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "vendor": "ALPIN",
+  "bin": "M01J2",
+  "countDate": "12/11/2026",
+  "pieces": 119,
+  "lf": 1612,
+  "retailFt": 1.49,
+  "costFt": 0.75,
+  "stockCost": 1209,
+  "sales12Lf": 1970,
+  "avgMonthlyLf": 164.2,
+  "monthsOnHand": 9.8,
+  "abc": "C",
+  "eagleQohBefore": "1,809.0 FT",
+  "batch": "moulding1211",
+  "notes": "12-11-26 sheet (6 of 10); being entered in Eagle 12/13.",
+  "lengths": [
+   {
+    "lengthFt": 9,
+    "sku": "MODY8075-09",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 9FT",
+    "pieces": 1,
+    "lf": 9,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 13.41,
+    "costPc": 6.75,
+    "crayon": "Orange + White"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MODY8075-10",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 10FT",
+    "pieces": 3,
+    "lf": 30,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 14.9,
+    "costPc": 7.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY8075-11",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 11FT",
+    "pieces": 10,
+    "lf": 110,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 16.39,
+    "costPc": 8.25,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY8075-12",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 12FT",
+    "pieces": 15,
+    "lf": 180,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 17.88,
+    "costPc": 9,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY8075-13",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 13FT",
+    "pieces": 4,
+    "lf": 52,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 19.37,
+    "costPc": 9.75,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY8075-14",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 14FT",
+    "pieces": 70,
+    "lf": 980,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 20.86,
+    "costPc": 10.5,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY8075-15",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 15FT",
+    "pieces": 5,
+    "lf": 75,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 22.35,
+    "costPc": 11.25,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY8075-16",
+    "description": "PANEL 3/8\" X 1-1/2\" POPLA 16FT",
+    "pieces": 11,
+    "lf": 176,
+    "countDate": "12/11/2026",
+    "bin": "M01J2",
+    "retailPc": 23.84,
+    "costPc": 12,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 7,
+   "sales12": 1970,
+   "avgMonthly": 164.2,
+   "peakMonth": "Dec 25",
+   "peakQty": 778,
+   "weeklyRate": 37.9,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 114,
+   "orderPoint": 152,
+   "max": 190,
+   "currentEagleOp": null,
+   "opBefore": 70,
+   "onHandAtCount": 1612,
+   "onHandNow": 1564,
+   "monthsOnHand": 9.8,
+   "flags": [
+    "Sales falling"
+   ],
+   "action": "Reorder at 152 LF, order up to 190 LF. Sales fell off: the last 3 months ran 40 LF/month against 164. At the recent rate the numbers are order point 37 / max 47; check whether another SKU took over before buying. 12-month sales are net of returns (Jul 26 -500).",
+   "splitMax": [
+    {
+     "length": 11,
+     "pieces": 2
+    },
+    {
+     "length": 12,
+     "pieces": 4
+    },
+    {
+     "length": 14,
+     "pieces": 9
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 11,
+     "pieces": 1
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    },
+    {
+     "length": 14,
+     "pieces": 7
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 9, 10, 13, 15 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "vendor": "ALPIN",
+  "bin": "M01J4",
+  "countDate": "12/11/2026",
+  "pieces": 92,
+  "lf": 1266,
+  "retailFt": 1.65,
+  "costFt": 0.75,
+  "stockCost": 949.5,
+  "sales12Lf": 2241,
+  "avgMonthlyLf": 186.8,
+  "monthsOnHand": 6.8,
+  "abc": "C",
+  "eagleQohBefore": "1,419.0 FT",
+  "batch": "moulding1211",
+  "notes": "12-11-26 sheet (6 of 10); being entered in Eagle 12/13.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MODY9175-08",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 13.2,
+    "costPc": 6,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MODY9175-11",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 11FT",
+    "pieces": 3,
+    "lf": 33,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 18.15,
+    "costPc": 8.25,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MODY9175-12",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 12FT",
+    "pieces": 2,
+    "lf": 24,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 19.8,
+    "costPc": 9,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MODY9175-13",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 13FT",
+    "pieces": 20,
+    "lf": 260,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 21.45,
+    "costPc": 9.75,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MODY9175-14",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 14FT",
+    "pieces": 55,
+    "lf": 770,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 23.1,
+    "costPc": 10.5,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MODY9175-15",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 15FT",
+    "pieces": 5,
+    "lf": 75,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 24.75,
+    "costPc": 11.25,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MODY9175-16",
+    "description": "PANEL 9/16 X 1-3/4 PPLR 16FT",
+    "pieces": 6,
+    "lf": 96,
+    "countDate": "12/11/2026",
+    "bin": "M01J4",
+    "retailPc": 26.4,
+    "costPc": 12,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 7,
+   "sales12": 2241,
+   "avgMonthly": 186.8,
+   "peakMonth": "Jul 26",
+   "peakQty": 820,
+   "weeklyRate": 43.1,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 129,
+   "orderPoint": 173,
+   "max": 217,
+   "currentEagleOp": null,
+   "opBefore": 15,
+   "onHandAtCount": 1266,
+   "onHandNow": 1266,
+   "monthsOnHand": 6.8,
+   "flags": [
+    "Sales falling"
+   ],
+   "action": "Reorder at 173 LF, order up to 217 LF. Sales fell off: the last 3 months ran 40 LF/month against 187. At the recent rate the numbers are order point 37 / max 47; check whether another SKU took over before buying.",
+   "splitMax": [
+    {
+     "length": 13,
+     "pieces": 4
+    },
+    {
+     "length": 14,
+     "pieces": 10
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 13,
+     "pieces": 3
+    },
+    {
+     "length": 14,
+     "pieces": 8
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 1
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8, 11, 12 ft (under 5% of footage, no sales since)"
+  }
+ },
+ {
+  "sku": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "vendor": "ALPIN",
+  "bin": "M05L3",
+  "countDate": "12/13/2026",
+  "pieces": 30,
+  "lf": 383,
+  "retailFt": 3.95,
+  "costFt": 2.05,
+  "stockCost": 785.15,
+  "sales12Lf": 1094,
+  "avgMonthlyLf": 91.2,
+  "monthsOnHand": 4.2,
+  "abc": "B",
+  "eagleQohBefore": "372.0 FT",
+  "batch": "moulding1213",
+  "notes": "12-13-26 sheet (7 of 10); being entered in Eagle 12/13.",
+  "lengths": [
+   {
+    "lengthFt": 8,
+    "sku": "MOAE1470-08",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 8FT",
+    "pieces": 1,
+    "lf": 8,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 31.6,
+    "costPc": 16.4,
+    "crayon": "Orange"
+   },
+   {
+    "lengthFt": 10,
+    "sku": "MOAE1470-10",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 10FT",
+    "pieces": 3,
+    "lf": 30,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 39.5,
+    "costPc": 20.5,
+    "crayon": "Red"
+   },
+   {
+    "lengthFt": 11,
+    "sku": "MOAE1470-11",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 11FT",
+    "pieces": 2,
+    "lf": 22,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 43.45,
+    "costPc": 22.55,
+    "crayon": "Red + White"
+   },
+   {
+    "lengthFt": 12,
+    "sku": "MOAE1470-12",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 12FT",
+    "pieces": 12,
+    "lf": 144,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 47.4,
+    "costPc": 24.6,
+    "crayon": "Blue"
+   },
+   {
+    "lengthFt": 13,
+    "sku": "MOAE1470-13",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 13FT",
+    "pieces": 3,
+    "lf": 39,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 51.35,
+    "costPc": 26.65,
+    "crayon": "Blue + White"
+   },
+   {
+    "lengthFt": 14,
+    "sku": "MOAE1470-14",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 14FT",
+    "pieces": 1,
+    "lf": 14,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 55.3,
+    "costPc": 28.7,
+    "crayon": "Green"
+   },
+   {
+    "lengthFt": 15,
+    "sku": "MOAE1470-15",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 15FT",
+    "pieces": 2,
+    "lf": 30,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 59.25,
+    "costPc": 30.75,
+    "crayon": "Green + White"
+   },
+   {
+    "lengthFt": 16,
+    "sku": "MOAE1470-16",
+    "description": "CROWN 7/8\" X 4-7/8\" PPLR 16FT",
+    "pieces": 6,
+    "lf": 96,
+    "countDate": "12/13/2026",
+    "bin": "M05L3",
+    "retailPc": 63.2,
+    "costPc": 32.8,
+    "crayon": "Black"
+   }
+  ],
+  "orderPoint": {
+   "unit": "LF",
+   "abc": "B",
+   "pattern": "regular",
+   "monthsSold": 6,
+   "sales12": 1094,
+   "avgMonthly": 91.2,
+   "peakMonth": "Dec 25",
+   "peakQty": 652,
+   "weeklyRate": 21,
+   "leadWeeks": 1,
+   "reviewWeeks": 1,
+   "safety": 63,
+   "orderPoint": 85,
+   "max": 107,
+   "currentEagleOp": null,
+   "opBefore": 37,
+   "onHandAtCount": 383,
+   "onHandNow": 383,
+   "monthsOnHand": 4.2,
+   "flags": [],
+   "action": "Reorder at 85 LF, order up to 107 LF.",
+   "splitMax": [
+    {
+     "length": 10,
+     "pieces": 1
+    },
+    {
+     "length": 11,
+     "pieces": 1
+    },
+    {
+     "length": 12,
+     "pieces": 4
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitOp": [
+    {
+     "length": 10,
+     "pieces": 1
+    },
+    {
+     "length": 11,
+     "pieces": 1
+    },
+    {
+     "length": 12,
+     "pieces": 3
+    },
+    {
+     "length": 13,
+     "pieces": 1
+    },
+    {
+     "length": 15,
+     "pieces": 1
+    },
+    {
+     "length": 16,
+     "pieces": 2
+    }
+   ],
+   "splitBasis": "Counted mix + 3x lengths sold since conversion; not reordered: 8, 14 ft (under 5% of footage, no sales since)"
+  }
+ }
+]

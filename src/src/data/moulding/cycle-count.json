@@ -1,0 +1,2352 @@
+[
+ {
+  "bin": "M01A5",
+  "frequency": "Quarterly",
+  "profile": "MCC412",
+  "description": "CASING 11/16 X 4-1/2 PFJ",
+  "lengthFt": 8,
+  "sku": "MCC412-08",
+  "crayon": "Orange",
+  "expected": 4
+ },
+ {
+  "bin": "M01A5",
+  "frequency": "Quarterly",
+  "profile": "MCC412",
+  "description": "CASING 11/16 X 4-1/2 PFJ",
+  "lengthFt": 16,
+  "sku": "MCC412-16",
+  "crayon": "Black",
+  "expected": 52
+ },
+ {
+  "bin": "M01E5",
+  "frequency": "Monthly",
+  "profile": "MOEBG512",
+  "description": "BASE 9/16\" X 5-1/2\" PFJ",
+  "lengthFt": null,
+  "sku": "FT (regular)",
+  "crayon": null,
+  "expected": 1104
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 9,
+  "sku": "MODY8075-09",
+  "crayon": "Orange + White",
+  "expected": 1
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 10,
+  "sku": "MODY8075-10",
+  "crayon": "Red",
+  "expected": 3
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 11,
+  "sku": "MODY8075-11",
+  "crayon": "Red + White",
+  "expected": 10
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 12,
+  "sku": "MODY8075-12",
+  "crayon": "Blue",
+  "expected": 15
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 13,
+  "sku": "MODY8075-13",
+  "crayon": "Blue + White",
+  "expected": 4
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 14,
+  "sku": "MODY8075-14",
+  "crayon": "Green",
+  "expected": 70
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 15,
+  "sku": "MODY8075-15",
+  "crayon": "Green + White",
+  "expected": 5
+ },
+ {
+  "bin": "M01J2",
+  "frequency": "Twice a year",
+  "profile": "MODY8075",
+  "description": "PANEL 3/8\" X 1-1/2\" POPLAR",
+  "lengthFt": 16,
+  "sku": "MODY8075-16",
+  "crayon": "Black",
+  "expected": 11
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 8,
+  "sku": "MODY9175-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 11,
+  "sku": "MODY9175-11",
+  "crayon": "Red + White",
+  "expected": 3
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY9175-12",
+  "crayon": "Blue",
+  "expected": 2
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY9175-13",
+  "crayon": "Blue + White",
+  "expected": 20
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY9175-14",
+  "crayon": "Green",
+  "expected": 55
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY9175-15",
+  "crayon": "Green + White",
+  "expected": 5
+ },
+ {
+  "bin": "M01J4",
+  "frequency": "Twice a year",
+  "profile": "MODY9175",
+  "description": "PANEL 9/16 X 1-3/4 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY9175-16",
+  "crayon": "Black",
+  "expected": 6
+ },
+ {
+  "bin": "M01J5",
+  "frequency": "Quarterly",
+  "profile": "STR050-063",
+  "description": "METAL REVEAL 1/2\" X 5/8\"",
+  "lengthFt": null,
+  "sku": "EA (regular)",
+  "crayon": null,
+  "expected": 205
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY9151-08",
+  "crayon": "Orange",
+  "expected": 46
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY9151-10",
+  "crayon": "Red",
+  "expected": 45
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 11,
+  "sku": "MODY9151-11",
+  "crayon": "Red + White",
+  "expected": 5
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY9151-12",
+  "crayon": "Blue",
+  "expected": 2
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 13,
+  "sku": "MODY9151-13",
+  "crayon": "Blue + White",
+  "expected": 2
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 14,
+  "sku": "MODY9151-14",
+  "crayon": "Green",
+  "expected": 15
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 15,
+  "sku": "MODY9151-15",
+  "crayon": "Green + White",
+  "expected": 30
+ },
+ {
+  "bin": "M01L6",
+  "frequency": "Twice a year",
+  "profile": "MODY9151",
+  "description": "PANEL MOLDING 1-1/2\" PPLR",
+  "lengthFt": 16,
+  "sku": "MODY9151-16",
+  "crayon": "Black",
+  "expected": 30
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 7,
+  "sku": "MODY171-07",
+  "crayon": "Yellow",
+  "expected": 11
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 8,
+  "sku": "MODY171-08",
+  "crayon": "Orange",
+  "expected": 23
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 9,
+  "sku": "MODY171-09",
+  "crayon": "Orange + White",
+  "expected": 14
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 10,
+  "sku": "MODY171-10",
+  "crayon": "Red",
+  "expected": 26
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 11,
+  "sku": "MODY171-11",
+  "crayon": "Red + White",
+  "expected": 8
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 12,
+  "sku": "MODY171-12",
+  "crayon": "Blue",
+  "expected": 22
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 13,
+  "sku": "MODY171-13",
+  "crayon": "Blue + White",
+  "expected": 5
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 14,
+  "sku": "MODY171-14",
+  "crayon": "Green",
+  "expected": 3
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 15,
+  "sku": "MODY171-15",
+  "crayon": "Green + White",
+  "expected": 8
+ },
+ {
+  "bin": "M01LK",
+  "frequency": "Twice a year",
+  "profile": "MODY171",
+  "description": "ASTRAGAL 7/16X1-1/8 POPLR",
+  "lengthFt": 16,
+  "sku": "MODY171-16",
+  "crayon": "Black",
+  "expected": 14
+ },
+ {
+  "bin": "M02A1",
+  "frequency": "Monthly",
+  "profile": "MOEBG212",
+  "description": "CASING 11/16 X 2-1/2 PFJ",
+  "lengthFt": 8,
+  "sku": "MOEBG212-08",
+  "crayon": "Orange",
+  "expected": 3
+ },
+ {
+  "bin": "M02A1",
+  "frequency": "Monthly",
+  "profile": "MOEBG212",
+  "description": "CASING 11/16 X 2-1/2 PFJ",
+  "lengthFt": 16,
+  "sku": "MOEBG212-16",
+  "crayon": "Black",
+  "expected": 52
+ },
+ {
+  "bin": "M02A5",
+  "frequency": "Monthly",
+  "profile": "MOC312",
+  "description": "CASING 3/4X3.5 PFJ - GROOVED 1/4",
+  "lengthFt": 8,
+  "sku": "MOC312-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M02A5",
+  "frequency": "Monthly",
+  "profile": "MOC312",
+  "description": "CASING 3/4X3.5 PFJ - GROOVED 1/4",
+  "lengthFt": 16,
+  "sku": "MOC312-16",
+  "crayon": "Black",
+  "expected": 10
+ },
+ {
+  "bin": "M02I5",
+  "frequency": "Quarterly",
+  "profile": "MODY1670",
+  "description": "CROWN COVE 1-1/4 X 7-3/4 POPLAR",
+  "lengthFt": 6,
+  "sku": "MODY1670-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M02I5",
+  "frequency": "Quarterly",
+  "profile": "MODY1670",
+  "description": "CROWN COVE 1-1/4 X 7-3/4 POPLAR",
+  "lengthFt": 8,
+  "sku": "MODY1670-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M02I5",
+  "frequency": "Quarterly",
+  "profile": "MODY1670",
+  "description": "CROWN COVE 1-1/4 X 7-3/4 POPLAR",
+  "lengthFt": 11,
+  "sku": "MODY1670-11",
+  "crayon": "Red + White",
+  "expected": 2
+ },
+ {
+  "bin": "M02J1",
+  "frequency": "Monthly",
+  "profile": "MODY7714",
+  "description": "BASE 3/4 X 7 PPLR",
+  "lengthFt": 6,
+  "sku": "MODY7714-06",
+  "crayon": "White",
+  "expected": 2
+ },
+ {
+  "bin": "M02J1",
+  "frequency": "Monthly",
+  "profile": "MODY7714",
+  "description": "BASE 3/4 X 7 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY7714-13",
+  "crayon": "Blue + White",
+  "expected": 2
+ },
+ {
+  "bin": "M02J1",
+  "frequency": "Monthly",
+  "profile": "MODY7714",
+  "description": "BASE 3/4 X 7 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY7714-14",
+  "crayon": "Green",
+  "expected": 16
+ },
+ {
+  "bin": "M02J1",
+  "frequency": "Monthly",
+  "profile": "MODY7714",
+  "description": "BASE 3/4 X 7 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY7714-15",
+  "crayon": "Green + White",
+  "expected": 2
+ },
+ {
+  "bin": "M02J1",
+  "frequency": "Monthly",
+  "profile": "MODY7714",
+  "description": "BASE 3/4 X 7 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY7714-16",
+  "crayon": "Black",
+  "expected": 1
+ },
+ {
+  "bin": "M02J5",
+  "frequency": "Quarterly",
+  "profile": "MODY2061",
+  "description": "CROWN 5-3/8\" POPALR",
+  "lengthFt": 11,
+  "sku": "MODY2061-11",
+  "crayon": "Red + White",
+  "expected": 5
+ },
+ {
+  "bin": "M02J5",
+  "frequency": "Quarterly",
+  "profile": "MODY2061",
+  "description": "CROWN 5-3/8\" POPALR",
+  "lengthFt": 16,
+  "sku": "MODY2061-16",
+  "crayon": "Black",
+  "expected": 10
+ },
+ {
+  "bin": "M02K1",
+  "frequency": "Monthly",
+  "profile": "MOAE4347",
+  "description": "CASING 1-1/16X3-9/16 PPLR",
+  "lengthFt": 10,
+  "sku": "MOAE4347-10",
+  "crayon": "Red",
+  "expected": 33
+ },
+ {
+  "bin": "M02K1",
+  "frequency": "Monthly",
+  "profile": "MOAE4347",
+  "description": "CASING 1-1/16X3-9/16 PPLR",
+  "lengthFt": 16,
+  "sku": "MOAE4347-16",
+  "crayon": "Black",
+  "expected": 4
+ },
+ {
+  "bin": "M02K3",
+  "frequency": "Twice a year",
+  "profile": "MODY7705-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 7,
+  "sku": "MODY7705-35-07",
+  "crayon": "Yellow",
+  "expected": 1
+ },
+ {
+  "bin": "M02K3",
+  "frequency": "Twice a year",
+  "profile": "MODY7705-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY7705-35-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M02K3",
+  "frequency": "Twice a year",
+  "profile": "MODY7705-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY7705-35-10",
+  "crayon": "Red",
+  "expected": 2
+ },
+ {
+  "bin": "M02K3",
+  "frequency": "Twice a year",
+  "profile": "MODY7705-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY7705-35-12",
+  "crayon": "Blue",
+  "expected": 3
+ },
+ {
+  "bin": "M02K3",
+  "frequency": "Twice a year",
+  "profile": "MODY7705-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 15,
+  "sku": "MODY7705-35-15",
+  "crayon": "Green + White",
+  "expected": 1
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 6,
+  "sku": "MODY193-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 7,
+  "sku": "MODY193-07",
+  "crayon": "Yellow",
+  "expected": 5
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY193-10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 11,
+  "sku": "MODY193-11",
+  "crayon": "Red + White",
+  "expected": 8
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY193-12",
+  "crayon": "Blue",
+  "expected": 2
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY193-13",
+  "crayon": "Blue + White",
+  "expected": 10
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY193-14",
+  "crayon": "Green",
+  "expected": 5
+ },
+ {
+  "bin": "M02K4",
+  "frequency": "Twice a year",
+  "profile": "MODY193",
+  "description": "SOLID CROWN 11/16 X 1-3/4 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY193-15",
+  "crayon": "Green + White",
+  "expected": 10
+ },
+ {
+  "bin": "M02K5",
+  "frequency": "Monthly",
+  "profile": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "lengthFt": 8,
+  "sku": "MODY3357-08",
+  "crayon": "Orange",
+  "expected": 59
+ },
+ {
+  "bin": "M02K5",
+  "frequency": "Monthly",
+  "profile": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY3357-09",
+  "crayon": "Orange + White",
+  "expected": 4
+ },
+ {
+  "bin": "M02K5",
+  "frequency": "Monthly",
+  "profile": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY3357-10",
+  "crayon": "Red",
+  "expected": 65
+ },
+ {
+  "bin": "M02K5",
+  "frequency": "Monthly",
+  "profile": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY3357-14",
+  "crayon": "Green",
+  "expected": 2
+ },
+ {
+  "bin": "M02K5",
+  "frequency": "Monthly",
+  "profile": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY3357-15",
+  "crayon": "Green + White",
+  "expected": 3
+ },
+ {
+  "bin": "M02K5",
+  "frequency": "Monthly",
+  "profile": "MODY3357",
+  "description": "CASING 13/16 X 3-1/2 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY3357-16",
+  "crayon": "Black",
+  "expected": 19
+ },
+ {
+  "bin": "M02L1",
+  "frequency": "Twice a year",
+  "profile": "MODY7605-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY7605-35-10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M02L1",
+  "frequency": "Twice a year",
+  "profile": "MODY7605-35",
+  "description": "CASING 1-1/16 X 3-1/2\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY7605-35-12",
+  "crayon": "Blue",
+  "expected": 1
+ },
+ {
+  "bin": "M03I2",
+  "frequency": "Monthly",
+  "profile": "MODY2220",
+  "description": "CASING 13/16\" X 3-1/2\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY2220-10",
+  "crayon": "Red",
+  "expected": 21
+ },
+ {
+  "bin": "M03I2",
+  "frequency": "Monthly",
+  "profile": "MODY2220",
+  "description": "CASING 13/16\" X 3-1/2\" PPLR",
+  "lengthFt": 16,
+  "sku": "MODY2220-16",
+  "crayon": "Black",
+  "expected": 16
+ },
+ {
+  "bin": "M03J4",
+  "frequency": "Twice a year",
+  "profile": "MODY7522",
+  "description": "BASE 5/8\" X 5-1/4\" PPLR #7522",
+  "lengthFt": 15,
+  "sku": "MODY7522-15",
+  "crayon": "Green + White",
+  "expected": 4
+ },
+ {
+  "bin": "M03J4",
+  "frequency": "Twice a year",
+  "profile": "MODY7522",
+  "description": "BASE 5/8\" X 5-1/4\" PPLR #7522",
+  "lengthFt": 16,
+  "sku": "MODY7522-16",
+  "crayon": "Black",
+  "expected": 7
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 6,
+  "sku": "L122P6",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 7,
+  "sku": "L122P7",
+  "crayon": "Yellow",
+  "expected": 3
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 8,
+  "sku": "L122P8",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 10,
+  "sku": "L122P10",
+  "crayon": "Red",
+  "expected": 51
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 13,
+  "sku": "L122P13",
+  "crayon": "Blue + White",
+  "expected": 19
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 14,
+  "sku": "L122P14",
+  "crayon": "Green",
+  "expected": 14
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 15,
+  "sku": "L122P15",
+  "crayon": "Green + White",
+  "expected": 30
+ },
+ {
+  "bin": "M03K1",
+  "frequency": "Quarterly",
+  "profile": "L122P",
+  "description": "S4S 1/2 X 1-1/2\" PPLR",
+  "lengthFt": 16,
+  "sku": "L122P16",
+  "crayon": "Black",
+  "expected": 38
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY1870-08",
+  "crayon": "Orange",
+  "expected": 2
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 11,
+  "sku": "MODY1870-11",
+  "crayon": "Red + White",
+  "expected": 2
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY1870-12",
+  "crayon": "Blue",
+  "expected": 2
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 13,
+  "sku": "MODY1870-13",
+  "crayon": "Blue + White",
+  "expected": 9
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 14,
+  "sku": "MODY1870-14",
+  "crayon": "Green",
+  "expected": 4
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 15,
+  "sku": "MODY1870-15",
+  "crayon": "Green + White",
+  "expected": 5
+ },
+ {
+  "bin": "M03K7",
+  "frequency": "Twice a year",
+  "profile": "MODY1870",
+  "description": "CROWN 7/8\" X 6-1/2\" PPLR",
+  "lengthFt": 16,
+  "sku": "MODY1870-16",
+  "crayon": "Black",
+  "expected": 6
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 7,
+  "sku": "MODY5275-07",
+  "crayon": "Yellow",
+  "expected": 3
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 8,
+  "sku": "MODY5275-08",
+  "crayon": "Orange",
+  "expected": 74
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY5275-09",
+  "crayon": "Orange + White",
+  "expected": 1
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY5275-10",
+  "crayon": "Red",
+  "expected": 14
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY5275-12",
+  "crayon": "Blue",
+  "expected": 1
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY5275-13",
+  "crayon": "Blue + White",
+  "expected": 1
+ },
+ {
+  "bin": "M03L1",
+  "frequency": "Twice a year",
+  "profile": "MODY5275",
+  "description": "CHAIR RAIL 3/4 X 2-3/4 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY5275-15",
+  "crayon": "Green + White",
+  "expected": 1
+ },
+ {
+  "bin": "M03L4",
+  "frequency": "Quarterly",
+  "profile": "MOAE5306",
+  "description": "CHAIR RAIL 1-1/16X3 PPLR",
+  "lengthFt": 12,
+  "sku": "MOAE5306-12",
+  "crayon": "Blue",
+  "expected": 27
+ },
+ {
+  "bin": "M03L4",
+  "frequency": "Quarterly",
+  "profile": "MOAE5306",
+  "description": "CHAIR RAIL 1-1/16X3 PPLR",
+  "lengthFt": 13,
+  "sku": "MOAE5306-13",
+  "crayon": "Blue + White",
+  "expected": 9
+ },
+ {
+  "bin": "M03L4",
+  "frequency": "Quarterly",
+  "profile": "MOAE5306",
+  "description": "CHAIR RAIL 1-1/16X3 PPLR",
+  "lengthFt": 14,
+  "sku": "MOAE5306-14",
+  "crayon": "Green",
+  "expected": 15
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 6,
+  "sku": "MODY9155-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 7,
+  "sku": "MODY9155-07",
+  "crayon": "Yellow",
+  "expected": 2
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 8,
+  "sku": "MODY9155-08",
+  "crayon": "Orange",
+  "expected": 2
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY9155-09",
+  "crayon": "Orange + White",
+  "expected": 2
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY9155-10",
+  "crayon": "Red",
+  "expected": 56
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY9155-12",
+  "crayon": "Blue",
+  "expected": 27
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY9155-13",
+  "crayon": "Blue + White",
+  "expected": 2
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY9155-14",
+  "crayon": "Green",
+  "expected": 40
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY9155-15",
+  "crayon": "Green + White",
+  "expected": 1
+ },
+ {
+  "bin": "M04E6",
+  "frequency": "Twice a year",
+  "profile": "MODY9155",
+  "description": "PANEL MOULDING 1/2 X 3/4 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY9155-16",
+  "crayon": "Black",
+  "expected": 16
+ },
+ {
+  "bin": "M04F1",
+  "frequency": "Twice a year",
+  "profile": "MOC1116",
+  "description": "COVE 11/16X11/16 PRMD FJ",
+  "lengthFt": null,
+  "sku": "LF (regular)",
+  "crayon": null,
+  "expected": 1360
+ },
+ {
+  "bin": "M04F5",
+  "frequency": "Twice a year",
+  "profile": "MOBA118",
+  "description": "BALUSTER 1-1/8X1-1/8 FJ",
+  "lengthFt": null,
+  "sku": "FT (regular)",
+  "crayon": null,
+  "expected": 704
+ },
+ {
+  "bin": "M04H1",
+  "frequency": "Quarterly",
+  "profile": "L3434P",
+  "description": "S4S 3/4 X 3/4 POPLAR",
+  "lengthFt": 8,
+  "sku": "L3434P8",
+  "crayon": "Orange",
+  "expected": 60
+ },
+ {
+  "bin": "M04H1",
+  "frequency": "Quarterly",
+  "profile": "L3434P",
+  "description": "S4S 3/4 X 3/4 POPLAR",
+  "lengthFt": 10,
+  "sku": "L3434P10",
+  "crayon": "Red",
+  "expected": 100
+ },
+ {
+  "bin": "M04I1",
+  "frequency": "Twice a year",
+  "profile": "MODY2065",
+  "description": "CROWN 7-1/8\" MC2065 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY2065-10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M04I1",
+  "frequency": "Twice a year",
+  "profile": "MODY2065",
+  "description": "CROWN 7-1/8\" MC2065 PPLR",
+  "lengthFt": 11,
+  "sku": "MODY2065-11",
+  "crayon": "Red + White",
+  "expected": 3
+ },
+ {
+  "bin": "M04I1",
+  "frequency": "Twice a year",
+  "profile": "MODY2065",
+  "description": "CROWN 7-1/8\" MC2065 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY2065-14",
+  "crayon": "Green",
+  "expected": 1
+ },
+ {
+  "bin": "M04J7",
+  "frequency": "Twice a year",
+  "profile": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "lengthFt": 6,
+  "sku": "MOAE4346B-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M04J7",
+  "frequency": "Twice a year",
+  "profile": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "lengthFt": 12,
+  "sku": "MOAE4346B-12",
+  "crayon": "Blue",
+  "expected": 1
+ },
+ {
+  "bin": "M04J7",
+  "frequency": "Twice a year",
+  "profile": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "lengthFt": 13,
+  "sku": "MOAE4346B-13",
+  "crayon": "Blue + White",
+  "expected": 6
+ },
+ {
+  "bin": "M04J7",
+  "frequency": "Twice a year",
+  "profile": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "lengthFt": 14,
+  "sku": "MOAE4346B-14",
+  "crayon": "Green",
+  "expected": 3
+ },
+ {
+  "bin": "M04J7",
+  "frequency": "Twice a year",
+  "profile": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "lengthFt": 15,
+  "sku": "MOAE4346B-15",
+  "crayon": "Green + White",
+  "expected": 2
+ },
+ {
+  "bin": "M04J7",
+  "frequency": "Twice a year",
+  "profile": "MOAE4346B",
+  "description": "BASE 3/4\" X 7\" PPLR",
+  "lengthFt": 16,
+  "sku": "MOAE4346B-16",
+  "crayon": "Black",
+  "expected": 1
+ },
+ {
+  "bin": "M04L1",
+  "frequency": "Quarterly",
+  "profile": "MODY341",
+  "description": "CASING 1-1/16X3-5/8 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY341-09",
+  "crayon": "Orange + White",
+  "expected": 1
+ },
+ {
+  "bin": "M04L1",
+  "frequency": "Quarterly",
+  "profile": "MODY341",
+  "description": "CASING 1-1/16X3-5/8 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY341-10",
+  "crayon": "Red",
+  "expected": 6
+ },
+ {
+  "bin": "M04L3",
+  "frequency": "Twice a year",
+  "profile": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY1570-10",
+  "crayon": "Red",
+  "expected": 2
+ },
+ {
+  "bin": "M04L3",
+  "frequency": "Twice a year",
+  "profile": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "lengthFt": 11,
+  "sku": "MODY1570-11",
+  "crayon": "Red + White",
+  "expected": 1
+ },
+ {
+  "bin": "M04L3",
+  "frequency": "Twice a year",
+  "profile": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY1570-12",
+  "crayon": "Blue",
+  "expected": 6
+ },
+ {
+  "bin": "M04L3",
+  "frequency": "Twice a year",
+  "profile": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY1570-14",
+  "crayon": "Green",
+  "expected": 5
+ },
+ {
+  "bin": "M04L3",
+  "frequency": "Twice a year",
+  "profile": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY1570-15",
+  "crayon": "Green + White",
+  "expected": 1
+ },
+ {
+  "bin": "M04L3",
+  "frequency": "Twice a year",
+  "profile": "MODY1570",
+  "description": "CROWN 1-1/16X6-1/2 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY1570-16",
+  "crayon": "Black",
+  "expected": 17
+ },
+ {
+  "bin": "M04L5",
+  "frequency": "Monthly",
+  "profile": "MODY3201",
+  "description": "CASING 3/4 X 2 PPLR",
+  "lengthFt": 6,
+  "sku": "MODY3201-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M04L5",
+  "frequency": "Monthly",
+  "profile": "MODY3201",
+  "description": "CASING 3/4 X 2 PPLR",
+  "lengthFt": 8,
+  "sku": "MODY3201-08",
+  "crayon": "Orange",
+  "expected": 38
+ },
+ {
+  "bin": "M04L5",
+  "frequency": "Monthly",
+  "profile": "MODY3201",
+  "description": "CASING 3/4 X 2 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY3201-09",
+  "crayon": "Orange + White",
+  "expected": 5
+ },
+ {
+  "bin": "M04L5",
+  "frequency": "Monthly",
+  "profile": "MODY3201",
+  "description": "CASING 3/4 X 2 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY3201-10",
+  "crayon": "Red",
+  "expected": 113
+ },
+ {
+  "bin": "M05C2",
+  "frequency": "Twice a year",
+  "profile": "ST063",
+  "description": "REVEAL L 5/8 X 10'",
+  "lengthFt": null,
+  "sku": "EA (regular)",
+  "crayon": null,
+  "expected": 57
+ },
+ {
+  "bin": "M05E2",
+  "frequency": "Quarterly",
+  "profile": "SWR050-063",
+  "description": "METAL REVEAL DBL 1/2 X 5/8 10'",
+  "lengthFt": null,
+  "sku": "EA (regular)",
+  "crayon": null,
+  "expected": 95
+ },
+ {
+  "bin": "M05E7",
+  "frequency": "Monthly",
+  "profile": "L14P",
+  "description": "1\" X 4\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L14P8",
+  "crayon": "Orange",
+  "expected": 167
+ },
+ {
+  "bin": "M05E7",
+  "frequency": "Monthly",
+  "profile": "L14P",
+  "description": "1\" X 4\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L14P12",
+  "crayon": "Blue",
+  "expected": 66
+ },
+ {
+  "bin": "M05E7",
+  "frequency": "Monthly",
+  "profile": "L14P",
+  "description": "1\" X 4\" POPLAR",
+  "lengthFt": 16,
+  "sku": "L14P16",
+  "crayon": "Black",
+  "expected": 9
+ },
+ {
+  "bin": "M05F2",
+  "frequency": "Monthly",
+  "profile": "STR050-050",
+  "description": "METAL REVEAL 1/2\" X 1/2\"",
+  "lengthFt": null,
+  "sku": "EA (regular)",
+  "crayon": null,
+  "expected": 116
+ },
+ {
+  "bin": "M05F5",
+  "frequency": "Monthly",
+  "profile": "L18P",
+  "description": "1\" X 8\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L18P8",
+  "crayon": "Orange",
+  "expected": 51
+ },
+ {
+  "bin": "M05F5",
+  "frequency": "Monthly",
+  "profile": "L18P",
+  "description": "1\" X 8\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L18P12",
+  "crayon": "Blue",
+  "expected": 42
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY1661-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY1661-10",
+  "crayon": "Red",
+  "expected": 2
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 11,
+  "sku": "MODY1661-11",
+  "crayon": "Red + White",
+  "expected": 3
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY1661-12",
+  "crayon": "Blue",
+  "expected": 2
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 13,
+  "sku": "MODY1661-13",
+  "crayon": "Blue + White",
+  "expected": 3
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 14,
+  "sku": "MODY1661-14",
+  "crayon": "Green",
+  "expected": 18
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 15,
+  "sku": "MODY1661-15",
+  "crayon": "Green + White",
+  "expected": 4
+ },
+ {
+  "bin": "M05J1",
+  "frequency": "Twice a year",
+  "profile": "MODY1661",
+  "description": "SOLID CROWN 1\" X 6\" PPLR",
+  "lengthFt": 16,
+  "sku": "MODY1661-16",
+  "crayon": "Black",
+  "expected": 17
+ },
+ {
+  "bin": "M05J3",
+  "frequency": "Monthly",
+  "profile": "MODY2220B",
+  "description": "BASE #2220B 3/4 X 7 PPLR",
+  "lengthFt": 11,
+  "sku": "MODY2220B-11",
+  "crayon": "Red + White",
+  "expected": 6
+ },
+ {
+  "bin": "M05J3",
+  "frequency": "Monthly",
+  "profile": "MODY2220B",
+  "description": "BASE #2220B 3/4 X 7 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY2220B-12",
+  "crayon": "Blue",
+  "expected": 3
+ },
+ {
+  "bin": "M05J3",
+  "frequency": "Monthly",
+  "profile": "MODY2220B",
+  "description": "BASE #2220B 3/4 X 7 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY2220B-13",
+  "crayon": "Blue + White",
+  "expected": 7
+ },
+ {
+  "bin": "M05J3",
+  "frequency": "Monthly",
+  "profile": "MODY2220B",
+  "description": "BASE #2220B 3/4 X 7 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY2220B-14",
+  "crayon": "Green",
+  "expected": 1
+ },
+ {
+  "bin": "M05K5",
+  "frequency": "Quarterly",
+  "profile": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "lengthFt": 6,
+  "sku": "MODY1601-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M05K5",
+  "frequency": "Quarterly",
+  "profile": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY1601-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M05K5",
+  "frequency": "Quarterly",
+  "profile": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "lengthFt": 9,
+  "sku": "MODY1601-09",
+  "crayon": "Orange + White",
+  "expected": 1
+ },
+ {
+  "bin": "M05K5",
+  "frequency": "Quarterly",
+  "profile": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY1601-10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M05K5",
+  "frequency": "Quarterly",
+  "profile": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "lengthFt": 11,
+  "sku": "MODY1601-11",
+  "crayon": "Red + White",
+  "expected": 4
+ },
+ {
+  "bin": "M05K5",
+  "frequency": "Quarterly",
+  "profile": "MODY1601",
+  "description": "COVE CROWN 1-1/16\" X 6\" PPLR",
+  "lengthFt": 14,
+  "sku": "MODY1601-14",
+  "crayon": "Green",
+  "expected": 15
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 8,
+  "sku": "MOAE1470-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 10,
+  "sku": "MOAE1470-10",
+  "crayon": "Red",
+  "expected": 3
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 11,
+  "sku": "MOAE1470-11",
+  "crayon": "Red + White",
+  "expected": 2
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 12,
+  "sku": "MOAE1470-12",
+  "crayon": "Blue",
+  "expected": 12
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 13,
+  "sku": "MOAE1470-13",
+  "crayon": "Blue + White",
+  "expected": 3
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 14,
+  "sku": "MOAE1470-14",
+  "crayon": "Green",
+  "expected": 1
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 15,
+  "sku": "MOAE1470-15",
+  "crayon": "Green + White",
+  "expected": 2
+ },
+ {
+  "bin": "M05L3",
+  "frequency": "Quarterly",
+  "profile": "MOAE1470",
+  "description": "CROWN 7/8\" X 4-7/8\" PPLR",
+  "lengthFt": 16,
+  "sku": "MOAE1470-16",
+  "crayon": "Black",
+  "expected": 6
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 7,
+  "sku": "MODY164-07",
+  "crayon": "Yellow",
+  "expected": 1
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY164-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 9,
+  "sku": "MODY164-09",
+  "crayon": "Orange + White",
+  "expected": 1
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY164-10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 11,
+  "sku": "MODY164-11",
+  "crayon": "Red + White",
+  "expected": 10
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY164-12",
+  "crayon": "Blue",
+  "expected": 42
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 13,
+  "sku": "MODY164-13",
+  "crayon": "Blue + White",
+  "expected": 4
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 14,
+  "sku": "MODY164-14",
+  "crayon": "Green",
+  "expected": 4
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 15,
+  "sku": "MODY164-15",
+  "crayon": "Green + White",
+  "expected": 2
+ },
+ {
+  "bin": "M05L5",
+  "frequency": "Twice a year",
+  "profile": "MODY164",
+  "description": "CROWN COVE 3-1/4\" PPLR",
+  "lengthFt": 16,
+  "sku": "MODY164-16",
+  "crayon": "Black",
+  "expected": 2
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 8,
+  "sku": "MODY364-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 9,
+  "sku": "MODY364-09",
+  "crayon": "Orange + White",
+  "expected": 1
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 10,
+  "sku": "MODY364-10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 12,
+  "sku": "MODY364-12",
+  "crayon": "Blue",
+  "expected": 2
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 13,
+  "sku": "MODY364-13",
+  "crayon": "Blue + White",
+  "expected": 3
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 14,
+  "sku": "MODY364-14",
+  "crayon": "Green",
+  "expected": 13
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 15,
+  "sku": "MODY364-15",
+  "crayon": "Green + White",
+  "expected": 3
+ },
+ {
+  "bin": "M05M5",
+  "frequency": "Twice a year",
+  "profile": "MODY364",
+  "description": "CROWN #364 4-1/2\" PPLR",
+  "lengthFt": 16,
+  "sku": "MODY364-16",
+  "crayon": "Black",
+  "expected": 3
+ },
+ {
+  "bin": "M06A5",
+  "frequency": "Monthly",
+  "profile": "MOSCOOP35",
+  "description": "CASING 13/16 X 3.5 PFJ",
+  "lengthFt": 8,
+  "sku": "MOSCOOP35-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M06A5",
+  "frequency": "Monthly",
+  "profile": "MOSCOOP35",
+  "description": "CASING 13/16 X 3.5 PFJ",
+  "lengthFt": 16,
+  "sku": "MOSCOOP35-16",
+  "crayon": "Black",
+  "expected": 22
+ },
+ {
+  "bin": "M06A5",
+  "frequency": "Quarterly",
+  "profile": "MOSCOOP7",
+  "description": "BASE 11/16 X 7 PFJ",
+  "lengthFt": 16,
+  "sku": "MOSCOOP7-16",
+  "crayon": "Black",
+  "expected": 24
+ },
+ {
+  "bin": "M06E3",
+  "frequency": "Monthly",
+  "profile": "L110P",
+  "description": "1\" X 10\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L110P8",
+  "crayon": "Orange",
+  "expected": 189
+ },
+ {
+  "bin": "M06E3",
+  "frequency": "Monthly",
+  "profile": "L110P",
+  "description": "1\" X 10\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L110P12",
+  "crayon": "Blue",
+  "expected": 40
+ },
+ {
+  "bin": "M06F1",
+  "frequency": "Monthly",
+  "profile": "L112P",
+  "description": "1\" X 12\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L112P8",
+  "crayon": "Orange",
+  "expected": 149
+ },
+ {
+  "bin": "M06F1",
+  "frequency": "Monthly",
+  "profile": "L112P",
+  "description": "1\" X 12\" POPLAR",
+  "lengthFt": 11,
+  "sku": "L112P11",
+  "crayon": "Red + White",
+  "expected": 2
+ },
+ {
+  "bin": "M06F1",
+  "frequency": "Monthly",
+  "profile": "L112P",
+  "description": "1\" X 12\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L112P12",
+  "crayon": "Blue",
+  "expected": 30
+ },
+ {
+  "bin": "M06I6",
+  "frequency": "Quarterly",
+  "profile": "MODY7804",
+  "description": "BASE 3/4 X 8 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY7804-09",
+  "crayon": "Orange + White",
+  "expected": 2
+ },
+ {
+  "bin": "M06I6",
+  "frequency": "Quarterly",
+  "profile": "MODY7804",
+  "description": "BASE 3/4 X 8 PPLR",
+  "lengthFt": 13,
+  "sku": "MODY7804-13",
+  "crayon": "Blue + White",
+  "expected": 1
+ },
+ {
+  "bin": "M06I6",
+  "frequency": "Quarterly",
+  "profile": "MODY7804",
+  "description": "BASE 3/4 X 8 PPLR",
+  "lengthFt": 14,
+  "sku": "MODY7804-14",
+  "crayon": "Green",
+  "expected": 8
+ },
+ {
+  "bin": "M06I6",
+  "frequency": "Quarterly",
+  "profile": "MODY7804",
+  "description": "BASE 3/4 X 8 PPLR",
+  "lengthFt": 15,
+  "sku": "MODY7804-15",
+  "crayon": "Green + White",
+  "expected": 4
+ },
+ {
+  "bin": "M06I6",
+  "frequency": "Quarterly",
+  "profile": "MODY7804",
+  "description": "BASE 3/4 X 8 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY7804-16",
+  "crayon": "Black",
+  "expected": 8
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 6,
+  "sku": "MODY3275-06",
+  "crayon": "White",
+  "expected": 1
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 7,
+  "sku": "MODY3275-07",
+  "crayon": "Yellow",
+  "expected": 8
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 8,
+  "sku": "MODY3275-08",
+  "crayon": "Orange",
+  "expected": 251
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 9,
+  "sku": "MODY3275-09",
+  "crayon": "Orange + White",
+  "expected": 48
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 10,
+  "sku": "MODY3275-10",
+  "crayon": "Red",
+  "expected": 144
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 12,
+  "sku": "MODY3275-12",
+  "crayon": "Blue",
+  "expected": 10
+ },
+ {
+  "bin": "M06J1",
+  "frequency": "Monthly",
+  "profile": "MODY3275",
+  "description": "CASING 3/4 X 2-3/4 PPLR",
+  "lengthFt": 16,
+  "sku": "MODY3275-16",
+  "crayon": "Black",
+  "expected": 69
+ },
+ {
+  "bin": "M06K5",
+  "frequency": "Quarterly",
+  "profile": "L546P",
+  "description": "LUMBER 5/4 X 6\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L546P8",
+  "crayon": "Orange",
+  "expected": 25
+ },
+ {
+  "bin": "M06K5",
+  "frequency": "Quarterly",
+  "profile": "L546P",
+  "description": "LUMBER 5/4 X 6\" POPLAR",
+  "lengthFt": 10,
+  "sku": "L546P10",
+  "crayon": "Red",
+  "expected": 1
+ },
+ {
+  "bin": "M06K5",
+  "frequency": "Quarterly",
+  "profile": "L546P",
+  "description": "LUMBER 5/4 X 6\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L546P12",
+  "crayon": "Blue",
+  "expected": 25
+ },
+ {
+  "bin": "M07A1",
+  "frequency": "Monthly",
+  "profile": "MOC2752",
+  "description": "CASING 11/16 X 2-3/4 X 17' PFJ",
+  "lengthFt": null,
+  "sku": "EA (regular)",
+  "crayon": null,
+  "expected": 69
+ },
+ {
+  "bin": "M07A7",
+  "frequency": "Monthly",
+  "profile": "MODY263MDF",
+  "description": "BASE 3/4 X 7 MDF",
+  "lengthFt": 8,
+  "sku": "MODY263MDF-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M07A7",
+  "frequency": "Monthly",
+  "profile": "MODY263MDF",
+  "description": "BASE 3/4 X 7 MDF",
+  "lengthFt": 16,
+  "sku": "MODY263MDF-16",
+  "crayon": "Black",
+  "expected": 20
+ },
+ {
+  "bin": "M07F5",
+  "frequency": "Monthly",
+  "profile": "L16P",
+  "description": "1\" X 6\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L16P8",
+  "crayon": "Orange",
+  "expected": 124
+ },
+ {
+  "bin": "M07F5",
+  "frequency": "Monthly",
+  "profile": "L16P",
+  "description": "1\" X 6\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L16P12",
+  "crayon": "Blue",
+  "expected": 21
+ },
+ {
+  "bin": "M07F7",
+  "frequency": "Quarterly",
+  "profile": "MOSCOOP55",
+  "description": "BASE 11/16 X 5.5 PFJ",
+  "lengthFt": 8,
+  "sku": "MOSCOOP55-08",
+  "crayon": "Orange",
+  "expected": 1
+ },
+ {
+  "bin": "M07J1",
+  "frequency": "Monthly",
+  "profile": "L124P",
+  "description": "1/2\" X 4\" POPLAR",
+  "lengthFt": 8,
+  "sku": "L124P8",
+  "crayon": "Orange",
+  "expected": 73
+ },
+ {
+  "bin": "M07J1",
+  "frequency": "Monthly",
+  "profile": "L124P",
+  "description": "1/2\" X 4\" POPLAR",
+  "lengthFt": 12,
+  "sku": "L124P12",
+  "crayon": "Blue",
+  "expected": 28
+ },
+ {
+  "bin": "M07J1",
+  "frequency": "Monthly",
+  "profile": "L124P",
+  "description": "1/2\" X 4\" POPLAR",
+  "lengthFt": 16,
+  "sku": "L124P16",
+  "crayon": "Black",
+  "expected": 18
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Quarterly",
+  "profile": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "lengthFt": 4,
+  "sku": "PCH14",
+  "crayon": null,
+  "expected": 32
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Quarterly",
+  "profile": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "lengthFt": 5,
+  "sku": "PCH15",
+  "crayon": null,
+  "expected": 36
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Quarterly",
+  "profile": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "lengthFt": 6,
+  "sku": "PCH16",
+  "crayon": "White",
+  "expected": 44
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Quarterly",
+  "profile": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "lengthFt": 8,
+  "sku": "PCH18",
+  "crayon": "Orange",
+  "expected": 50
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Quarterly",
+  "profile": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "lengthFt": 10,
+  "sku": "PCH110",
+  "crayon": "Red",
+  "expected": 43
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Monthly",
+  "profile": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "lengthFt": 4,
+  "sku": "PCH1184",
+  "crayon": null,
+  "expected": 9
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Monthly",
+  "profile": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "lengthFt": 5,
+  "sku": "PCH1185",
+  "crayon": null,
+  "expected": 42
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Monthly",
+  "profile": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "lengthFt": 6,
+  "sku": "PCH1186",
+  "crayon": "White",
+  "expected": 32
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Monthly",
+  "profile": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "lengthFt": 8,
+  "sku": "PCH1188",
+  "crayon": "Orange",
+  "expected": 30
+ },
+ {
+  "bin": "BACK",
+  "frequency": "Monthly",
+  "profile": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "lengthFt": 10,
+  "sku": "PCH11810",
+  "crayon": "Red",
+  "expected": 26
+ },
+ {
+  "bin": "YARD",
+  "frequency": "Quarterly",
+  "profile": "PCH1",
+  "description": "POLE CHROME 1\"",
+  "lengthFt": 12,
+  "sku": "PCH112",
+  "crayon": "Blue",
+  "expected": 43
+ },
+ {
+  "bin": "YARD",
+  "frequency": "Monthly",
+  "profile": "PCH118",
+  "description": "POLE CHROME 1 1/4\"",
+  "lengthFt": 12,
+  "sku": "PCH11812",
+  "crayon": "Blue",
+  "expected": 57
+ },
+ {
+  "bin": "YARD",
+  "frequency": "Twice a year",
+  "profile": "STR038-050",
+  "description": "METAL REVEAL 3/8\" X 1/2\"",
+  "lengthFt": null,
+  "sku": "EA (regular)",
+  "crayon": null,
+  "expected": 0
+ }
+]
