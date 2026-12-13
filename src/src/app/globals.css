@@ -310,6 +310,13 @@
 @media print {
   @page { margin: 0.5in; }
   html, body { background: #fff !important; color: #000 !important; }
+  :root, .dark {
+    --background: #fff; --foreground: #000; --card: #fff; --card-foreground: #000;
+    --popover: #fff; --popover-foreground: #000; --muted: #f2f2f2; --muted-foreground: #444;
+    --secondary: #f2f2f2; --secondary-foreground: #000; --accent: #f2f2f2; --accent-foreground: #000;
+    --border: #bbb; --input: #bbb; --primary: #8a4b12; --primary-foreground: #fff;
+  }
+  .card-warm { box-shadow: none !important; background: #fff !important; }
   .bg-noise::before, .bg-noise::after { display: none !important; }
   .animate-fade-up { animation: none !important; transform: none !important; opacity: 1 !important; }
   .print-break-avoid { break-inside: avoid; }
